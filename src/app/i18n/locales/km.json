@@ -1,0 +1,3670 @@
+{
+  "app": {
+    "name": "ស្រុកយើង Booking"
+  },
+  "roles": {
+    "customer": "អ្នកដំណើរ",
+    "owner": "ម្ចាស់ផ្ទះ",
+    "admin": "អ្នកគ្រប់គ្រង"
+  },
+  "common": {
+    "back": "ត្រឡប់",
+    "cancel": "បោះបង់",
+    "confirm": "បញ្ជាក់",
+    "createAccount": "បង្កើតគណនី",
+    "email": "អ៊ីមែល",
+    "loading": "កំពុងផ្ទុក",
+    "password": "ពាក្យសម្ងាត់",
+    "phone": "លេខទូរស័ព្ទ",
+    "refresh": "ផ្ទុកឡើងវិញ",
+    "retry": "ព្យាយាមម្តងទៀត",
+    "save": "រក្សាទុក",
+    "submit": "ដាក់ស្នើ",
+    "continue": "បន្ត",
+    "close": "បិទ",
+    "edit": "កែសម្រួល",
+    "status": {
+      "pending": "កំពុងរង់ចាំ",
+      "confirmed": "បានបញ្ជាក់",
+      "cancelled": "បានបោះបង់",
+      "completed": "បានបញ្ចប់",
+      "paid": "បានបង់ប្រាក់",
+      "submitted": "បានដាក់ស្នើ",
+      "verified": "បានផ្ទៀងផ្ទាត់",
+      "rejected": "បានបដិសេធ",
+      "refunded": "បានបង្វិលសង",
+      "failed": "បរាជ័យ",
+      "requested": "បានស្នើសុំ",
+      "approved": "បានអនុម័ត",
+      "active": "សកម្ម",
+      "inactive": "អសកម្ម",
+      "suspended": "បានផ្អាក"
+    }
+  },
+  "auth": {
+    "accountType": "ប្រភេទគណនី",
+    "adminBrandEyebrow": "ការចូលប្រើអ្នកគ្រប់គ្រង",
+    "adminBrandProofApprovals": "ពិនិត្យការអនុម័តអចលនទ្រព្យ",
+    "adminBrandProofOperations": "តាមដានប្រតិបត្តិការប្រព័ន្ធ",
+    "adminBrandProofUsers": "គ្រប់គ្រងអ្នកប្រើ និងរបាយការណ៍",
+    "adminBrandSubtitle": "ចូលប្រើឧបករណ៍ខាងក្នុងសម្រាប់ការអនុម័ត អ្នកប្រើប្រាស់ របាយការណ៍ និងការត្រួតពិនិត្យប្រព័ន្ធ។",
+    "adminBrandTitle": "កន្លែងប្រតិបត្តិការដែលមានសុវត្ថិភាព",
+    "adminLoginRoleMismatch": "ការចូលនេះសម្រាប់គណនីអ្នកគ្រប់គ្រងតែប៉ុណ្ណោះ។",
+    "adminLoginSubtitle": "ចូលប្រើ ដើម្បីគ្រប់គ្រងការអនុម័ត អ្នកប្រើប្រាស់ របាយការណ៍ និងប្រតិបត្តិការប្រព័ន្ធ។",
+    "adminLoginTitle": "ចូលជាអ្នកគ្រប់គ្រង",
+    "alreadyHaveAccount": "មានគណនីរួចហើយ?",
+    "backToHome": "ត្រឡប់ទៅទំព័រដើម",
+    "backToLogin": "ត្រឡប់ទៅចូលប្រើ",
+    "confirmPassword": "បញ្ជាក់ពាក្យសម្ងាត់",
+    "confirmPasswordPlaceholder": "បញ្ជាក់ពាក្យសម្ងាត់",
+    "confirmPasswordRequired": "ត្រូវការបញ្ជាក់ពាក្យសម្ងាត់",
+    "continueWithFacebook": "បន្តជាមួយ Facebook",
+    "createAccountTitle": "បង្កើតគណនី",
+    "creating": "កំពុងបង្កើត...",
+    "customer": "អតិថិជន",
+    "customerBrandEyebrow": "ការកក់សម្រាប់ភ្ញៀវ",
+    "customerBrandProofBookings": "គ្រប់គ្រងការកក់បានងាយស្រួល",
+    "customerBrandProofSecure": "ការចូលប្រើការកក់ដោយសុវត្ថិភាព",
+    "customerBrandProofVerified": "ការស្នាក់នៅដែលបានផ្ទៀងផ្ទាត់",
+    "customerBrandSubtitle": "ស្វែងរកកន្លែងស្នាក់នៅដែលទុកចិត្តបាន រក្សាទុកព័ត៌មានរបស់អ្នក និងគ្រប់គ្រងការកក់ទាំងអស់នៅកន្លែងតែមួយ។",
+    "customerBrandTitle": "រកកន្លែងស្នាក់នៅបន្ទាប់របស់អ្នកនៅកម្ពុជា",
+    "customerBookings": "ការស្នាក់នៅដែលបានផ្ទៀងផ្ទាត់",
+    "customerEntrySubtitle": "កក់បន្ទប់ គ្រប់គ្រងដំណើរ និងរក្សាប្រវត្តិកក់នៅកន្លែងតែមួយ។",
+    "customerEntryTitle": "ខ្ញុំចង់កក់ការស្នាក់នៅ",
+    "customerLoginEntry": "ចូលជាអតិថិជន",
+    "customerLoginCardSubtitle": "ស្វែងរកការស្នាក់នៅ គ្រប់គ្រងការកក់ និងបន្តដំណើររបស់អ្នក។",
+    "customerLoginRoleMismatch": "ការចូលនេះសម្រាប់គណនីអតិថិជន។ សូមប្រើការចូលជាដៃគូសម្រាប់គណនីដៃគូអចលនទ្រព្យ។",
+    "customerLoginSubtitle": "ចូលប្រើ ដើម្បីស្វែងរកការស្នាក់នៅ គ្រប់គ្រងការកក់ និងបន្តដំណើររបស់អ្នក។",
+    "customerLoginTitle": "ចូលប្រើដើម្បីកក់ការស្នាក់នៅ",
+    "customerRegisterSubtitle": "បង្កើតគណនីអតិថិជន ដើម្បីកក់ការស្នាក់នៅ និងគ្រប់គ្រងការកក់។",
+    "customerRegisterTitle": "បង្កើតគណនីអតិថិជន",
+    "emailInvalid": "សូមបញ្ចូលអាសយដ្ឋានអ៊ីមែលត្រឹមត្រូវ",
+    "emailPlaceholder": "your{'@'}email.com",
+    "emailRequired": "ត្រូវការអ៊ីមែល",
+    "facebook": "Facebook",
+    "facebookLoginCancelled": "បានបោះបង់ការចូលប្រើជាមួយ Facebook។",
+    "facebookLoginFailed": "ការចូលប្រើជាមួយ Facebook បានបរាជ័យ",
+    "facebookLoginNotConfigured": "ការចូលប្រើជាមួយ Facebook មិនទាន់បានកំណត់រចនាសម្ព័ន្ធទេ។",
+    "facebookLoginRequiresHttps": "ការចូលប្រើជាមួយ Facebook ត្រូវការ HTTPS។ សូមសាកល្បងនៅលើវេបសាយដែលបានដាក់ប្រើ ឬដំណើរការ frontend ជា HTTPS។",
+    "facebookLoginUnavailable": "ការចូលប្រើជាមួយ Facebook មិនអាចប្រើបានទេ។ សូមព្យាយាមម្តងទៀតពេលក្រោយ។",
+    "changeAccountType": "ប្តូរ",
+    "chooseAccountTypeSubtitle": "ជ្រើសរើសរបៀបដែលអ្នកចង់ប្រើ ស្រុកយើង Booking។",
+    "forgotPassword": "ភ្លេចពាក្យសម្ងាត់?",
+    "forgotPasswordFailed": "ស្នើកំណត់ពាក្យសម្ងាត់ឡើងវិញបានបរាជ័យ",
+    "forgotPasswordSubtitle": "បញ្ចូលអ៊ីមែលគណនីរបស់អ្នក ហើយយើងនឹងផ្ញើតំណកំណត់ពាក្យសម្ងាត់ឡើងវិញ។",
+    "forgotPasswordSuccess": "ប្រសិនបើមានអ៊ីមែលនេះ តំណកំណត់ពាក្យសម្ងាត់ឡើងវិញត្រូវបានផ្ញើរួចហើយ។",
+    "forgotPasswordTitle": "កំណត់ពាក្យសម្ងាត់ឡើងវិញ",
+    "fullName": "ឈ្មោះពេញ",
+    "fullNamePlaceholder": "ឈ្មោះពេញរបស់អ្នក",
+    "fullNameRequired": "ត្រូវការឈ្មោះពេញ",
+    "googleLoginFailed": "ការចូលប្រើជាមួយ Google បានបរាជ័យ",
+    "googleLoginNotConfigured": "ការចូលប្រើជាមួយ Google មិនទាន់បានកំណត់រចនាសម្ព័ន្ធទេ។",
+    "googleLoginUnavailable": "ការចូលប្រើជាមួយ Google មិនអាចប្រើបានទេ។ សូមព្យាយាមម្តងទៀតពេលក្រោយ។",
+    "hidePassword": "លាក់ពាក្យសម្ងាត់",
+    "invalidCredentials": "អ៊ីមែល ឬពាក្យសម្ងាត់មិនត្រឹមត្រូវ",
+    "joinSubtitle": "ចូលរួមជាអតិថិជន ឬម្ចាស់អចលនទ្រព្យ។",
+    "loginGatewaySubtitle": "ជ្រើសរើសផ្នែកគណនីដែលអ្នកចង់ចូលប្រើ។",
+    "loginGatewayTitle": "ចូលប្រើ ស្រុកយើង Booking",
+    "loginSubtitle": "ចូលប្រើ ដើម្បីគ្រប់គ្រងការកក់ អចលនទ្រព្យ និងការទូទាត់។",
+    "newHere": "ថ្មីនៅទីនេះ?",
+    "newPassword": "ពាក្យសម្ងាត់ថ្មី",
+    "newPasswordPlaceholder": "ពាក្យសម្ងាត់ថ្មី",
+    "owner": "ម្ចាស់អចលនទ្រព្យ",
+    "ownerBrandEyebrow": "កន្លែងធ្វើការដៃគូ",
+    "ownerBrandProofGuests": "ឆ្លើយតបសារភ្ញៀវ",
+    "ownerBrandProofListings": "គ្រប់គ្រងបន្ទប់ និងភាពទំនេរ",
+    "ownerBrandProofReservations": "តាមដានការកក់",
+    "ownerBrandSubtitle": "ចុះបញ្ជីអចលនទ្រព្យ គ្រប់គ្រងភាពទំនេរបន្ទប់ និងតាមដានការកក់ពីផ្ទាំងដៃគូ។",
+    "ownerBrandTitle": "គ្រប់គ្រងអចលនទ្រព្យរបស់អ្នកដោយទំនុកចិត្ត",
+    "ownerEntrySubtitle": "ដាក់បង្ហាញអចលនទ្រព្យ គ្រប់គ្រងបន្ទប់ និងតាមដានការកក់ពីផ្ទាំងគ្រប់គ្រង។",
+    "ownerEntryTitle": "ខ្ញុំគ្រប់គ្រងអចលនទ្រព្យ",
+    "ownerLoginEntry": "ចូលជាដៃគូ",
+    "ownerLoginCardSubtitle": "គ្រប់គ្រងអចលនទ្រព្យ បន្ទប់ ការកក់ និងសារភ្ញៀវ។",
+    "ownerLoginRoleMismatch": "ការចូលនេះសម្រាប់គណនីដៃគូអចលនទ្រព្យ។ សូមប្រើការចូលជាអតិថិជនសម្រាប់គណនីអតិថិជន។",
+    "ownerLoginSubtitle": "ចូលប្រើ ដើម្បីគ្រប់គ្រងអចលនទ្រព្យ បន្ទប់ ការកក់ និងសារភ្ញៀវ។",
+    "ownerLoginTitle": "ចូលប្រើដើម្បីគ្រប់គ្រងអចលនទ្រព្យ",
+    "ownerTools": "រួចរាល់សម្រាប់អតិថិជន និងម្ចាស់",
+    "ownerRegisterSubtitle": "បង្កើតគណនីដៃគូ ដើម្បីគ្រប់គ្រងអចលនទ្រព្យ បន្ទប់ និងការកក់។",
+    "ownerRegisterTitle": "ចុះឈ្មោះជាដៃគូអចលនទ្រព្យ",
+    "google": "Google",
+    "orContinueWith": "ឬបន្តជាមួយ",
+    "passwordsDoNotMatch": "ពាក្យសម្ងាត់មិនដូចគ្នា",
+    "passwordPlaceholder": "ពាក្យសម្ងាត់",
+    "passwordMinLength": "ពាក្យសម្ងាត់ត្រូវមានយ៉ាងហោចណាស់ ៨ តួអក្សរ",
+    "passwordRequirementLength": "យ៉ាងហោចណាស់ ៨ តួអក្សរ",
+    "passwordRequired": "ត្រូវការពាក្យសម្ងាត់",
+    "passwordHint": "ត្រូវមានយ៉ាងហោចណាស់ ៨ តួអក្សរ ដោយលាយបញ្ចូលគ្នារវាង អក្សរ លេខ និងនិមិត្តសញ្ញា។",
+    "passwordStrength": "កម្រិតសុវត្ថិភាពពាក្យសម្ងាត់",
+    "passwordStrengthWeak": "ខ្សោយ",
+    "passwordStrengthFair": "មធ្យម",
+    "passwordStrengthStrong": "ខ្លាំង",
+    "phoneInvalid": "ទម្រង់លេខទូរស័ព្ទមិនត្រឹមត្រូវ",
+    "phonePlaceholder": "+855 12 345 678",
+    "phoneRequired": "ត្រូវការលេខទូរស័ព្ទ",
+    "protectedSessions": "ការចូលប្រើការកក់ដោយសុវត្ថិភាព",
+    "registrationFailed": "ការចុះឈ្មោះបានបរាជ័យ",
+    "registrationSuccess": "បានបង្កើតគណនី។ សូមពិនិត្យអ៊ីមែលរបស់អ្នក ដើម្បីផ្ទៀងផ្ទាត់គណនី។",
+    "registrationVerifyTitle": "ផ្ទៀងផ្ទាត់អ៊ីមែលរបស់អ្នក",
+    "resetPassword": "កំណត់ពាក្យសម្ងាត់ឡើងវិញ",
+    "resetPasswordFailed": "កំណត់ពាក្យសម្ងាត់ឡើងវិញបានបរាជ័យ",
+    "resetPasswordSubtitle": "បង្កើតពាក្យសម្ងាត់ថ្មីសម្រាប់គណនីរបស់អ្នក។",
+    "resetPasswordSuccess": "បានកំណត់ពាក្យសម្ងាត់ឡើងវិញ។ អ្នកអាចចូលប្រើដោយប្រើពាក្យសម្ងាត់ថ្មី។",
+    "resetPasswordTitle": "បង្កើតពាក្យសម្ងាត់ថ្មី",
+    "resettingPassword": "កំពុងកំណត់ឡើងវិញ...",
+    "resetTokenMissing": "មិនមាន ឬតំណកំណត់ឡើងវិញមិនត្រឹមត្រូវ។",
+    "sendResetLink": "ផ្ញើតំណកំណត់ឡើងវិញ",
+    "sendingResetLink": "កំពុងផ្ញើ...",
+    "secureAccess": "ការស្នាក់នៅដែលទុកចិត្តបាន",
+    "secureAccessSubtitle": "ស្វែងរកកន្លែងស្នាក់នៅដែលទុកចិត្តបាន គ្រប់គ្រងការកក់ និងប្តូរទៅឧបករណ៍ម្ចាស់នៅពេលត្រូវការ។",
+    "secureAccessTitle": "កក់ការស្នាក់នៅដោយទំនុកចិត្ត",
+    "showPassword": "បង្ហាញពាក្យសម្ងាត់",
+    "signIn": "ចូលប្រើ",
+    "signingIn": "កំពុងចូលប្រើ...",
+    "verificationTokenMissing": "មិនមាន ឬតំណផ្ទៀងផ្ទាត់មិនត្រឹមត្រូវ។",
+    "verificationSentTo": "បានផ្ញើការផ្ទៀងផ្ទាត់ទៅ",
+    "verifyEmailFailed": "ផ្ទៀងផ្ទាត់អ៊ីមែលបានបរាជ័យ",
+    "verifyEmailSubtitle": "យើងកំពុងពិនិត្យតំណផ្ទៀងផ្ទាត់ពីអ៊ីមែលរបស់អ្នក។",
+    "verifyEmailSuccess": "បានផ្ទៀងផ្ទាត់អ៊ីមែល។ អ្នកអាចចូលប្រើបានឥឡូវនេះ។",
+    "emailVerified": "បានផ្ទៀងផ្ទាត់អ៊ីមែល",
+    "verifyEmailTitle": "ផ្ទៀងផ្ទាត់អ៊ីមែល",
+    "verifyingEmail": "កំពុងផ្ទៀងផ្ទាត់អ៊ីមែល...",
+    "welcomeBack": "សូមស្វាគមន៍មកវិញ"
+  },
+  "components": {
+    "comingSoonMessage": "ផ្នែកនេះត្រូវបានរៀបចំសម្រាប់ការអភិវឌ្ឍម៉ូឌុល។",
+    "emptyMessage": "មិនទាន់មានអ្វីត្រូវបង្ហាញនៅទីនេះទេ។",
+    "emptyTitle": "រកមិនឃើញទិន្នន័យ",
+    "modalTitle": "ចំណងជើងផ្ទាំង",
+    "noRecords": "រកមិនឃើញកំណត់ត្រា។",
+    "themeToggle": {
+      "light": "ភ្លឺ",
+      "dark": "ងងឹត",
+      "system": "ប្រព័ន្ធ",
+      "followsOs": "អនុវត្តតាមចំណូលចិត្តប្រព័ន្ធប្រតិបត្តិការ",
+      "overridesOs": "មិនអនុវត្តតាមចំណូលចិត្តប្រព័ន្ធប្រតិបត្តិការ",
+      "switchToLight": "ប្តូរទៅរបៀបភ្លឺ",
+      "switchToDark": "ប្តូរទៅរបៀបងងឹត"
+    },
+    "tablePagination": {
+      "ariaLabel": "ការបែងចែកទំព័រ"
+    },
+    "roomDeleteModal": {
+      "title": "លុបបន្ទប់",
+      "confirmPrefix": "តើអ្នកប្រាកដថាចង់លុប",
+      "confirmSuffix": "? សកម្មភាពនេះមិនអាចត្រឡប់វិញបានទេ។",
+      "cancel": "បោះបង់",
+      "confirm": "លុបបន្ទប់"
+    },
+    "roomCard": {
+      "idBadge": "លេខសម្គាល់៖ {id}",
+      "guests": "ភ្ញៀវ {count} នាក់",
+      "floor": "ជាន់ទី {number}",
+      "baseRate": "តម្លៃមូលដ្ឋាន៖",
+      "perNight": "/ យប់",
+      "editRoom": "កែសម្រួលបន្ទប់",
+      "deleteRoom": "លុបបន្ទប់"
+    },
+    "roomFormModal": {
+      "tooManyImages": "អ្នកអាចផ្ទុកឡើងបានអតិបរមា ១០ រូបភាព",
+      "tooManyImagesTitle": "រូបភាពច្រើនពេក",
+      "unsupportedFileType": "{fileName} មិនត្រូវបានគាំទ្រទេ។ សូមប្រើតែ JPG ឬ PNG ប៉ុណ្ណោះ។",
+      "fileTooLarge": "{fileName} លើសទំហំកំណត់ 5MB។",
+      "property": "អចលនទ្រព្យ",
+      "selectProperty": "ជ្រើសរើសអចលនទ្រព្យ",
+      "roomType": "ប្រភេទបន្ទប់",
+      "selectRoomType": "ជ្រើសរើសប្រភេទបន្ទប់",
+      "roomImages": "រូបភាពបន្ទប់",
+      "maxImagesHint": "(អតិបរមា ១០)",
+      "cover": "គម្រប",
+      "saved": "បានរក្សាទុក",
+      "removeImage": "លុបរូបភាព",
+      "newPhotoAlt": "មើលរូបថតបន្ទប់ថ្មី",
+      "clickToUpload": "ចុចដើម្បីផ្ទុករូបភាពឡើង",
+      "roomName": "ឈ្មោះបន្ទប់",
+      "roomNamePlaceholder": "ឧ. Deluxe King Suite",
+      "pricePerNight": "តម្លៃ / យប់ ($)",
+      "maxGuests": "ភ្ញៀវអតិបរមា",
+      "totalRooms": "បន្ទប់សរុប",
+      "floorNumber": "លេខជាន់",
+      "floorNumberPlaceholder": "ឧ. 3",
+      "description": "ការពិពណ៌នា",
+      "descriptionPlaceholder": "ការពិពណ៌នាបន្ទប់សង្ខេប...",
+      "cancel": "បោះបង់"
+    },
+    "propertyPagination": {
+      "ariaLabel": "ការបែងចែកទំព័រ"
+    },
+    "paymentFilterBar": {
+      "tabs": {
+        "all": "ទាំងអស់",
+        "pending": "កំពុងរង់ចាំផ្ទៀងផ្ទាត់",
+        "submitted": "បានដាក់ស្នើ",
+        "confirmed": "បានបញ្ជាក់ / បានទូទាត់",
+        "cancelled": "បានលុបចោល / បរាជ័យ",
+        "refunded": "បានសងវិញ"
+      }
+    },
+    "paymentMethodCard": {
+      "scanToPay": "ស្កេនដើម្បីទូទាត់",
+      "khqrWithMethod": "KHQR · {method}",
+      "khqrOnly": "KHQR",
+      "qrAlt": "កូដ Bakong KHQR",
+      "previewQr": "មើលកូដ QR ឱ្យធំ",
+      "qrNotConfigured": "មិនទាន់បានកំណត់ QR ទេ",
+      "bank": "ធនាគារ",
+      "merchant": "អ្នកលក់",
+      "accountNumber": "លេខគណនី",
+      "bakongId": "លេខសម្គាល់ Bakong",
+      "manualHint": "មិនទាន់មានកូដ QR ទេ? ផ្ទេរប្រាក់ដោយផ្ទាល់ទៅលេខគណនីខាងលើ។",
+      "instructionHint": "បើកកម្មវិធីធនាគាររបស់អ្នក · ស្កេនកូដ QR នេះ · ផ្ទេរប្រាក់តាមចំនួនត្រឹមត្រូវ"
+    },
+    "receiptUploadForm": {
+      "fileTooLarge": "ឯកសារធំពេក។ ទំហំអតិបរមាគឺ {size}MB។",
+      "uploadAriaLabel": "ផ្ទុកបង្កាន់ដៃទូទាត់ឡើង",
+      "dropHeading": "ទម្លាក់វានៅទីនេះ",
+      "uploadHeading": "ផ្ទុកបង្កាន់ដៃរបស់អ្នកឡើង",
+      "dragDropHint": "អូសនិងទម្លាក់ ឬចុចដើម្បីរកមើល។",
+      "formatsHint": "PNG, JPG, PDF — អតិបរមា {size}MB។",
+      "previewAlt": "មើលបង្កាន់ដៃជាមុន",
+      "removeButton": "លុប",
+      "removeFileAriaLabel": "លុបឯកសារ",
+      "referenceLabel": "លេខយោងប្រតិបត្តិការ",
+      "referenceOptional": "(មិនចាំបាច់)",
+      "referencePlaceholder": "ឧ. លេខយោងពីកម្មវិធីធនាគាររបស់អ្នក",
+      "submitButton": "ដាក់ស្នើការទូទាត់សម្រាប់ការត្រួតពិនិត្យ"
+    },
+    "createPaymentAccountForm": {
+      "requiredFieldsMessage": "សូមបំពេញគ្រប់ប្រអប់ដែលត្រូវការទាំងអស់។",
+      "requiredFieldsTitle": "ប្រអប់ដែលត្រូវការ",
+      "requiredQrMessage": "សូមផ្ទុករូបភាពកូដ QR ឡើង។",
+      "requiredQrTitle": "ត្រូវការ QR",
+      "successTitle": "ជោគជ័យ",
+      "errorTitle": "កំហុស",
+      "titleUpdate": "ធ្វើបច្ចុប្បន្នភាពគណនីទូទាត់",
+      "titleAdd": "បន្ថែមគណនីទូទាត់",
+      "selectBankLabel": "ជ្រើសរើសធនាគារ",
+      "chooseBankPlaceholder": "-- ជ្រើសរើសធនាគារ --",
+      "banks": {
+        "aba": "ធនាគារ ABA",
+        "acleda": "ធនាគារ Acleda",
+        "wing": "ធនាគារ Wing"
+      },
+      "bankLockedHint": "អ្នកផ្តល់សេវាធនាគារមិនអាចផ្លាស់ប្តូរបានទេ។",
+      "accountNameLabel": "ឈ្មោះគណនី",
+      "accountNamePlaceholder": "ឧ. SOK SAN",
+      "accountNumberLabel": "លេខគណនី",
+      "accountNumberPlaceholder": "ឧ. 000 111 222",
+      "qrCodeLabel": "កូដ QR ធនាគារ",
+      "uploadImagesHint": "ចុចដើម្បីផ្ទុករូបភាពឡើង",
+      "uploadFormatsHint": "PNG, JPG រហូតដល់ 10MB (អាចជ្រើសរើសច្រើន)",
+      "qrPreviewAlt": "មើល QR ជាមុន",
+      "newQrSelected": "បានជ្រើសរើស QR ថ្មី",
+      "clickToChangeQr": "ចុចដើម្បីផ្លាស់ប្តូររូបភាព QR",
+      "cancelButton": "បោះបង់",
+      "savingButton": "កំពុងរក្សាទុក...",
+      "updateButton": "ធ្វើបច្ចុប្បន្នភាពឥឡូវនេះ",
+      "saveButton": "រក្សាទុក"
+    },
+    "paymentAccountFilter": {
+      "tabs": {
+        "all": "ទាំងអស់",
+        "active": "សកម្ម",
+        "deactivated": "បានផ្អាក"
+      }
+    },
+    "propertyCard": {
+      "badgePendingChanges": "ការផ្លាស់ប្តូរកំពុងរង់ចាំ",
+      "statusUnknown": "មិនស្គាល់",
+      "waitingApproval": "កំពុងរង់ចាំការអនុម័តពីអ្នកគ្រប់គ្រង",
+      "submittedOn": "បានដាក់ស្នើនៅ {date}",
+      "rejectedByAdmin": "បានបដិសេធដោយអ្នកគ្រប់គ្រង",
+      "reason": "ហេតុផល៖ {reason}",
+      "underReview": "កំពុងពិនិត្យដោយអ្នកគ្រប់គ្រង",
+      "deactivatedHidden": "បានផ្អាក — លាក់ពីភ្ញៀវ",
+      "country": "កម្ពុជា",
+      "revenue": "ចំណូល",
+      "rooms": "បន្ទប់",
+      "bookings": "ការកក់",
+      "edit": "កែសម្រួល",
+      "moreOptions": "ជម្រើសបន្ថែម",
+      "deactivate": "ផ្អាក",
+      "activate": "ធ្វើឱ្យសកម្ម"
+    },
+    "bookingForm": {
+      "heading": "ព័ត៌មានភ្ញៀវ",
+      "subheading": "បញ្ចូលព័ត៌មានលម្អិតភ្ញៀវសំខាន់សម្រាប់ការកក់នេះ។",
+      "firstNameLabel": "នាមខ្លួន",
+      "firstNamePlaceholder": "John",
+      "lastNameLabel": "នាមត្រកូល",
+      "lastNamePlaceholder": "Doe",
+      "emailLabel": "អាសយដ្ឋានអ៊ីមែល",
+      "emailPlaceholder": "john{'@'}example.com",
+      "floorPreferenceLabel": "ចំណូលចិត្តជាន់",
+      "optionalNotGuaranteed": "(មិនចាំបាច់ មិនធានា)",
+      "noPreference": "គ្មានចំណូលចិត្ត",
+      "groundFloor": "ជាន់ផ្ទាល់ដី",
+      "lowerFloor": "ជាន់ក្រោម",
+      "higherFloor": "ជាន់ខ្ពស់",
+      "specialRequestsLabel": "សំណើពិសេស",
+      "optional": "(មិនចាំបាច់)",
+      "specialRequestsPlaceholder": "សំណើ ឬចំណូលចិត្តពិសេសណាមួយ...",
+      "paymentMethodLabel": "វិធីទូទាត់",
+      "loadingPaymentMethods": "កំពុងផ្ទុកវិធីទូទាត់…",
+      "noPaymentMethods": "ម្ចាស់ផ្ទះនេះមិនទាន់បានកំណត់វិធីទូទាត់ទេ។ សូមទាក់ទងពួកគេមុនពេលកក់។",
+      "floorPreferenceNote": "ចំណូលចិត្តជាន់៖ {label} (មិនធានា)។",
+      "confirmBooking": "បញ្ជាក់ការកក់ →",
+      "errors": {
+        "firstNameRequired": "ត្រូវការនាមខ្លួន។",
+        "lastNameRequired": "ត្រូវការនាមត្រកូល។",
+        "emailRequired": "ត្រូវការអ៊ីមែល។",
+        "emailInvalid": "ទម្រង់អ៊ីមែលមិនត្រឹមត្រូវ។",
+        "checkInRequired": "ត្រូវការកាលបរិច្ឆេទចូលស្នាក់នៅ។",
+        "checkOutRequired": "ត្រូវការកាលបរិច្ឆេទចេញពីស្នាក់នៅ។",
+        "checkOutAfterCheckIn": "ថ្ងៃចេញត្រូវក្រោយថ្ងៃចូល។",
+        "paymentMethodRequired": "សូមជ្រើសរើសវិធីទូទាត់មួយ។"
+      }
+    },
+    "bookingCard": {
+      "roomFallback": "បន្ទប់",
+      "reservationPrefix": "RES",
+      "propertyFallback": "អចលនទ្រព្យ",
+      "checkInLabel": "ចូល",
+      "checkOutLabel": "ចេញ",
+      "nights": "{count} យប់",
+      "paymentLabel": "ការទូទាត់៖ {status}",
+      "totalAmount": "ចំនួនទឹកប្រាក់សរុប",
+      "reupload": "ផ្ទុកឡើងវិញ",
+      "payNow": "ទូទាត់ឥឡូវនេះ",
+      "bookAgain": "កក់ម្តងទៀត",
+      "details": "ព័ត៌មានលម្អិត",
+      "viewDetails": "មើលព័ត៌មានលម្អិត",
+      "receipt": "បង្កាន់ដៃ",
+      "cancelBooking": "លុបចោលការកក់"
+    },
+    "refundStatusBadge": {
+      "ariaLabel": "ស្ថានភាពសងវិញ៖ {label}",
+      "status": {
+        "notRequested": "គ្មានការសងវិញ",
+        "pending": "កំពុងរង់ចាំសងវិញ",
+        "processing": "កំពុងដំណើរការ",
+        "approved": "បានអនុម័តការសងវិញ",
+        "refunded": "បានសងវិញ",
+        "rejected": "បានបដិសេធការសងវិញ"
+      }
+    },
+    "approvalFilter": {
+      "allRequests": "សំណើទាំងអស់"
+    },
+    "approvalSearch": {
+      "placeholder": "ស្វែងរកតាមឈ្មោះអចលនទ្រព្យ ម្ចាស់ផ្ទះ ឬទីតាំង...",
+      "clearSearch": "សម្អាតការស្វែងរក"
+    },
+    "approvalTable": {
+      "propertyDetail": "ព័ត៌មានលម្អិតអចលនទ្រព្យ",
+      "hostOwner": "ម្ចាស់ផ្ទះ / ម្ចាស់",
+      "geographicLocation": "ទីតាំងភូមិសាស្ត្រ",
+      "auditStatus": "ស្ថានភាពត្រួតពិនិត្យ",
+      "actions": "សកម្មភាព",
+      "unnamedProperty": "អចលនទ្រព្យគ្មានឈ្មោះ",
+      "standardListing": "បញ្ជីស្តង់ដារ",
+      "unknownHost": "ម្ចាស់ផ្ទះមិនស្គាល់",
+      "noEmailProvided": "គ្មានអ៊ីមែលផ្តល់ជូន",
+      "cambodia": "កម្ពុជា",
+      "approve": "អនុម័ត",
+      "reject": "បដិសេធ",
+      "editStatus": "កែសម្រួលស្ថានភាព",
+      "setToPending": "កំណត់ជាកំពុងរង់ចាំ",
+      "approveListing": "អនុម័តបញ្ជី",
+      "rejectListing": "បដិសេធបញ្ជី"
+    },
+    "userDetailModal": {
+      "title": "ប្រវត្តិរូបអ្នកប្រើប្រាស់",
+      "idPrefix": "លេខសម្គាល់ #",
+      "email": "អ៊ីមែល",
+      "emailVerified": "អ៊ីមែលបានផ្ទៀងផ្ទាត់",
+      "verified": "បានផ្ទៀងផ្ទាត់",
+      "phone": "ទូរស័ព្ទ",
+      "gender": "ភេទ",
+      "dateOfBirth": "ថ្ងៃខែឆ្នាំកំណើត",
+      "address": "អាសយដ្ឋាន",
+      "lastLogin": "ចូលចុងក្រោយ",
+      "joined": "ចូលរួមនៅ",
+      "close": "បិទ"
+    },
+    "wishlistCard": {
+      "removeFromWishlist": "ដកចេញពីបញ្ជីប្រាថ្នា",
+      "night": "យប់"
+    },
+    "toastContainer": {
+      "dismiss": "បិទការជូនដំណឹង"
+    },
+    "appAlert": {
+      "dismiss": "បិទការជូនដំណឹង"
+    },
+    "roomFilter": {
+      "filters": "តម្រង",
+      "resetAll": "កំណត់ឡើងវិញទាំងអស់",
+      "maxNightlyBudget": "ថវិកាអតិបរមាក្នុងមួយយប់",
+      "roomCapacity": "ចំណុះបន្ទប់",
+      "facilitiesAmenities": "សម្ភារៈ & កន្លែងសម្រាប់ភ្ញៀវ",
+      "capacity": {
+        "oneGuest": "ភ្ញៀវ ១ នាក់",
+        "twoGuests": "ភ្ញៀវ ២ នាក់",
+        "threeGuests": "ភ្ញៀវ ៣ នាក់",
+        "fourPlusGuests": "ភ្ញៀវ ៤+ នាក់"
+      },
+      "facilities": {
+        "wifi": "វិហ្វីឥតគិតថ្លៃ",
+        "ac": "ម៉ាស៊ីនត្រជាក់",
+        "breakfast": "អាហារពេលព្រឹករួមបញ្ចូល",
+        "smartTv": "ទូរទស្សន៍ឆ្លាតវៃ",
+        "balcony": "រានហាល",
+        "privateBathroom": "បន្ទប់ទឹកឯកជន"
+      }
+    },
+    "availabilityCalendar": {
+      "loading": "កំពុងផ្ទុកភាពទំនេរ...",
+      "loadFailed": "មិនអាចផ្ទុកភាពទំនេរបានទេ។",
+      "comingSoonTitle": "ប្រតិទិនភាពទំនេរនឹងមកដល់ឆាប់ៗនេះ",
+      "comingSoonDesc": "ចំណុចប្រទាក់ភាពទំនេរមិនទាន់រួចរាល់ទេ។ ប្រតិទិននឹងបង្ហាញនៅទីនេះនៅពេលភ្ជាប់ជាមួយប្រព័ន្ធខាងក្រោយ។",
+      "availableNights": "យប់ទំនេរ",
+      "bookedNights": "យប់បានកក់",
+      "occupancy": "អត្រាកាន់កាប់",
+      "bookedClickForDetails": "បានកក់ — ចុចដើម្បីមើលព័ត៌មានលម្អិត",
+      "booked": "បានកក់",
+      "blockedByOwner": "បានទប់ស្កាត់ដោយម្ចាស់ផ្ទះ — ចុចដើម្បីដោះការទប់ស្កាត់",
+      "unavailable": "មិនអាចប្រើបាន",
+      "bookingsPrefix": "ការកក់ —",
+      "bookingPrefix": "ការកក់ —",
+      "blockedDatePrefix": "កាលបរិច្ឆេទត្រូវបានទប់ស្កាត់ —",
+      "availableDatePrefix": "កាលបរិច្ឆេទទំនេរ —",
+      "close": "បិទ",
+      "guestFallback": "ភ្ញៀវ",
+      "checkInLabel": "ចូលស្នាក់នៅ៖",
+      "checkOutLabel": "ចេញពីស្នាក់នៅ៖",
+      "statusLabel": "ស្ថានភាព៖",
+      "viewFullReservation": "មើលការកក់ពេញលេញ →",
+      "blockedForMaintenance": "បានទប់ស្កាត់សម្រាប់ការថែទាំ / ការកក់ខាងក្រៅ",
+      "unblockDate": "ដោះការទប់ស្កាត់",
+      "dateAvailableForBookings": "កាលបរិច្ឆេទនេះអាចប្រើសម្រាប់ការកក់របស់ភ្ញៀវ",
+      "blockDate": "ទប់ស្កាត់កាលបរិច្ឆេទ",
+      "openRoomCalendarHint": "បើកប្រតិទិនបន្ទប់ជាក់លាក់មួយដើម្បីទប់ស្កាត់កាលបរិច្ឆេទ",
+      "selectedDates": "កាលបរិច្ឆេទដែលបានជ្រើសរើស",
+      "selectEndDate": "ជ្រើសរើសកាលបរិច្ឆេទបញ្ចប់",
+      "legendAvailable": "ទំនេរ",
+      "legendBooked": "បានកក់",
+      "legendBlocked": "បានទប់ស្កាត់",
+      "legendSelected": "បានជ្រើសរើស",
+      "legendToday": "ថ្ងៃនេះ",
+      "upcomingStays": "ការស្នាក់នៅខាងមុខ",
+      "noUpcomingBookings": "គ្មានការកក់ណាមួយនៅពេលនេះទេ។",
+      "nightsBooked": "{count} យប់ត្រូវបានកក់",
+      "dateUnblocked": "បានដោះការទប់ស្កាត់កាលបរិច្ឆេទដោយជោគជ័យ",
+      "dateBlocked": "បានទប់ស្កាត់កាលបរិច្ឆេទដោយជោគជ័យ",
+      "updateBlockFailed": "មិនអាចធ្វើបច្ចុប្បន្នភាពស្ថានភាពទប់ស្កាត់បានទេ។",
+      "rangeIncludesUnavailable": "ចន្លោះកាលបរិច្ឆេទដែលអ្នកបានជ្រើសរើសរួមបញ្ចូលកាលបរិច្ឆេទដែលមិនអាចប្រើបាន។ សូមជ្រើសរើសកាលបរិច្ឆេទផ្សេងទៀត។"
+    }
+  },
+  "nav": {
+    "home": "ទំព័រដើម",
+    "properties": "កន្លែងស្នាក់នៅ",
+    "about": "អំពីយើង",
+    "contact": "ទំនាក់ទំនង",
+    "signedInAs": "ចូលប្រើជា",
+    "dashboard": "ផ្ទាំងគ្រប់គ្រង",
+    "logout": "ចាកចេញ",
+    "login": "ចូលប្រើ",
+    "listProperty": "ចុះបញ្ជីកន្លែងស្នាក់នៅ",
+    "register": "ចុះឈ្មោះ",
+    "searchPlaceholder": "ស្វែងរកកន្លែងស្នាក់នៅ...",
+    "account": "គណនី",
+    "manageAccount": "គ្រប់គ្រងគណនីកក់របស់អ្នក។",
+    "myAccount": "គណនីរបស់ខ្ញុំ",
+    "profile": "ប្រវត្តិរូប",
+    "myBookings": "ការកក់របស់ខ្ញុំ",
+    "savedStays": "កន្លែងស្នាក់នៅដែលបានរក្សាទុក",
+    "notifications": "ការជូនដំណឹង",
+    "settings": "ការកំណត់",
+    "becomePartner": "ក្លាយជាដៃគូ",
+    "becomePartnerDesc": "ក្លាយជាដៃគូ និងដាក់ជួលកន្លែងស្នាក់នៅរបស់អ្នក។",
+    "verifiedProfile": "គណនីផ្ទៀងផ្ទាត់",
+    "helpSupport": "ជំនួយ និងការគាំទ្រ",
+    "wishlists": "ចំណូលចិត្ត",
+    "trips": "ការធ្វើដំណើរ",
+    "messages": "សារ",
+    "language": "ភាសា",
+    "theme": "ទម្រង់រចនា",
+    "becomeHost": "ក្លាយជាម្ចាស់ផ្ទះ",
+    "startHosting": "វាងាយស្រួលក្នុងការចាប់ផ្ដើមធ្វើជាម្ចាស់ផ្ទះ និងទទួលបានប្រាក់ចំណូលបន្ថែម។"
+  },
+  "ownerLanding": {
+    "nav": {
+      "whyHost": "ហេតុអ្វីចូលរួម",
+      "howItWorks": "របៀបដំណើរការ",
+      "faqs": "សំណួរញឹកញាប់",
+      "dashboard": "ទៅកាន់ផ្ទាំងគ្រប់គ្រង",
+      "switchToHost": "ប្ដូរទៅជាម្ចាស់ផ្ទះ",
+      "partner": "ដៃគូ"
+    },
+    "eyebrow": "សម្រាប់ដៃគូអចលនទ្រព្យ",
+    "title": "ចុះបញ្ជីអចលនទ្រព្យ និងគ្រប់គ្រងការកក់ក្នុងកន្លែងតែមួយ",
+    "subtitle": "បង្កើតគណនីដៃគូ ដើម្បីផ្សព្វផ្សាយកន្លែងស្នាក់នៅ គ្រប់គ្រងភាពទំនេរបន្ទប់ និងតាមដានការកក់ភ្ញៀវពីផ្ទាំងគ្រប់គ្រង។",
+    "primaryCta": "ក្លាយជាដៃគូ",
+    "secondaryCta": "ចូលជាដៃគូ",
+    "previewEyebrow": "ឧបករណ៍ដៃគូ",
+    "previewTitle": "អ្វីៗដែលអចលនទ្រព្យរបស់អ្នកត្រូវការមុនការកក់បន្ទាប់",
+    "stats": {
+      "cities": "ទីក្រុងនៅកម្ពុជា",
+      "access": "ការចូលប្រើផ្ទាំងគ្រប់គ្រង",
+      "setupFee": "ថ្លៃរៀបចំ"
+    },
+    "benefits": {
+      "listings": {
+        "title": "គ្រប់គ្រងបញ្ជី",
+        "description": "រក្សាព័ត៌មានអចលនទ្រព្យ ប្រភេទបន្ទប់ រូបថត តម្លៃ និងភាពទំនេរឱ្យរួចរាល់សម្រាប់ភ្ញៀវ។"
+      },
+      "reservations": {
+        "title": "តាមដានការកក់",
+        "description": "តាមដានស្ថានភាពការកក់ ព័ត៌មានភ្ញៀវ និងការស្នាក់នៅខាងមុខពីផ្ទាំងដៃគូតែមួយ។"
+      },
+      "guests": {
+        "title": "រក្សាការទំនាក់ទំនង",
+        "description": "ប្រើឧបករណ៍គណនីសម្រាប់ការទំនាក់ទំនងជាមួយភ្ញៀវ និងប្រតិបត្តិការអចលនទ្រព្យ។"
+      }
+    },
+    "stepsEyebrow": "របៀបដំណើរការ",
+    "stepsTitle": "ចាប់ផ្តើមទទួលភ្ញៀវក្នុង ៣ ជំហាន",
+    "stepsSubtitle": "លំហូរដៃគូត្រូវបានបំបែកពីការកក់របស់អតិថិជន ដើម្បីឱ្យឧបករណ៍អចលនទ្រព្យរបស់អ្នកច្បាស់ និងងាយប្រើ។",
+    "steps": {
+      "create": "បង្កើត ឬចូលប្រើដោយគណនីដៃគូ។",
+      "verify": "ផ្ទៀងផ្ទាត់អ៊ីមែល និងបំពេញប្រវត្តិរូបដៃគូ។",
+      "publish": "បន្ថែមព័ត៌មានអចលនទ្រព្យ និងដាក់ស្នើសម្រាប់អនុម័ត។"
+    },
+    "reviewNote": "បញ្ជីអចលនទ្រព្យថ្មីអាចត្រូវបានពិនិត្យមុនពេលបង្ហាញជាសាធារណៈ ដើម្បីរក្សាព័ត៌មានកន្លែងស្នាក់នៅឱ្យត្រឹមត្រូវ និងទុកចិត្តបាន។",
+    "faqEyebrow": "សំណួរ",
+    "faqTitle": "មុនពេលក្លាយជាដៃគូ",
+    "faqSubtitle": "ព័ត៌មានទូទៅមួយចំនួនសម្រាប់ដៃគូដែលចង់ចុះបញ្ជីកន្លែងស្នាក់នៅលើ ស្រុកយើង Booking។",
+    "faq": {
+      "free": {
+        "question": "តើការចុះបញ្ជីអចលនទ្រព្យឥតគិតថ្លៃទេ?",
+        "answer": "អ្នកអាចចាប់ផ្តើមលំហូរដៃគូដោយមិនមានថ្លៃរៀបចំ។ ច្បាប់ការទូទាត់ ឬកម្រៃជើងសារនាពេលក្រោយគួរត្រូវបានបង្ហាញមុនពេលដៃគូផ្សព្វផ្សាយ ឬទទួលការកក់។"
+      },
+      "approval": {
+        "question": "តើអចលនទ្រព្យរបស់ខ្ញុំនឹងបង្ហាញជាសាធារណៈភ្លាមៗទេ?",
+        "answer": "ការដាក់ស្នើអចលនទ្រព្យថ្មីអាចត្រូវការការអនុម័តពីអ្នកគ្រប់គ្រងមុនពេលបង្ហាញជាសាធារណៈ។ វាជួយរក្សាព័ត៌មានបញ្ជីឱ្យត្រឹមត្រូវ និងទុកចិត្តបាន។"
+      },
+      "customerAccount": {
+        "question": "បើខ្ញុំមានគណនីអតិថិជនរួចហើយ តើធ្វើដូចម្តេច?",
+        "answer": "អ្នកអាចប្រើច្រកចូលចុះបញ្ជីអចលនទ្រព្យពីម៉ឺនុយគណនីរបស់អ្នក។ លំហូរបច្ចុប្បន្នបើកផ្លូវគណនីដៃគូ ហើយលំហូរអាប់ហ្គ្រេដនាពេលក្រោយអាចភ្ជាប់សិទ្ធិដៃគូទៅគណនីដដែល។"
+      },
+      "manage": {
+        "question": "តើដៃគូអាចគ្រប់គ្រងអ្វីខ្លះ?",
+        "answer": "ដៃគូអាចគ្រប់គ្រងព័ត៌មានអចលនទ្រព្យ ព័ត៌មានបន្ទប់ ភាពទំនេរ ការកក់ និងការទំនាក់ទំនងជាមួយភ្ញៀវ នៅពេលម៉ូឌុលទាំងនោះរួចរាល់។"
+      }
+    },
+    "finalTitle": "ត្រៀមចុះបញ្ជីកន្លែងស្នាក់នៅរបស់អ្នកហើយឬនៅ?",
+    "finalSubtitle": "ចាប់ផ្តើមជាមួយគណនីដៃគូ បន្ទាប់មកបន្ថែមអចលនទ្រព្យដំបូងរបស់អ្នកនៅពេលម៉ូឌុលរួចរាល់។"
+  },
+  "footer": {
+    "tagline": "រកការស្នាក់នៅដើមរបស់កម្ពុជា។ ពីផ្ទះសំណាក់តូចរហូតដល់រមណីយដ្ឋានមាត់ទន្លេ — កក់ក្នុងស្រុក បទពិសោធន៍កាន់តែច្រើន។",
+    "explore": "ស្វែងរក",
+    "legal": "ច្បាប់",
+    "contact": "ទំនាក់ទំនង",
+    "privacyPolicy": "គោលការណ៍ឯកជនភាព",
+    "termsOfService": "លក្ខខណ្ឌសេវាកម្ម",
+    "address": "ភ្នំពេញ, កម្ពុជា",
+    "email": "info{'@'}srokyerng.com",
+    "phone": "+855 12 345 678",
+    "rights": "រក្សាសិទ្ធិគ្រប់យ៉ាង។",
+    "madeWith": "បានបង្កើតជាមួយ"
+  },
+  "profile": {
+    "account": "គណនី",
+    "title": "គណនីរបស់ខ្ញុំ",
+    "subtitle": "គ្រប់គ្រងព័ត៌មានផ្ទាល់ខ្លួន សុវត្ថិភាព និងចំណូលចិត្តគណនីកក់របស់អ្នក។",
+    "loading": "កំពុងផ្ទុកប្រវត្តិរូប...",
+    "verified": "បានផ្ទៀងផ្ទាត់",
+    "notVerified": "មិនទាន់ផ្ទៀងផ្ទាត់",
+    "accountCenter": "មជ្ឈមណ្ឌលគណនី",
+    "accountCenterDesc": "គ្រប់គ្រងប្រវត្តិរូបការកក់ សុវត្ថិភាព ការកក់ទុក និងចំណូលចិត្តរបស់អ្នក។",
+    "navPersonal": "ប្រវត្តិរូប និងព័ត៌មានផ្ទាល់ខ្លួន",
+    "navSecurity": "ពាក្យសម្ងាត់ និងសុវត្ថិភាព",
+    "navBookings": "ការកក់",
+    "navSavedStays": "កន្លែងស្នាក់នៅដែលបានរក្សាទុក",
+    "navPreferences": "ចំណូលចិត្ត",
+    "personalTitle": "ប្រវត្តិរូប និងព័ត៌មានផ្ទាល់ខ្លួន",
+    "personalDesc": "ពិនិត្យមើល និងធ្វើបច្ចុប្បន្នភាពព័ត៌មានលម្អិតនៃប្រវត្តិរូបដែលប្រើសម្រាប់ការទំនាក់ទំនង និងការស្ដារគណនីឡើងវិញ។",
+    "securityTitle": "ពាក្យសម្ងាត់ និងសុវត្ថិភាព",
+    "securityDesc": "គ្រប់គ្រងការផ្លាស់ប្តូរពាក្យសម្ងាត់ និងវគ្គចូលប្រើប្រាស់គណនីរបស់អ្នក។",
+    "roles": {
+      "admin": "អ្នកគ្រប់គ្រង",
+      "owner": "ម្ចាស់ផ្ទះ",
+      "customer": "អ្នកដំណើរ",
+      "member": "សមាជិក"
+    },
+    "emailVerification": {
+      "title": "ផ្ទៀងផ្ទាត់អ៊ីមែលរបស់អ្នក",
+      "description": "សូមផ្ទៀងផ្ទាត់អ៊ីមែល ដើម្បីទទួលបានព័ត៌មានការកក់ និងប្រើសកម្មភាពគណនីដែលត្រូវការសុវត្ថិភាព។",
+      "resend": "ផ្ញើអ៊ីមែលម្តងទៀត"
+    },
+    "summary": {
+      "uploading": "កំពុងផ្ទុកឡើង...",
+      "uploadImage": "ផ្ទុករូបភាពឡើង",
+      "viewImage": "មើលរូបភាពប្រវត្តិរូប",
+      "cropImage": "កាត់រូបភាព",
+      "cropDescription": "ផ្លាស់ទី និងកែទំហំតំបន់កាត់ ដើម្បីឱ្យមុខរបស់អ្នកនៅកណ្ដាលរូបតំណាង។",
+      "applyCrop": "អនុវត្តការកាត់",
+      "previewSelected": "បានជ្រើសរើសរូបភាព។ រក្សាទុកដើម្បីធ្វើបច្ចុប្បន្នភាពរូបភាពប្រវត្តិរូប។",
+      "saveImage": "រក្សាទុករូបភាព"
+    },
+    "completion": {
+      "title": "ភាពពេញលេញនៃប្រវត្តិរូប",
+      "description": "បំពេញប្រវត្តិរូបរបស់អ្នក ដើម្បីងាយស្រួលគ្រប់គ្រងការកក់ និងការជូនដំណឹងគណនី។",
+      "complete": "រួចរាល់",
+      "items": {
+        "name": "ឈ្មោះ",
+        "phone": "លេខទូរស័ព្ទ",
+        "email": "អ៊ីមែល",
+        "photo": "រូបភាព"
+      }
+    },
+    "details": {
+      "title": "ប្រវត្តិរូបរបស់ខ្ញុំ",
+      "description": "ម្ចាស់ផ្ទះ និងភ្ញៀវអាចមើលព័ត៌មានប្រវត្តិរូបរបស់អ្នក ដើម្បីជួយបង្កើតទំនុកចិត្តក្នុងសហគមន៍កក់បន្ទប់របស់យើង។",
+      "editPhoto": "កែសម្រួលរូបភាព",
+      "removePhoto": "លុបរូបភាព",
+      "fullName": "ឈ្មោះពេញ",
+      "fullNamePlaceholder": "បញ្ចូលឈ្មោះពេញ",
+      "phone": "លេខទូរស័ព្ទ",
+      "phonePlaceholder": "បញ្ចូលលេខទូរស័ព្ទ",
+      "gender": "ភេទ",
+      "preferNotToSay": "មិនចង់បញ្ជាក់",
+      "male": "ប្រុស",
+      "female": "ស្រី",
+      "other": "ផ្សេងទៀត",
+      "dateOfBirth": "ថ្ងៃខែឆ្នាំកំណើត",
+      "address": "អាសយដ្ឋាន",
+      "addressPlaceholder": "បញ្ចូលអាសយដ្ឋានរបស់អ្នក",
+      "unsavedChanges": "មានការផ្លាស់ប្តូរមិនទាន់រក្សាទុក",
+      "helper": "រក្សាប្រវត្តិរូបរបស់អ្នកឱ្យទាន់សម័យ។",
+      "saveProfile": "រក្សាទុកប្រវត្តិរូប"
+    },
+    "password": {
+      "title": "ប្តូរពាក្យសម្ងាត់",
+      "description": "អ្នកនឹងទទួលបានការជូនដំណឹងសុវត្ថិភាពបន្ទាប់ពីប្តូរ។",
+      "current": "ពាក្យសម្ងាត់បច្ចុប្បន្ន",
+      "new": "ពាក្យសម្ងាត់ថ្មី",
+      "confirm": "បញ្ជាក់ពាក្យសម្ងាត់",
+      "helper": "ប្រើយ៉ាងហោចណាស់ ៨ តួអក្សរ។ អ្នកនឹងនៅតែចូលប្រើបន្ទាប់ពីប្តូរពាក្យសម្ងាត់ធម្មតា។",
+      "submit": "ប្តូរពាក្យសម្ងាត់"
+    },
+    "sessions": {
+      "title": "សម័យចូលប្រើសកម្ម",
+      "description": "ពិនិត្យមើលកន្លែងដែលគណនីរបស់អ្នកកំពុងចូលប្រើ និងដកសម័យដែលអ្នកលែងប្រើ។",
+      "activeCount": "{count} សកម្ម",
+      "loading": "កំពុងផ្ទុកសម័យចូលប្រើ...",
+      "empty": "រកមិនឃើញសម័យចូលប្រើសកម្ម។",
+      "currentDevice": "ឧបករណ៍បច្ចុប្បន្ន ឬថ្មីៗ",
+      "unknownDevice": "ឧបករណ៍មិនស្គាល់",
+      "browser": "កម្មវិធីរុករក",
+      "platform": "ប្រព័ន្ធ",
+      "ipAddress": "អាសយដ្ឋាន IP",
+      "lastUsed": "ប្រើចុងក្រោយ",
+      "created": "បានបង្កើត",
+      "expires": "ផុតកំណត់",
+      "revoke": "ដកសម័យ",
+      "logoutAll": "ចាកចេញពីសម័យទាំងអស់",
+      "logoutAllHint": "វានឹងចាកចេញពីសម័យ refresh សកម្មទាំងអស់សម្រាប់គណនីរបស់អ្នក រួមទាំងកម្មវិធីរុករកនេះ។",
+      "refresh": "ផ្ទុកសម័យឡើងវិញ",
+      "fetched": "បានផ្ទុកសម័យឡើងវិញ",
+      "revoked": "បានដកសម័យ",
+      "loggedOutAll": "បានចាកចេញពីសម័យទាំងអស់"
+    },
+    "leave": {
+      "title": "ចាកចេញពីការកំណត់ប្រវត្តិរូប?",
+      "message": "អ្នកមានការផ្លាស់ប្តូរមិនទាន់រក្សាទុក។ ប្រសិនបើចាកចេញឥឡូវនេះ ការផ្លាស់ប្តូរនឹងបាត់បង់។",
+      "stay": "នៅទីនេះ",
+      "confirm": "ចាកចេញដោយមិនរក្សាទុក"
+    },
+    "toast": {
+      "profileUpdated": "បានធ្វើបច្ចុប្បន្នភាពប្រវត្តិរូប",
+      "passwordChanged": "បានប្តូរពាក្យសម្ងាត់",
+      "imageUpdated": "បានធ្វើបច្ចុប្បន្នភាពរូបភាពប្រវត្តិរូប",
+      "verificationSent": "បានផ្ញើអ៊ីមែលផ្ទៀងផ្ទាត់"
+    },
+    "errors": {
+      "loadProfile": "មិនអាចផ្ទុកប្រវត្តិរូបបានទេ",
+      "updateProfile": "មិនអាចធ្វើបច្ចុប្បន្នភាពប្រវត្តិរូបបានទេ",
+      "changePassword": "មិនអាចប្តូរពាក្យសម្ងាត់បានទេ",
+      "uploadImage": "មិនអាចផ្ទុករូបភាពប្រវត្តិរូបឡើងបានទេ",
+      "resendVerification": "មិនអាចផ្ញើអ៊ីមែលផ្ទៀងផ្ទាត់បានទេ"
+    },
+    "sessionErrors": {
+      "load": "មិនអាចផ្ទុកសម័យចូលប្រើបានទេ",
+      "revoke": "មិនអាចដកសម័យបានទេ",
+      "logoutAll": "មិនអាចចាកចេញពីសម័យទាំងអស់បានទេ"
+    },
+    "validation": {
+      "fullNameRequired": "ត្រូវការឈ្មោះពេញ",
+      "phoneInvalid": "ទ្រង់ទ្រាយលេខទូរស័ព្ទមិនត្រឹមត្រូវ",
+      "dateOfBirthFuture": "ថ្ងៃខែឆ្នាំកំណើតមិនអាចនៅអនាគតបានទេ",
+      "currentPasswordRequired": "ត្រូវការពាក្យសម្ងាត់បច្ចុប្បន្ន",
+      "newPasswordRequired": "ត្រូវការពាក្យសម្ងាត់ថ្មី",
+      "newPasswordMinLength": "ពាក្យសម្ងាត់ថ្មីត្រូវមានយ៉ាងហោចណាស់ ៨ តួអក្សរ",
+      "confirmPasswordRequired": "ត្រូវការបញ្ជាក់ពាក្យសម្ងាត់",
+      "passwordMismatch": "ពាក្យសម្ងាត់ថ្មី និងការបញ្ជាក់មិនដូចគ្នា",
+      "profileImageType": "រូបភាពប្រវត្តិរូបត្រូវតែជា JPG, PNG ឬ WebP",
+      "profileImageSize": "រូបភាពប្រវត្តិរូបត្រូវមានទំហំ ២MB ឬតូចជាងនេះ"
+    },
+    "tabs": {
+      "aboutMe": "អំពីខ្ញុំ",
+      "pastTrips": "ដំណើរកន្លងមក",
+      "connections": "ការតភ្ជាប់"
+    },
+    "editBtn": "កែសម្រួល",
+    "completeProfile": {
+      "title": "បំពេញប្រវត្តិរូបរបស់អ្នក",
+      "description": "ប្រវត្តិរូបស្រុកយើងរបស់អ្នកជាផ្នែកសំខាន់នៃរាល់ការកក់។ បំពេញវា ដើម្បីជួយម្ចាស់ផ្ទះ និងភ្ញៀវផ្សេងស្គាល់អ្នក។",
+      "getStarted": "ចាប់ផ្តើម"
+    },
+    "reviews": {
+      "customer": "បង្ហាញមតិយោបល់ដែលខ្ញុំបានសរសេរ",
+      "owner": "បង្ហាញមតិយោបល់អំពីអចលនទ្រព្យរបស់ខ្ញុំ"
+    },
+    "connections": {
+      "title": "ការតភ្ជាប់សង្គម",
+      "description": "គ្រប់គ្រងគណនីដែលបានភ្ជាប់។ ចូលភ្លាមៗ និងការពារគណនីស្រុកយើង Booking របស់អ្នក។",
+      "googleTitle": "គណនី Google",
+      "googleDesc": "អនុញ្ញាតឱ្យចូលមួយចុច និងចុះឈ្មោះ។ សុវត្ថិភាព និងមានសន្តិសុខ។",
+      "facebookTitle": "គណនី Facebook",
+      "facebookComingSoon": "ការភ្ជាប់ Facebook មិនទាន់អាចប្រើបានទេ។",
+      "comingSoon": "មកដល់ឆាប់ៗនេះ",
+      "connected": "បានភ្ជាប់",
+      "connect": "ភ្ជាប់",
+      "connecting": "កំពុងភ្ជាប់...",
+      "disconnect": "ផ្ដាច់",
+      "disconnectTitle": "ផ្ដាច់គណនី?",
+      "disconnectConfirm": "តើអ្នកប្រាកដថាចង់ផ្ដាច់គណនីស្រុកយើង Booking ពីគណនី {provider} នេះទេ? អ្នកនឹងមិនអាចចូលដោយប្រើវាបានទៀតទេ។",
+      "connectSuccess": "គណនី {provider} បានភ្ជាប់ដោយជោគជ័យ!",
+      "disconnectSuccess": "គណនី {provider} បានផ្ដាច់។"
+    },
+    "ownerPage": {
+      "title": "ប្រវត្តិរូប",
+      "subtitle": "គ្រប់គ្រងប្រវត្តិរូបម្ចាស់ផ្ទះ រូបភាព និងសុវត្ថិភាពគណនីរបស់អ្នក។",
+      "personalDetails": "ព័ត៌មានលម្អិតផ្ទាល់ខ្លួន"
+    }
+  },
+  "notifications": {
+    "title": "ការជូនដំណឹង",
+    "inbox": "ប្រអប់សារ",
+    "pageSubtitle": "តាមដានបច្ចុប្បន្នភាពគណនី ការកក់ ការទូទាត់ និងអចលនទ្រព្យនៅកន្លែងតែមួយ។",
+    "unreadUpdates": "{count} មិនទាន់អាន",
+    "totalUnread": "{total} សរុប · {unread} មិនទាន់អាន",
+    "ariaOpen": "បើកការជូនដំណឹង",
+    "loading": "កំពុងផ្ទុកការជូនដំណឹង...",
+    "markAllRead": "សម្គាល់អានទាំងអស់",
+    "markAllAsRead": "សម្គាល់ថាអានទាំងអស់",
+    "viewAll": "មើលទាំងអស់",
+    "new": "ថ្មី",
+    "read": "បានអាន",
+    "markAsRead": "សម្គាល់ថាអាន",
+    "archive": "ដាក់បណ្ណសារ",
+    "emptyTitle": "មិនទាន់មានការជូនដំណឹង",
+    "emptyMessage": "បច្ចុប្បន្នភាពគណនី និងការកក់នឹងបង្ហាញនៅទីនេះ។",
+    "filters": {
+      "all": "ទាំងអស់",
+      "unread": "មិនទាន់អាន",
+      "read": "បានអាន"
+    },
+    "tabs": {
+      "all": "ទាំងអស់",
+      "unread": "មិនទាន់អាន",
+      "archived": "បណ្ណសារ"
+    },
+    "sidebar": {
+      "infoTitle": "ទទួលបានព័ត៌មានថ្មីៗ",
+      "infoDesc": "ពិនិត្យមើលឱ្យបានញឹកញាប់សម្រាប់ការជូនដំណឹងសំខាន់ៗអំពីការស្នាក់នៅ ការកក់ ស្ថានភាពការទូទាត់ និងការជជែកកំសាន្ត។"
+    },
+    "pageTitles": {
+      "all": "ការជូនដំណឹង",
+      "unread": "ការជូនដំណឹងមិនទាន់អាន",
+      "read": "ការជូនដំណឹងបានអាន"
+    },
+    "empty": {
+      "allTitle": "មិនទាន់មានការជូនដំណឹង",
+      "unreadTitle": "មិនមានការជូនដំណឹងមិនទាន់អាន",
+      "readTitle": "មិនមានការជូនដំណឹងបានអាន",
+      "allMessage": "បច្ចុប្បន្នភាពសំខាន់ៗអំពីការកក់ ការទូទាត់ អចលនទ្រព្យ និងគណនីនឹងបង្ហាញនៅទីនេះ។",
+      "filteredMessage": "សាកល្បងប្តូរតម្រង ដើម្បីមើលការជូនដំណឹងផ្សេងទៀត។",
+      "exploreProperties": "រុករកអចលនទ្រព្យ"
+    },
+    "types": {
+      "reservation_created": "បានបង្កើតការកក់",
+      "reservation_confirmed": "បានបញ្ជាក់ការកក់",
+      "reservation_cancelled": "បានបោះបង់ការកក់",
+      "payment_submitted": "បានដាក់ស្នើការទូទាត់",
+      "payment_verified": "បានផ្ទៀងផ្ទាត់ការទូទាត់",
+      "payment_rejected": "បានបដិសេធការទូទាត់",
+      "payment_refunded": "បានសងប្រាក់វិញ",
+      "property_approved": "បានអនុម័តអចលនទ្រព្យ",
+      "property_rejected": "បានបដិសេធអចលនទ្រព្យ",
+      "password_changed": "បានប្តូរពាក្យសម្ងាត់",
+      "message_received": "សារថ្មី",
+      "system": "ប្រព័ន្ធ",
+      "default": "ការជូនដំណឹង"
+    },
+    "toast": {
+      "markAllRead": "បានសម្គាល់ការជូនដំណឹងទាំងអស់ថាអាន",
+      "markRead": "បានសម្គាល់ការជូនដំណឹងថាអាន",
+      "archived": "បានដាក់ការជូនដំណឹងក្នុងបណ្ណសារ"
+    },
+    "actions": {
+      "viewDetails": "មើលព័ត៌មានលម្អិត",
+      "viewBooking": "មើលការកក់",
+      "viewPayment": "មើលការទូទាត់",
+      "viewProperty": "មើលអចលនទ្រព្យ",
+      "viewChat": "មើលការសន្ទនា"
+    },
+    "metadata": {
+      "reservationId": "លេខសម្គាល់ការកក់",
+      "propertyName": "ឈ្មោះអចលនទ្រព្យ",
+      "propertyId": "លេខសម្គាល់អចលនទ្រព្យ",
+      "amount": "ចំនួនទឹកប្រាក់",
+      "checkInDate": "ថ្ងៃចូល",
+      "checkOutDate": "ថ្ងៃចេញ",
+      "status": "ស្ថានភាព"
+    },
+    "detailModal": {
+      "title": "ព័ត៌មានលម្អិតការជូនដំណឹង"
+    },
+    "errors": {
+      "load": "មិនអាចផ្ទុកការជូនដំណឹងបានទេ",
+      "update": "មិនអាចធ្វើបច្ចុប្បន្នភាពការជូនដំណឹងបានទេ",
+      "updateOne": "មិនអាចធ្វើបច្ចុប្បន្នភាពការជូនដំណឹងបានទេ",
+      "archive": "មិនអាចដាក់ការជូនដំណឹងក្នុងបណ្ណសារបានទេ"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "សូមស្វាគមន៍មកកាន់ស្រុកយើង",
+      "title": "ស្នាក់នៅក្នុងស្រុក,",
+      "titleHighlight": "បទពិសោធន៍កម្ពុជា",
+      "subtitle": "រកឃើញផ្ទះសំណាក់ វីឡា និងបាំងហ្គាឡូពិតប្រាកដនៅទូទាំងកម្ពុជា។ កក់ផ្ទាល់ជាមួយម្ចាស់ក្នុងស្រុកសម្រាប់បទពិសោធន៍ល្អបំផុត។"
+    },
+    "search": {
+      "city": "ទីក្រុង",
+      "allCities": "គ្រប់ទីក្រុង",
+      "checkIn": "ថ្ងៃចូល",
+      "checkOut": "ថ្ងៃចេញ",
+      "guests": "ភ្ញៀវ",
+      "type": "ប្រភេទកន្លែង",
+      "submit": "ស្វែងរក",
+      "checkInOut": "ថ្ងៃចូល​ / ថ្ងៃចេញ",
+      "properties": "អចលនទ្រព្យ",
+      "happyGuests": "ភ្ញៀវវត្ថុសប្បាយរីករាយ",
+      "cities": "ទីក្រុង"
+    },
+    "cities": {
+      "phnomPenh": "ភ្នំពេញ",
+      "siemReap": "សៀមរាប",
+      "sihanoukville": "សីហនុ",
+      "battambang": "បាត់ដំបង",
+      "kampot": "កំពត"
+    },
+    "categories": {
+      "eyebrow": "រុករកតាមប្រភេទ",
+      "title": "អ្នកកំពុងស្វែងរកអ្វី?",
+      "guesthouse": "ផ្ទះសំណាក់",
+      "villa": "វីឡា",
+      "bungalow": "បាំងហ្គាឡូ",
+      "apartment": "អាផាតមិន",
+      "resort": "រីស័រត",
+      "hostel": "ហូស្តែល",
+      "hotel": "សណ្ឋាគារ",
+      "places": "កន្លែង",
+      "homestay": "ស្នាក់នៅផ្ទះមូលដ្ឋាន"
+    },
+    "featured": {
+      "eyebrow": "ណែនាំសម្រាប់អ្នក",
+      "title": "កន្លែងស្នាក់នៅណែនាំសម្រាប់អ្នក",
+      "viewAll": "មើលទាំងអស់",
+      "perNight": "យប់",
+      "reviews": "មតិយោបល់",
+      "subtitle": "កន្លែងស្នាក់នៅដែលត្រូវបានជ្រើសរើសយ៉ាងសម្រិតសម្រាំង ផ្អែកលើមតិយោបល់ល្អៗ និងបទពិសោធន៍ភ្ញៀវដ៏អស្ចារ្យ",
+      "exploreAll": "រុករកកន្លែងស្នាក់នៅទាំងអស់",
+      "loading": "កំពុងផ្ទុកកន្លែងស្នាក់នៅពិសេស...",
+      "emptyTitle": "មិនមានកន្លែងស្នាក់នៅ",
+      "emptyDesc": "មិនមានកន្លែងស្នាក់នៅដែលបានអនុម័តក្នុងប្រភេទនេះទេ។ សាកល្បងជ្រើសរើសផ្ទាំងផ្សេង ឬចុចតំណរុករក ដើម្បីស្វែងរកទីតាំងទាំងអស់។",
+      "guestFavorite": "ចំណូលចិត្តភ្ញៀវ",
+      "newListing": "ថ្មី",
+      "new": "ថ្មី",
+      "freeCancellation": "បោះបង់ដោយឥតគិតថ្លៃ",
+      "loginToSave": "សូមចូលគណនី ដើម្បីរក្សាទុកអចលនទ្រព្យក្នុងបញ្ជីប្រាថ្នា",
+      "addedToWishlist": "បានបន្ថែម \"{name}\" ក្នុងបញ្ជីប្រាថ្នា!",
+      "addedToWishlistGeneric": "បានបន្ថែមក្នុងបញ្ជីប្រាថ្នា!",
+      "removedFromWishlist": "បានដក \"{name}\" ចេញពីបញ្ជីប្រាថ្នា!",
+      "removedFromWishlistGeneric": "បានដកចេញពីបញ្ជីប្រាថ្នា!",
+      "wishlistError": "មិនអាចធ្វើបច្ចុប្បន្នភាពបញ្ជីប្រាថ្នាសម្រាប់ \"{name}\"",
+      "wishlistErrorGeneric": "មិនអាចធ្វើបច្ចុប្បន្នភាពបញ្ជីប្រាថ្នា",
+      "stay": "កន្លែងស្នាក់នៅ",
+      "badges": {
+        "topRated": "វាយតម្លៃខ្ពស់បំផុត",
+        "mostPopular": "ពេញនិយមបំផុត",
+        "topPicks": "ជម្រើសល្អបំផុត",
+        "bestValue": "តម្លៃល្អបំផុត"
+      },
+      "amenities": {
+        "freeWifi": "Wi-Fi ឥតគិតថ្លៃ",
+        "swimmingPool": "អាងហែលទឹក",
+        "garden": "សួនច្បារ",
+        "beachAccess": "ចូលដល់ឆ្នេរ"
+      }
+    },
+    "destinations": {
+      "eyebrow": "គោលដៅពេញនិយម",
+      "title": "ស្វែងរកទីក្រុងពេញនិយម",
+      "subtitle": "ពីរាជធានីដ៏រវល់ទៅកាន់ទីក្រុងឆ្នេរដ៏ស្ងប់ស្ងាត់ — កម្ពុជាកំពុងរង់ចាំ។",
+      "viewAll": "មើលទាំងអស់",
+      "properties": "អចលនទ្រព្យ",
+      "cities": {
+        "phnomPenh": "ភ្នំពេញ",
+        "siemReap": "សៀមរាប",
+        "sihanoukville": "សីហនុ",
+        "battambang": "បាត់ដំបង",
+        "kampot": "កំពត"
+      }
+    },
+    "steps": {
+      "eyebrow": "ដំណើរការសាមញ្ញ",
+      "title": "កក់ក្នុង ៣ ជំហានងាយស្រួល",
+      "subtitle": "រក្សាទុកការស្នាក់នៅដ៏ល្អឥតខ្ចោះក្នុងរយៈពេលប៉ុន្មាននាទី។",
+      "step1": {
+        "title": "ស្វែងរក និងត្រង",
+        "desc": "បញ្ចូលគោលដៅ និងកាលបរិច្ឆេទធ្វើដំណើររបស់អ្នក។ ប្រើតម្រងដើម្បីរកប្រភេទកន្លែងស្នាក់នៅដ៏សមស្របក្នុងថវិការបស់អ្នក។"
+      },
+      "step2": {
+        "title": "ជ្រើសរើស និងពិនិត្យ",
+        "desc": "រុករកបញ្ជីលម្អិតជាមួយរូបថតពិតប្រាកដ សម្ភារៈ ប្រភេទបន្ទប់ និងការវាយតម្លៃពីភ្ញៀវវត្ថុ។"
+      },
+      "step3": {
+        "title": "កក់ និងបង់ប្រាក់សុវត្ថិភាព",
+        "desc": "រក្សាទុកបន្ទប់របស់អ្នកជាមួយការទូទាត់អនឡាញសុវត្ថិភាព។ ទទួលការបញ្ជាក់ភ្លាមៗទៅអ៊ីមែលរបស់អ្នក។"
+      }
+    },
+    "testimonials": {
+      "eyebrow": "រឿងរ៉ាវអ្នកដំណើរ",
+      "title": "អ្វីដែលភ្ញៀវវត្ថុរបស់យើងនិយាយ",
+      "months": {
+        "january": "មករា",
+        "february": "កុម្ភៈ",
+        "march": "មីនា",
+        "april": "មេសា",
+        "may": "ឧសភា",
+        "june": "មិថុនា",
+        "july": "កក្កដា",
+        "august": "សីហា",
+        "september": "កញ្ញា",
+        "october": "តុលា",
+        "november": "វិច្ឆិកា",
+        "december": "ធ្នូ"
+      }
+    },
+    "features": {
+      "eyebrow": "ហេតុអ្វីជ្រើសស្រុកយើង",
+      "title": "ហេតុអ្វីត្រូវជ្រើសយើង?",
+      "subtitle": "យើងភ្ជាប់អ្នកធ្វើដំណើរជាមួយការស្នាក់នៅក្នុងស្រុកពិតប្រាកដនៅទូទាំងកម្ពុជា។",
+      "local": {
+        "title": "១០០% ក្នុងស្រុក",
+        "desc": "អចលនទ្រព្យគ្រប់ទីកន្លែងគ្រប់គ្រងដោយម្ចាស់ជាជនជាតិខ្មែរ។"
+      },
+      "verified": {
+        "title": "បញ្ជីបានផ្ទៀងផ្ទាត់",
+        "desc": "អចលនទ្រព្យទាំងអស់ត្រូវបានផ្ទៀងផ្ទាត់គុណភាព និងសុវត្ថិភាព។"
+      },
+      "price": {
+        "title": "តម្លៃល្អបំផុត",
+        "desc": "គ្មានថ្លៃលាក់បាំង។ កក់ផ្ទាល់ជាមួយម្ចាស់សម្រាប់តម្លៃល្អបំផុត។"
+      },
+      "support": {
+        "title": "គាំទ្រ ២៤/៧",
+        "desc": "ក្រុមការងាររបស់យើងរួចរាល់ជានិច្ចដើម្បីជួយអ្នក។"
+      }
+    },
+    "whyUs": {
+      "eyebrow": "ហេតុអ្វីជ្រើសស្រុកយើង",
+      "title": "បង្កើតសម្រាប់កម្ពុជា,",
+      "titleHighlight": "ដែលអ្នកដំណើរចូលចិត្ត",
+      "subtitle": "ស្រុកយើងត្រូវបានបង្កើតឡើងដើម្បីភ្ជាប់កន្លែងស្នាក់នៅក្នុងស្រុករបស់កម្ពុជាជាមួយអ្នកដំណើរដែលស្វែងរកបទពិសោធន៍ពិតប្រាកដ។",
+      "happyGuests": "ភ្ញៀវវត្ថុសប្បាយរីករាយជាង ២៨,០០០ នាក់",
+      "features": {
+        "verified": {
+          "title": "បញ្ជីបានផ្ទៀងផ្ទាត់",
+          "desc": "អចលនទ្រព្យទាំងអស់ត្រូវបានពិនិត្យ និងអនុម័តដោយក្រុមការងារមុននឹងដាក់បង្ហាញ។"
+        },
+        "quality": {
+          "title": "ការធានាគុណភាព",
+          "desc": "ការវាយតម្លៃ និងរូបថតពិតប្រាកដពីភ្ញៀវវត្ថុធានាឱ្យអ្នកដឹងច្បាស់អំពីអ្វីដែលអ្នកកំពុងកក់។"
+        },
+        "support": {
+          "title": "ការគាំទ្រក្នុងស្រុក",
+          "desc": "ការគាំទ្រអតិថិជនដែលនិយាយភាសាខ្មែរដើម្បីជួយអ្នកក្នុងការស្នាក់នៅ។"
+        },
+        "price": {
+          "title": "ការសន្យាតម្លៃល្អបំផុត",
+          "desc": "កក់ផ្ទាល់តាមរយៈស្រុកយើង ហើយទទួលបានអត្រាល្អបំផុតដែលមាន។"
+        }
+      }
+    },
+    "cta": {
+      "title": "រួចរាល់ដើម្បីរុករកកម្ពុជា?",
+      "subtitle": "ចូលរួមជាមួយអ្នកធ្វើដំណើររាប់ពាន់នាក់ដែលបានរកឃើញការស្នាក់នៅពិតប្រាកដនៅកម្ពុជា។",
+      "browse": "រុករកអចលនទ្រព្យ",
+      "register": "បង្កើតគណនី",
+      "ownerTitle": "តើអ្នកជាម្ចាស់អចលនទ្រព្យទេ?",
+      "ownerSubtitle": "ចូលរួមជាមួយម្ចាស់អចលនទ្រព្យជាង ៨០០ នាក់នៅស្រុកយើង។ ចុះបញ្ជីសណ្ឋាគារ ផ្ទះសំណាក់ វីឡា ឬផ្ទះស្នាក់នៅរបស់អ្នក។",
+      "listButton": "ចុះបញ្ជីអចលនទ្រព្យឥតគិតថ្លៃ",
+      "feature1": "ចុះបញ្ជីឥតគិតថ្លៃ",
+      "feature2": "គ្មានថ្លៃដំឡើង",
+      "feature3": "គ្រប់គ្រងពេញលេញ",
+      "feature4": "ការកក់ផ្ទាល់"
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "អំពីយើង",
+      "title": "យើងធ្វើឱ្យការស្នាក់នៅរបស់អ្នក",
+      "titleHighlight": "សាមញ្ញ និងគួរឱ្យចងចាំ",
+      "subtitle": "ស្រុកយើង Booking គឺជាវេទិកាដែលភ្ជាប់អ្នកធ្វើដំណើរជាមួយកន្លែងស្នាក់នៅដែលអាចទុកចិត្តបាននៅទូទាំងកម្ពុជា។",
+      "exploreBtn": "រុករកអចលនទ្រព្យ",
+      "contactBtn": "ទំនាក់ទំនងយើង"
+    },
+    "story": {
+      "eyebrow": "រឿងរ៉ាវរបស់យើង",
+      "title": "បង្កើតសម្រាប់កម្ពុជា,",
+      "titleHighlight": "ដោយជនជាតិខ្មែរ",
+      "desc": "ស្រុកយើង Booking កើតឡើងពីគំនិតសាមញ្ញ — ដើម្បីធ្វើឱ្យអ្នកធ្វើដំណើរអាចស្វែងរកការស្នាក់នៅក្នុងស្រុកពិតប្រាកដនៅទូទាំងកម្ពុជាបានងាយស្រួល ខណៈដែលជួយម្ចាស់អចលនទ្រព្យទៅដល់ភ្ញៀវវត្ថុច្រើនជាងមុន។",
+      "feature1": {
+        "title": "ការកក់ងាយស្រួល និងឆាប់រហ័ស",
+        "desc": "កក់កន្លែងស្នាក់នៅរបស់អ្នកដោយគ្រាន់តែចុចពីរបីដង នៅគ្រប់ពេលវេលា និងគ្រប់ទីកន្លែង។"
+      },
+      "feature2": {
+        "title": "ការជ្រើសរើសបន្ទប់ល្អបំផុត",
+        "desc": "រុករកបន្ទប់ និងអចលនទ្រព្យជាច្រើនប្រភេទដែលសមស្របនឹងថវិកា និងភាពស្រួលរបស់អ្នក។"
+      },
+      "discoverBtn": "រៀនបន្ថែម"
+    },
+    "stats": {
+      "eyebrow": "ផលប៉ះពាល់របស់យើងជាលេខ",
+      "title": "អ្វីដែលជំរុញយើងរាល់ថ្ងៃ",
+      "properties": "អចលនទ្រព្យ",
+      "travelers": "អតិថិជនសប្បាយរីករាយ",
+      "bookings": "ការកក់",
+      "rating": "ការវាយតម្លៃអតិថិជន"
+    },
+    "mission": {
+      "eyebrow": "អ្វីដែលយើងតំណាង",
+      "sectionTitle": "បេសកកម្ម និងចក្ខុវិស័យ",
+      "title": "បេសកកម្មរបស់យើង",
+      "desc": "ធ្វើឱ្យការស្វែងរកការស្នាក់នៅមានភាពស្ងប់ស្ងាត់ គួរឱ្យទុកចិត្ត និងងាយស្រួលសម្រាប់អ្នកធ្វើដំណើរ និងម្ចាស់អចលនទ្រព្យនៅទូទាំងកម្ពុជា។"
+    },
+    "vision": {
+      "title": "ចក្ខុវិស័យរបស់យើង",
+      "desc": "បង្កើតវេទិកាកក់ដែលមានអត្តសញ្ញាណខ្មែរច្បាស់លាស់ ខណៈដែលមានភាពស្អាត ទំនើប និងរួចរាល់សម្រាប់ការពង្រីក។"
+    },
+    "why": {
+      "eyebrow": "ហេតុអ្វីជ្រើសស្រុកយើង",
+      "title": "ហេតុអ្វីត្រូវជ្រើសយើង?",
+      "subtitle": "យើងរួមបញ្ចូលកន្លែងស្នាក់នៅក្នុងស្រុកដែលអាចទុកចិត្តបាន តម្លៃច្បាស់លាស់ និងការគាំទ្រឆាប់រហ័ស ដើម្បីឱ្យការកក់នៅទូទាំងកម្ពុជាមានភាពងាយស្រួល និងច្បាស់តាំងពីការចុចដំបូង។",
+      "local": {
+        "title": "១០០% ក្នុងស្រុក",
+        "desc": "អចលនទ្រព្យគ្រប់ទីកន្លែងគ្រប់គ្រងដោយម្ចាស់ជាជនជាតិខ្មែរ។"
+      },
+      "verified": {
+        "title": "បញ្ជីបានផ្ទៀងផ្ទាត់",
+        "desc": "អចលនទ្រព្យទាំងអស់ត្រូវបានផ្ទៀងផ្ទាត់គុណភាព និងសុវត្ថិភាព។"
+      },
+      "price": {
+        "title": "តម្លៃល្អបំផុត",
+        "desc": "គ្មានថ្លៃលាក់បាំង។ កក់ផ្ទាល់ជាមួយម្ចាស់សម្រាប់តម្លៃល្អបំផុត។"
+      },
+      "support": {
+        "title": "គាំទ្រ ២៤/៧",
+        "desc": "ក្រុមការងាររបស់យើងរួចរាល់ជានិច្ចដើម្បីជួយអ្នក។"
+      }
+    },
+    "team": {
+      "eyebrow": "មនុស្សដែលនៅពីក្រោយ",
+      "title": "ស្គាល់ក្រុមការងាររបស់យើង",
+      "subtitle": "ក្រុមជនជាតិខ្មែរដែលមានចិត្តចង់បង្កើតអនាគតនៃការទេសចរណ៍ក្នុងស្រុក។",
+      "defaultBio": "ផ្តោតលើការបង្កើតមុខងារដែលអាចទុកចិត្តបាន និងងាយស្រួលប្រើសម្រាប់កូដរួមរបស់ក្រុម។",
+      "members": {
+        "leakhena": {
+          "name": "ប៊ូ លក្ខិណា",
+          "role": "អ្នកអភិវឌ្ឍន៍ Full-stack",
+          "bio": "អភិវឌ្ឍ និងថែទាំមុខងារនៅគ្រប់ស្រទាប់ ចាប់ពីតក្កវិជ្ជាមូលដ្ឋានទិន្នន័យរហូតដល់ចំណុចប្រទាក់ដែលអ្នកដំណើរប្រើប្រាស់រាល់ថ្ងៃ។"
+        },
+        "sambath": {
+          "name": "អន សម្បត្តិ",
+          "role": "អ្នកអភិវឌ្ឍន៍ Frontend",
+          "bio": "រចនាចំណុចប្រទាក់ដែលអ្នកដំណើរប្រើប្រាស់ ដោយផ្តោតលើភាពច្បាស់លាស់ និងភាពងាយស្រួលប្រើ។"
+        },
+        "meoun-chan-sambath": {
+          "name": "មឿន ចាន់សំបាត់",
+          "role": "អ្នកដឹកនាំ និងអ្នកអភិវឌ្ឍន៍ Full-stack",
+          "bio": "ដឹកនាំទិសដៅបច្ចេកទេសរបស់ក្រុម ព្រមទាំងចូលរួមចំណែកទាំងផ្នែក Frontend និង Backend។"
+        },
+        "ei-visal": {
+          "name": "អ៊ី វិសាល",
+          "role": "អ្នកអភិវឌ្ឍន៍ Backend",
+          "bio": "អភិវឌ្ឍប្រព័ន្ធខាងក្រោយដែលរក្សាការកក់ ការទូទាត់ និងទិន្នន័យអចលនទ្រព្យឱ្យដំណើរការបានយ៉ាងទុកចិត្តបាន។"
+        },
+        "houn-thanun": {
+          "name": "ហួន ថានុន",
+          "role": "អ្នកអភិវឌ្ឍន៍ Frontend",
+          "bio": "រចនាចំណុចប្រទាក់ដែលឆ្លើយតបលឿន និងងាយប្រើ ធ្វើឱ្យការកក់មានអារម្មណ៍ស្រួល។"
+        },
+        "an-menghour": {
+          "name": "អាន ម៉េងហ៊ួ",
+          "role": "អ្នកអភិវឌ្ឍន៍ Backend",
+          "bio": "ធ្វើការលើហេដ្ឋារចនាសម្ព័ន្ធខាងក្រោយ ដែលជំរុញការកក់ និងទិន្នន័យអចលនទ្រព្យ។"
+        }
+      }
+    },
+    "cta": {
+      "title": "ចង់ដឹងបន្ថែមទេ?",
+      "subtitle": "ទំនាក់ទំនងក្រុមការងាររបស់យើង ឬចាប់ផ្តើមរុករកអចលនទ្រព្យថ្ងៃនេះ។",
+      "contact": "ទំនាក់ទំនងយើង",
+      "browse": "រុករកអចលនទ្រព្យ"
+    },
+    "thanks": {
+      "title": "សេចក្តីថ្លែងអំណរគុណ",
+      "subtitle": "សូមថ្លែងអំណរគុណយ៉ាងជ្រាលជ្រៅជូនចំពោះ",
+      "message": "ក្រសួងប្រៃសណីយ៍និងទូរគមនាគមន៍ មូលនិធិ ស.អ. និងថ្នាក់បណ្តុះបណ្តាលបច្ចេកវិទ្យាអាន ANT ក្រុមរបស់យើងមានអារម្មណ៍សោមនស្សរីករាយដែលទទួលបានអាហារូបករណ៍លើជំនាញអភិវឌ្ឍន៍គេហទំព័រ។ អាហារូបករណ៍នេះពិតជាបានជួយសម្រាលបន្ទុកហិរញ្ញវត្ថុនៃការចំណាយការសិក្សាដល់ក្រុមរបស់យើងទាំងអស់គ្នា។ ក្រុមរបស់យើងនឹងប្ដេជ្ញាខិតខំប្រឹងប្រែងសិក្សាដើម្បីកសាងសមត្ថភាពក៏អាចចូលរួមចំណែកសង្គមនាពេលថ្ងៃអនាគត។"
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "ទំនាក់ទំនង",
+      "title": "ត្រូវការជំនួយអំពីការស្នាក់នៅមែនទេ?",
+      "titleHighlight": "និយាយជាមួយក្រុមការងារយើង",
+      "subtitle": "យើងជួយអ្នកធ្វើដំណើរកក់ដោយមានទំនុកចិត្ត និងជួយម្ចាស់អចលនទ្រព្យភ្ជាប់ជាមួយភ្ញៀវទូទាំងកម្ពុជា។",
+      "browseBtn": "មើលអចលនទ្រព្យ",
+      "callBtn": "ហៅទៅក្រុមជំនួយ"
+    },
+    "info": {
+      "office": {
+        "title": "ការិយាល័យ",
+        "value": "ភ្នំពេញ, កម្ពុជា"
+      },
+      "phone": {
+        "title": "ទូរស័ព្ទ"
+      },
+      "hours": {
+        "title": "ម៉ោងធ្វើការ",
+        "value": "រៀងរាល់ថ្ងៃ, 9:00 ព្រឹក - 7:00 ល្ងាច"
+      },
+      "email": {
+        "title": "អ៊ីមែល"
+      }
+    },
+    "details": {
+      "eyebrow": "ព័ត៌មានទំនាក់ទំនង",
+      "title": "យើងរួចរាល់ក្នុងការជួយ",
+      "subtitle": "ផ្ញើសារមកយើងសម្រាប់ជំនួយការកក់ ការចុះបញ្ជីអចលនទ្រព្យ ឬសំណួរអំពីភាពជាដៃគូ។ ក្រុមការងារក្នុងស្រុករបស់យើងនឹងឆ្លើយតបឆាប់ៗ។"
+    },
+    "form": {
+      "eyebrow": "ផ្ញើសារ",
+      "title": "ប្រាប់យើងពីអ្វីដែលអ្នកត្រូវការ",
+      "subtitle": "ចែករំលែកព័ត៌មានខ្លីៗ ហើយយើងនឹងណែនាំអ្នកទៅជំហានបន្ទាប់។",
+      "name": "ឈ្មោះ",
+      "namePlaceholder": "ឈ្មោះរបស់អ្នក",
+      "email": "អ៊ីមែល",
+      "emailPlaceholder": "you{'@'}example.com",
+      "subject": "ប្រធានបទ",
+      "subjectPlaceholder": "ជំនួយការកក់ ការចុះបញ្ជី ឬភាពជាដៃគូ...",
+      "message": "សារ",
+      "messagePlaceholder": "សរសេរសាររបស់អ្នក...",
+      "agree": "ខ្ញុំយល់ព្រមតាមគោលការណ៍ឯកជនភាព។",
+      "submit": "ផ្ញើសារ",
+      "alertAgree": "សូមយល់ព្រមតាមគោលការណ៍ឯកជនភាពជាមុនសិន។"
+    },
+    "support": {
+      "eyebrow": "របៀបដែលយើងអាចជួយ",
+      "title": "ជំនួយសម្រាប់គ្រប់ជំហាន",
+      "subtitle": "មិនថាអ្នកកំពុងរៀបចំដំណើរ ឬត្រៀមទទួលភ្ញៀវទេ យើងធ្វើឱ្យការទំនាក់ទំនងសាមញ្ញ និងមានប្រយោជន៍។",
+      "booking": {
+        "title": "ជំនួយការកក់",
+        "desc": "សំណួរអំពីបន្ទប់ ការកក់ ការទូទាត់ ឬព័ត៌មានចូលស្នាក់នៅ។"
+      },
+      "partners": {
+        "title": "ដៃគូអចលនទ្រព្យ",
+        "desc": "ជំនួយសម្រាប់ម្ចាស់ដែលចង់ចុះបញ្ជី និងគ្រប់គ្រងកន្លែងស្នាក់នៅលើ SrokYerng។"
+      },
+      "trusted": {
+        "title": "ជំនួយគួរឱ្យទុកចិត្ត",
+        "desc": "ជំនួយក្នុងស្រុកដែលធ្វើឱ្យសារទាំងអស់ច្បាស់លាស់ និងអនុវត្តបាន។"
+      }
+    },
+    "cta": {
+      "eyebrow": "ម្ចាស់អចលនទ្រព្យ",
+      "title": "បម្លែងអចលនទ្រព្យរបស់អ្នកទៅជាការកក់",
+      "subtitle": "ចុះបញ្ជីសណ្ឋាគារ ផ្ទះសំណាក់ វីឡា ឬផ្ទះស្នាក់នៅរបស់អ្នក ហើយទៅដល់អ្នកធ្វើដំណើរដែលកំពុងស្វែងរកកន្លែងស្នាក់នៅគួរឱ្យទុកចិត្តនៅកម្ពុជា។",
+      "button": "ចុះបញ្ជីអចលនទ្រព្យ"
+    }
+  },
+  "privacy": {
+    "hero": {
+      "eyebrow": "គោលការណ៍ឯកជនភាព",
+      "title": "របៀបដែល SrokYerng Booking ការពារព័ត៌មានរបស់អ្នក",
+      "subtitle": "គោលការណ៍នេះពន្យល់អំពីព័ត៌មានដែលយើងប្រមូល របៀបដែលយើងប្រើប្រាស់ និងជម្រើសរបស់អ្នកពេលប្រើវេទិកាកក់របស់យើង។",
+      "updatedLabel": "បានធ្វើបច្ចុប្បន្នភាពចុងក្រោយ",
+      "updatedDate": "29 ឧសភា 2026",
+      "note": "យើងរក្សាទំព័រនេះឱ្យច្បាស់ ដើម្បីឱ្យអ្នកធ្វើដំណើរ និងម្ចាស់អចលនទ្រព្យយល់អំពីការអនុវត្តឯកជនភាពរបស់យើងបានងាយស្រួល។"
+    },
+    "highlights": {
+      "security": {
+        "title": "សុវត្ថិភាពតាំងពីការរចនា",
+        "desc": "យើងប្រើវិធានការសមស្របដើម្បីការពារទិន្នន័យគណនី ការកក់ និងការទំនាក់ទំនង។"
+      },
+      "control": {
+        "title": "ជម្រើសលើទិន្នន័យរបស់អ្នក",
+        "desc": "អ្នកអាចទាក់ទងយើងដើម្បីពិនិត្យ កែតម្រូវ ឬស្នើសុំលុបព័ត៌មានផ្ទាល់ខ្លួនរបស់អ្នក។"
+      },
+      "transparent": {
+        "title": "ការប្រើប្រាស់ច្បាស់លាស់",
+        "desc": "យើងប្រើទិន្នន័យដើម្បីគាំទ្រការកក់ កែលម្អគុណភាពសេវា និងរក្សាវេទិកាឱ្យអាចទុកចិត្តបាន។"
+      }
+    },
+    "contents": "ផ្នែកគោលការណ៍",
+    "sections": {
+      "information": {
+        "title": "ព័ត៌មានដែលយើងប្រមូល",
+        "body": "យើងប្រមូលព័ត៌មានដែលអ្នកផ្តល់ដោយផ្ទាល់ និងព័ត៌មានដែលកើតឡើងពេលអ្នកប្រើ SrokYerng Booking។",
+        "points": {
+          "account": "ព័ត៌មានគណនី ដូចជា ឈ្មោះ អ៊ីមែល លេខទូរស័ព្ទ និងតួនាទី។",
+          "booking": "ព័ត៌មានការកក់ ដូចជា អចលនទ្រព្យ កាលបរិច្ឆេទ ភ្ញៀវ សារ និងស្ថានភាពការកក់។",
+          "payment": "កំណត់ត្រាទាក់ទងនឹងការទូទាត់ដែលត្រូវការសម្រាប់បញ្ជាក់ និងគ្រប់គ្រងការកក់។"
+        }
+      },
+      "usage": {
+        "title": "របៀបដែលយើងប្រើព័ត៌មាន",
+        "body": "យើងប្រើព័ត៌មានដើម្បីដំណើរការវេទិកា គាំទ្រអតិថិជន ជួយម្ចាស់អចលនទ្រព្យ និងកែលម្អបទពិសោធន៍កក់។",
+        "points": {
+          "service": "ដំណើរការការកក់ សកម្មភាពគណនី ការចុះបញ្ជីអចលនទ្រព្យ និងសំណើសេវា។",
+          "support": "ឆ្លើយសំណួរ ដោះស្រាយបញ្ហាការកក់ និងផ្តល់ជំនួយអតិថិជនក្នុងស្រុក។",
+          "safety": "រកឃើញការប្រើប្រាស់មិនត្រឹមត្រូវ បង្ការការក្លែងបន្លំ និងរក្សាបរិយាកាសកក់ដែលគួរឱ្យទុកចិត្ត។"
+        }
+      },
+      "sharing": {
+        "title": "ពេលណាយើងចែករំលែកព័ត៌មាន",
+        "body": "យើងចែករំលែកព័ត៌មានតែនៅពេលចាំបាច់សម្រាប់ផ្តល់សេវា បំពេញតម្រូវការច្បាប់ ឬការពារអ្នកប្រើប្រាស់។",
+        "points": {
+          "hosts": "ចែករំលែកព័ត៌មានការកក់ចាំបាច់ជាមួយម្ចាស់ ឬអ្នកគ្រប់គ្រងអចលនទ្រព្យ។",
+          "providers": "ធ្វើការជាមួយអ្នកផ្តល់សេវាដែលគាំទ្រ hosting ការទំនាក់ទំនង វិភាគ ឬការទូទាត់។",
+          "legal": "បង្ហាញព័ត៌មាននៅពេលច្បាប់តម្រូវ ឬដើម្បីការពារសិទ្ធិ និងសុវត្ថិភាព។"
+        }
+      },
+      "protection": {
+        "title": "របៀបដែលយើងការពារទិន្នន័យ",
+        "body": "យើងអនុវត្តការគ្រប់គ្រងជាក់ស្តែង ដើម្បីកាត់បន្ថយការចូលប្រើដោយគ្មានសិទ្ធិ ការប្រើប្រាស់ខុស ការបាត់បង់ ឬការបង្ហាញទិន្នន័យផ្ទាល់ខ្លួន។",
+        "points": {
+          "access": "កំណត់ការចូលប្រើទៅតែបុគ្គល និងប្រព័ន្ធដែលត្រូវការទិន្នន័យដើម្បីផ្តល់សេវា។",
+          "review": "ពិនិត្យសកម្មភាពវេទិកា និងវិធានការបច្ចេកទេសពេលផលិតផលអភិវឌ្ឍ។",
+          "retention": "រក្សាព័ត៌មានត្រឹមតែរយៈពេលដែលត្រូវការសម្រាប់សេវា ច្បាប់ និងប្រតិបត្តិការ។"
+        }
+      },
+      "rights": {
+        "title": "សិទ្ធិរបស់អ្នក",
+        "body": "អ្នកអាចទាក់ទងយើងអំពីព័ត៌មានផ្ទាល់ខ្លួនរបស់អ្នក ហើយយើងនឹងឆ្លើយតបតាមតម្រូវការដែលអនុវត្ត។",
+        "points": {
+          "access": "ស្នើសុំច្បាប់ចម្លងព័ត៌មានទាក់ទងនឹងគណនី ឬការកក់របស់អ្នក។",
+          "correct": "ស្នើសុំកែតម្រូវ ប្រសិនបើព័ត៌មានរបស់អ្នកមិនត្រឹមត្រូវ ឬមិនពេញលេញ។",
+          "delete": "ស្នើសុំលុបនៅពេលព័ត៌មានមិនចាំបាច់ ឬមិនត្រូវបានតម្រូវដោយច្បាប់ទៀត។"
+        }
+      }
+    },
+    "contact": {
+      "eyebrow": "សំណួរ",
+      "title": "ត្រូវការជំនួយអំពីឯកជនភាពមែនទេ?",
+      "subtitle": "ប្រសិនបើអ្នកមានសំណួរអំពីគោលការណ៍នេះ ឬព័ត៌មានរបស់អ្នក សូមទាក់ទងក្រុមជំនួយរបស់យើង ហើយយើងនឹងជួយអ្នកទៅជំហានបន្ទាប់។",
+      "button": "ទាក់ទងយើង"
+    }
+  },
+  "terms": {
+    "hero": {
+      "eyebrow": "លក្ខខណ្ឌសេវាកម្ម",
+      "title": "ច្បាប់សម្រាប់ប្រើប្រាស់ SrokYerng Booking",
+      "subtitle": "លក្ខខណ្ឌទាំងនេះពន្យល់ពីរបៀបដែលអ្នកធ្វើដំណើរ ម្ចាស់អចលនទ្រព្យ និង SrokYerng Booking ធ្វើការជាមួយគ្នាពេលប្រើវេទិការបស់យើង។",
+      "updatedLabel": "បានធ្វើបច្ចុប្បន្នភាពចុងក្រោយ",
+      "updatedDate": "29 ឧសភា 2026",
+      "note": "សូមអានលក្ខខណ្ឌទាំងនេះមុនពេលធ្វើការកក់ បង្កើតគណនី ឬចុះបញ្ជីអចលនទ្រព្យ។"
+    },
+    "highlights": {
+      "clear": {
+        "title": "ការរំពឹងទុកច្បាស់លាស់",
+        "desc": "យើងពន្យល់ពីការទទួលខុសត្រូវរបស់ភ្ញៀវ ម្ចាស់អចលនទ្រព្យ និងវេទិការបស់យើងដោយភាសាងាយយល់។"
+      },
+      "trust": {
+        "title": "ការប្រើប្រាស់គួរឱ្យទុកចិត្ត",
+        "desc": "អ្នកប្រើប្រាស់ត្រូវផ្តល់ព័ត៌មានត្រឹមត្រូវ និងប្រើវេទិកាដោយគោរព។"
+      },
+      "payment": {
+        "title": "ការទូទាត់ការកក់",
+        "desc": "តម្លៃ ថ្លៃសេវា ការបញ្ជាក់ និងការសងប្រាក់វិញ អនុវត្តតាមច្បាប់ដែលបង្ហាញពេលកក់។"
+      }
+    },
+    "contents": "ផ្នែកលក្ខខណ្ឌ",
+    "sections": {
+      "acceptance": {
+        "title": "ការយល់ព្រមលើលក្ខខណ្ឌទាំងនេះ",
+        "body": "ដោយប្រើ SrokYerng Booking អ្នកយល់ព្រមអនុវត្តតាមលក្ខខណ្ឌទាំងនេះ និងគោលការណ៍ណាមួយដែលបង្ហាញពេលអ្នកប្រើវេទិកា។",
+        "points": {
+          "use": "អ្នកត្រូវប្រើវេទិកាសម្រាប់គោលបំណងស្របច្បាប់ ដូចជា ការកក់ ការចុះបញ្ជី ឬការគ្រប់គ្រងគណនី។",
+          "account": "អ្នកទទួលខុសត្រូវក្នុងការរក្សាព័ត៌មានគណនីរបស់អ្នកឱ្យត្រឹមត្រូវ និងមានសុវត្ថិភាព។",
+          "updates": "យើងអាចធ្វើបច្ចុប្បន្នភាពលក្ខខណ្ឌទាំងនេះនៅពេលចាំបាច់ ហើយនឹងរក្សាកំណែចុងក្រោយនៅលើទំព័រនេះ។"
+        }
+      },
+      "bookings": {
+        "title": "ការកក់ និងការស្នាក់នៅ",
+        "body": "ការកក់អាស្រ័យលើភាពទំនេរ ច្បាប់របស់អចលនទ្រព្យ និងព័ត៌មានត្រឹមត្រូវពីភ្ញៀវ និងម្ចាស់អចលនទ្រព្យ។",
+        "points": {
+          "accuracy": "ភ្ញៀវគួរពិនិត្យកាលបរិច្ឆេទ ព័ត៌មានបន្ទប់ តម្លៃ និងគោលការណ៍ មុនបញ្ជាក់ការកក់។",
+          "confirmation": "ការកក់ត្រូវបានបញ្ជាក់តែពេលវេទិកា ឬម្ចាស់អចលនទ្រព្យបញ្ជាក់ការកក់ប៉ុណ្ណោះ។",
+          "rules": "ភ្ញៀវត្រូវអនុវត្តតាមច្បាប់ផ្ទះ សេចក្តីណែនាំចូលស្នាក់នៅ និងតម្រូវការសុវត្ថិភាពរបស់អចលនទ្រព្យ។"
+        }
+      },
+      "payments": {
+        "title": "ការទូទាត់ ថ្លៃសេវា និងការសងប្រាក់វិញ",
+        "body": "លក្ខខណ្ឌទូទាត់អាចខុសគ្នាតាមអចលនទ្រព្យ ប្រភេទការកក់ និងវិធីសាស្ត្រទូទាត់ដែលបង្ហាញពេលបង់ប្រាក់។",
+        "points": {
+          "pricing": "តម្លៃគួរត្រូវបានពិនិត្យមុនទូទាត់ ព្រោះអាចមានពន្ធ ថ្លៃសេវា ឬការបញ្ចុះតម្លៃ។",
+          "fees": "ថ្លៃសេវា ឬថ្លៃដំណើរការទូទាត់អាចត្រូវបានរួមបញ្ចូលនៅកន្លែងដែលបានបង្ហាញ។",
+          "refunds": "ការលុបចោល និងការសងប្រាក់វិញអនុវត្តតាមគោលការណ៍ដែលបង្ហាញសម្រាប់អចលនទ្រព្យ ឬការកក់ដែលបានជ្រើស។"
+        }
+      },
+      "responsibilities": {
+        "title": "ការទទួលខុសត្រូវរបស់អ្នកប្រើប្រាស់",
+        "body": "អ្នកធ្វើដំណើរ និងម្ចាស់អចលនទ្រព្យទាំងពីរជួយរក្សា SrokYerng Booking ឱ្យអាចទុកចិត្តបាន មានការគោរព និងមានប្រយោជន៍។",
+        "points": {
+          "guests": "ភ្ញៀវត្រូវផ្តល់ព័ត៌មានត្រឹមត្រូវ និងគោរពអចលនទ្រព្យ ម្ចាស់ និងបុគ្គលិក។",
+          "owners": "ម្ចាស់អចលនទ្រព្យត្រូវរក្សាបញ្ជី តម្លៃ ភាពទំនេរ និងព័ត៌មានអចលនទ្រព្យឱ្យត្រឹមត្រូវ។",
+          "content": "អ្នកប្រើប្រាស់មិនត្រូវបង្ហោះមាតិកាបំភាន់ គ្រោះថ្នាក់ ខុសច្បាប់ ឬគ្មានសិទ្ធិឡើយ។"
+        }
+      },
+      "limitations": {
+        "title": "ដែនកំណត់ និងវិវាទ",
+        "body": "យើងខិតខំរក្សាវេទិកាឱ្យអាចទុកចិត្តបាន ប៉ុន្តែសេវាខ្លះអាស្រ័យលើម្ចាស់អចលនទ្រព្យ អ្នកផ្តល់សេវាទូទាត់ និងប្រព័ន្ធខាងក្រៅ។",
+        "points": {
+          "availability": "យើងមិនអាចធានាថាអចលនទ្រព្យ តម្លៃ ឬសេវាទាំងអស់នឹងមានជានិច្ចទេ។",
+          "thirdParty": "ការទូទាត់ ផែនទី សារ ឬការភ្ជាប់ខ្លះអាចត្រូវបានផ្តល់ដោយសេវាភាគីទីបី។",
+          "disputes": "ប្រសិនបើមានវិវាទ សូមទាក់ទងយើង ដើម្បីឱ្យយើងជួយពិនិត្យបញ្ហា និងណែនាំជំហានបន្ទាប់។"
+        }
+      }
+    },
+    "contact": {
+      "eyebrow": "ត្រូវការការបញ្ជាក់?",
+      "title": "មានសំណួរអំពីលក្ខខណ្ឌទាំងនេះមែនទេ?",
+      "subtitle": "ប្រសិនបើមានចំណុចមិនច្បាស់ សូមទាក់ទងក្រុមការងាររបស់យើង មុនពេលកក់ ឬចុះបញ្ជីអចលនទ្រព្យ។",
+      "button": "ទាក់ទងយើង"
+    }
+  },
+  "propertiesPage": {
+    "hero": {
+      "title": "ស្វែងរកកន្លែងស្នាក់នៅដែលមានអារម្មណ៍ជិតស្និទ្ធ ស្ងប់ស្ងាត់ និងងាយស្រួលកក់",
+      "subtitle": "ស្វែងរកអចលនទ្រព្យដែលបានជ្រើសរើសសម្រាប់អ្នកនៅទូទាំងកម្ពុជា ជាមួយតម្រងសាមញ្ញ ការរៀបចំយ៉ាងយកចិត្តទុកដាក់ និងបទពិសោធន៍កក់ដែលកាន់តែងាយស្រួល។",
+      "smartBrowse": "ស្វែងរកឆ្លាតវៃ",
+      "shapeYourStay": "កំណត់ការស្នាក់នៅរបស់អ្នក",
+      "searchLabel": "ស្វែងរក",
+      "searchPlaceholder": "ស្វែងរកតាមទីក្រុង បរិយាកាស ឬឈ្មោះកន្លែងស្នាក់នៅ",
+      "staysReadyToBrowse": "មានកន្លែងស្នាក់នៅ {count} កន្លែងរួចរាល់សម្រាប់អ្នក",
+      "activeFiltersSummary": "តម្រងសកម្ម {count} - {location}"
+    },
+    "stats": {
+      "curatedStays": "កន្លែងដែលបានជ្រើសរើស",
+      "acrossCambodia": "ទូទាំងកម្ពុជា",
+      "averageRating": "ពិន្ទុមធ្យម",
+      "guestLovedListings": "កន្លែងដែលភ្ញៀវពេញចិត្ត"
+    },
+    "filters": {
+      "title": "តម្រង",
+      "refineTrip": "កែតម្រូវដំណើររបស់អ្នក",
+      "allStays": "កន្លែងស្នាក់នៅទាំងអស់",
+      "maxPricePerNight": "តម្លៃអតិបរមាក្នុងមួយយប់",
+      "minimumRating": "ពិន្ទុអប្បបរមា",
+      "all": "ទាំងអស់"
+    },
+    "sort": {
+      "label": "តម្រៀប",
+      "recommended": "ណែនាំ",
+      "priceLow": "តម្លៃ៖ ទាបទៅខ្ពស់",
+      "priceHigh": "តម្លៃ៖ ខ្ពស់ទៅទាប",
+      "guestRating": "ពិន្ទុភ្ញៀវ",
+      "options": {
+        "newest": "បន្ថែមថ្មីៗ",
+        "priceAsc": "តម្លៃ៖ ទាបទៅខ្ពស់",
+        "priceDesc": "តម្លៃ៖ ខ្ពស់ទៅទាប",
+        "ratingDesc": "ការវាយតម្លៃខ្ពស់បំផុត"
+      },
+      "switchToGrid": "ប្តូរទៅទិដ្ឋភាពក្រឡា",
+      "switchToList": "ប្តូរទៅទិដ្ឋភាពបញ្ជី"
+    },
+    "actions": {
+      "reset": "កំណត់ឡើងវិញ",
+      "browseStays": "មើលកន្លែងស្នាក់នៅ",
+      "grid": "ក្រឡា",
+      "list": "បញ្ជី",
+      "resetFilters": "សម្អាតតម្រង"
+    },
+    "results": {
+      "eyebrow": "លទ្ធផលស្វែងរក",
+      "title": "{count} កន្លែងស្នាក់នៅក្នុង {location}",
+      "allCambodia": "ទូទាំងកម្ពុជា"
+    },
+    "whyBrowse": {
+      "title": "ហេតុអ្វីស្វែងរកនៅទីនេះ",
+      "items": {
+        "verified": "កន្លែងស្នាក់នៅដែលបានផ្ទៀងផ្ទាត់ និងតម្លៃច្បាស់លាស់។",
+        "localFirst": "ជម្រើសដំបូងសម្រាប់កន្លែងស្នាក់នៅក្នុងស្រុក ទាំងទីក្រុង និងឆ្នេរ។",
+        "realFilters": "តម្រងដែលត្រូវនឹងការសម្រេចចិត្តធ្វើដំណើរពិតប្រាកដ។"
+      }
+    },
+    "cards": {
+      "saveProperty": "រក្សាទុកកន្លែងស្នាក់នៅ",
+      "night": "/យប់"
+    },
+    "empty": {
+      "eyebrow": "មិនមានលទ្ធផលត្រូវគ្នា",
+      "title": "សាកល្បងបន្ថយតម្រង",
+      "message": "មិនទាន់មានកន្លែងស្នាក់នៅណាមួយត្រូវនឹងការជ្រើសរើសនេះទេ។ សូមដកតម្រងខ្លះចេញ ឬបង្កើនថវិកា ដើម្បីឃើញជម្រើសច្រើនទៀត។"
+    },
+    "badges": {
+      "mostPopular": "ពេញនិយមបំផុត",
+      "topRated": "ពិន្ទុខ្ពស់",
+      "luxuryEscape": "សម្រាកប្រណីត",
+      "bestValue": "តម្លៃល្អបំផុត",
+      "localFavorite": "ពេញចិត្តក្នុងស្រុក",
+      "cityView": "ទេសភាពទីក្រុង",
+      "privateRetreat": "លំហឯកជន",
+      "sunsetPick": "ជម្រើសថ្ងៃលិច"
+    },
+    "highlights": {
+      "freeWifi": "Wi-Fi ឥតគិតថ្លៃ",
+      "pool": "អាងហែលទឹក",
+      "restaurant": "ភោជនីយដ្ឋាន",
+      "airportPickup": "ទទួលពីព្រលានយន្តហោះ",
+      "breakfast": "អាហារពេលព្រឹក",
+      "quietCourtyard": "ទីធ្លាស្ងប់ស្ងាត់",
+      "beachfront": "ជាប់មាត់សមុទ្រ",
+      "infinityPool": "អាងហែលទឹកគ្មានគែម",
+      "spa": "ស្ប៉ា",
+      "seafoodGrill": "អាហារសមុទ្រអាំង",
+      "riverView": "ទេសភាពមាត់ទន្លេ",
+      "garden": "សួនច្បារ",
+      "bicycleRental": "ជួលកង់",
+      "terrace": "រានហាល",
+      "tourBooking": "កក់ដំណើរកម្សាន្ត",
+      "lateCheckIn": "ចូលយឺតបាន",
+      "rooftopPool": "អាងលើដំបូល",
+      "gym": "កន្លែងហាត់ប្រាណ",
+      "workspace": "កន្លែងធ្វើការ",
+      "fastCheckIn": "ចូលលឿន",
+      "privatePatio": "កន្លែងអង្គុយឯកជន",
+      "familyRooms": "បន្ទប់គ្រួសារ",
+      "sunsetDeck": "កន្លែងមើលថ្ងៃលិច",
+      "kayaks": "កាយ៉ាក់"
+    },
+    "descriptions": {
+      "sokha": "បន្ទប់រចនាស្អាតជាប់មាត់ទន្លេ ងាយស្រួលទៅកាន់កាហ្វេ តំបន់ពាណិជ្ជកម្ម និងដើរលេងពេលល្ងាចតាមមាត់ទឹក។",
+      "angkor": "សណ្ឋាគារប៊ូទិកបរិយាកាសស្ងប់ស្ងាត់ ជាមួយទេសភាពអាងហែលទឹកពេលព្រឹក និងធ្វើដំណើរទៅអង្គរវត្តបានងាយ។",
+      "pearlIsland": "វីឡាមើលសមុទ្រ មានច្រកចូលឆ្នេរផ្ទាល់ និងកន្លែងទទួលទានអាហារពេលថ្ងៃលិច សម្រាប់ថ្ងៃសម្រាកយ៉ាងស្ងប់ស្ងាត់។",
+      "mango": "បន្ទប់បែបធម្មជាតិជាប់មាត់ទន្លេ ជាមួយអង្រឹង អាហារពេលព្រឹកយឺតៗ និងការទទួលភ្ញៀវយ៉ាងកក់ក្តៅពីម្ចាស់ផ្ទះ។",
+      "heritageInn": "ផ្ទះសំណាក់ស្អាត និងមានផាសុកភាព ជិតវិចិត្រសាល កាហ្វេ និងតំបន់ស្ងប់ស្ងាត់នៃទីក្រុង។",
+      "skyPenthouse": "កន្លែងស្នាក់នៅអគារខ្ពស់ទំនើប ជាមួយទេសភាពទីក្រុង អាងលើដំបូល និងបរិយាកាសស្ងប់សម្រាប់សម្រាក។",
+      "templeGarden": "វីឡាឯកជនជុំវិញដោយសួនបៃតង សមស្របសម្រាប់គ្រួសារ និងមានអារម្មណ៍ប្រណីតស្រទន់។",
+      "saltBreeze": "បឹងកាឡូជាប់ច្រាំងខ្ពស់ មានកន្លែងមើលថ្ងៃលិច ស្ប៉ា និងបរិយាកាសស្ងប់ឯកជនជាងមុន។"
+    }
+  },
+  "propertyDetail": {
+    "home": "ទំព័រដើម",
+    "search": "ស្វែងរក",
+    "night": "យប់",
+    "reserveNow": "កក់ឥឡូវនេះ",
+    "aboutProperty": "អំពីទីតាំងស្នាក់នៅ",
+    "amenities": "សេវាកម្ម និង សម្ភារៈបរិក្ខារ",
+    "roomTypes": "ប្រភេទបន្ទប់ដែលអាចរកបាន",
+    "upTo": "ចំនួនភ្ញៀវ",
+    "rooms": "បន្ទប់ស្នាក់នៅ",
+    "rating": "ការវាយតម្លៃ",
+    "reviews": "មតិយោបល់",
+    "recreation": "កម្សាន្ត",
+    "dining": "អាហារ និងភេសជ្ជៈ",
+    "connectivity": "ការតភ្ជាប់បណ្តាញ",
+    "guestReviews": "មតិយោបល់ពីភ្ញៀវវត្ថុ",
+    "viewAllReviews": "មើលមតិទាំង ២៤៥",
+    "writeReview": "សរសេរមតិ",
+    "basedOnReviews": "ផ្អែកលើ {count} មតិ",
+    "stars": "ផ្កាយ",
+    "stayedIn": "បានស្នាក់នៅក្នុង {room}",
+    "noReviewsYet": "មិនទាន់មានមតិសម្រាប់ទីតាំងស្នាក់នៅនេះទេ។",
+    "serviceFee": "ថ្លៃសេវា",
+    "total": "សរុប",
+    "checkIn": "ថ្ងៃចូល",
+    "checkOut": "ថ្ងៃចេញ",
+    "description": "រមណីយដ្ឋានមាត់សមុទ្រដ៏គួរឱ្យភ្ញាក់ផ្អើលដែលផ្តល់ជូននូវឆ្នេរខ្សាច់សស្អាត ទឹកសមុទ្រថ្លាឆ្លុះ និងទិដ្ឋភាពថ្ងៃលិចដែលមិនអាចបំភ្លេចបាន។",
+    "cleanliness": "ភាពស្អាត",
+    "accuracy": "ភាពត្រឹមត្រូវ",
+    "communication": "ការប្រស្រ័យទាក់ទង",
+    "location": "ទីតាំង",
+    "checkInSub": "ការចូលស្នាក់នៅ",
+    "value": "តម្លៃសមរម្យ",
+    "searchReviews": "ស្វែងរកមតិយោបល់",
+    "showAllReviews": "បង្ហាញមតិយោបល់ទាំង {count}",
+    "showLess": "បង្ហាញតិច",
+    "showMore": "បង្ហាញបន្ថែម",
+    "guestFavorite": "ភ្ញៀវពេញចិត្តបំផុត",
+    "guestFavoriteDesc": "ជាកន្លែងស្នាក់នៅមួយក្នុងចំណោមកន្លែងដែលទទួលបានការស្រឡាញ់បំផុតនៅលើ Srok-Yerng",
+    "noMatchingReviews": "មិនមានមតិយោបល់ត្រូវនឹងការស្វែងរករបស់អ្នកឡើយ។",
+    "loadingDetails": "កំពុងផ្ទុកព័ត៌មានលម្អិតដ៏អស្ចារ្យអំពីទីតាំងស្នាក់នៅ...",
+    "tryAgain": "សាកល្បងម្តងទៀត",
+    "availabilityNav": "កាលវិភាគ",
+    "fromPrice": "ចាប់ពី",
+    "verifiedHost": "ម្ចាស់ផ្ទះបានផ្ទៀងផ្ទាត់",
+    "entireServicedStay": "ការស្នាក់នៅពេញលេញដែលមានសេវាកម្ម",
+    "hostedBy": "ជាម្ចាស់ផ្ទះដោយ {name}",
+    "superhostVerified": "Superhost បានផ្ទៀងផ្ទាត់",
+    "contactHost": "ទាក់ទងម្ចាស់ផ្ទះ",
+    "pricePerNight": "តម្លៃក្នុងមួយយប់",
+    "seeDetail": "មើលលម្អិត",
+    "floorLabel": "ជាន់ទី {number}",
+    "whatThisPlaceOffers": "អ្វីដែលកន្លែងនេះផ្តល់ជូន",
+    "showAllAmenities": "បង្ហាញសម្ភារៈទាំង {count}",
+    "selectCheckInDate": "ជ្រើសរើសកាលបរិច្ឆេទចូលស្នាក់នៅ",
+    "selectCheckInDateDesc": "បន្ថែមកាលបរិច្ឆេទធ្វើដំណើររបស់អ្នកដើម្បីទទួលបានតម្លៃពិតប្រាកដ។ កាលបរិច្ឆេទដែលមិនអាចកក់បានត្រូវបានបញ្ជាក់ជាពណ៌ក្រហម។",
+    "instantBookingConfirmed": "ការកក់បានបញ្ជាក់ភ្លាមៗ",
+    "notChargedYet": "អ្នកមិនទាន់ត្រូវបានគិតលុយនៅឡើយទេ",
+    "totalAmount": "ចំនួនទឹកប្រាក់សរុប",
+    "availableOptions": "មាន {count} ជម្រើស",
+    "upToGuests": "អតិបរមា {count} ភ្ញៀវ",
+    "ratingDistribution": "ការចែកចាយពិន្ទុវាយតម្លៃ",
+    "categoryRatings": "ការវាយតម្លៃតាមប្រភេទ",
+    "highlights": {
+      "title": "ហេតុអ្វីភ្ញៀវចូលចិត្តកន្លែងស្នាក់នៅនេះ",
+      "location": {
+        "title": "ទីតាំងអស្ចារ្យ",
+        "desc": "ភ្ញៀវថ្មីៗ ១០០% បានផ្តល់ការវាយតម្លៃ ៥ ផ្កាយពេញលេញចំពោះទីតាំងអចលនទ្រព្យនេះ។"
+      },
+      "checkIn": {
+        "title": "ការចូលស្នាក់នៅដោយខ្លួនឯងយ៉ាងងាយស្រួល",
+        "desc": "ការចូលស្នាក់នៅមានភាពងាយស្រួលទាំងស្រុងជាមួយប្រព័ន្ធសោឌីជីថលឆ្លាតវៃរបស់យើង។"
+      },
+      "cancellation": {
+        "title": "ការលុបចោលដោយបត់បែន",
+        "desc": "កុំបារម្ភរឿងផែនការទៀត ដោយសារអ្នកអាចផ្លាស់ប្តូរកាលបរិច្ឆេទធ្វើដំណើររបស់អ្នកបានយ៉ាងបត់បែន។"
+      },
+      "wifi": {
+        "title": "WiFi ល្បឿនលឿនពិសេស",
+        "desc": "ទទួលបទពិសោធន៍អ៊ីនធឺណិតលឿន និងស្ថិរភាព សម្រាប់ការធ្វើការពីចម្ងាយ ឬការទស្សនាវីដេអូ។"
+      }
+    },
+    "specs": {
+      "guests": "ភ្ញៀវ {count} នាក់",
+      "bedroomSingular": "បន្ទប់គេង {count}",
+      "bedroomsPlural": "បន្ទប់គេង {count}",
+      "bedSingular": "គ្រែ {count}",
+      "bedsPlural": "គ្រែ {count}",
+      "bathSingular": "បន្ទប់ទឹកឯកជន {count}",
+      "bathsPlural": "បន្ទប់ទឹក {count}"
+    },
+    "exploreMore": {
+      "title": "រុករកជម្រើសកន្លែងស្នាក់នៅផ្សេងទៀត",
+      "description": "កំពុងស្វែងរកជម្រើសបន្ថែម? សូមមើលបន្ទប់ដែលមានទាំងអស់សម្រាប់អចលនទ្រព្យនេះ ដើម្បីស្វែងរកអ្វីដែលសមស្របនឹងអ្នក។",
+      "viewAllRooms": "មើលបន្ទប់ដែលមានទាំងអស់"
+    }
+  },
+  "reviewCreate": {
+    "breadcrumb": {
+      "stays": "ការស្នាក់នៅ",
+      "reviews": "មតិ",
+      "write": "សរសេរមតិ"
+    },
+    "hero": {
+      "title": "មតិយោបល់ពីភ្ញៀវ និងបទពិសោធន៍",
+      "subtitle": "រឿងពិតពីភ្ញៀវពិតដែលបានស្នាក់នៅ និងស្រឡាញ់បទពិសោធន៍របស់ពួកគេ។",
+      "score": "4.9",
+      "label": "អស្ចារ្យ",
+      "count": "1,284 មតិ",
+      "writeReview": "សរសេរមតិ"
+    },
+    "ratingLabel": {
+      "poor": "ខ្សោយ",
+      "fair": "ល្មមល្អ",
+      "good": "ល្អ",
+      "veryGood": "ល្អណាស់",
+      "excellent": "ល្អឥតខ្ចោះ"
+    },
+    "form": {
+      "title": "ចែករំលែកបទពិសោធន៍របស់អ្នក",
+      "subtitle": "មតិយុត្តិធម៌របស់អ្នកជួយឲ្យភ្ញៀវផ្សេងទៀតធ្វើជម្រើសបានត្រឹមត្រូវ។",
+      "ratingHeading": "ការវាយតម្លៃទូទៅ",
+      "required": "តម្រូវការ",
+      "optional": "ជ្រើសយកមួយ",
+      "experienceHeading": "អ្វីដែលលោកអ្នកចាប់អារម្មណ៍បំផុត?",
+      "moodHeading": "កន្លែងស្នាក់នៅរបស់អ្នកយ៉ាងដូចម្តេច?",
+      "reviewTitle": "ចំណងជើងមតិ",
+      "yourReview": "មតิរបស់អ្នក",
+      "reviewTitlePlaceholder": "សង្ខេបបទពិសោធន៍របស់អ្នកក្នុងពាក្យបញ្ចុះ...",
+      "reviewContentPlaceholder": "ប្រាប់ពួកយើងអំពីភាពស្អាត ថ្នាក់ដឹកនាំ ទីតាំង និងបទពិសោធន៍ទូទៅ...",
+      "ratingRecommendation": "95% នៃភ្ញៀវណែនាំអចលនទ្រព្យនេះ",
+      "travelerTypeHeading": "ប្រភេទអ្នកដំណើរ",
+      "categoryHeading": "ការវាយតម្លៃប្រភេទ",
+      "tags": {
+        "luxury": "ប្រណិត",
+        "relaxing": "សន្ដិភាព",
+        "greatFood": "ម្ហូបឆ្ងាញ់",
+        "greatLocation": "ទីតាំងល្អ",
+        "cleanRooms": "បន្ទប់ស្អាត",
+        "greatService": "សេវាកម្មអស្ចារ្យ",
+        "familyFriendly": "សមនឹងគ្រួសារ",
+        "greatValue": "តម្លៃល្អ"
+      },
+      "categories": {
+        "cleanliness": "ភាពស្អាត",
+        "service": "សេវាកម្ម",
+        "location": "ទីតាំង",
+        "value": "តម្លៃសមរម្យ",
+        "comfort": "ភាពល្អប្រសើរ"
+      },
+      "addPhotosHeading": "បន្ថែមរូបថត",
+      "uploadHint": "ចុចដើម្បីផ្ទុក ឬទាញដាក់",
+      "uploadSub": "PNG, JPG ទំហំរហូតដល់ 10MB សម្រាប់មួយរូប (អតិបរមា 10 រូប)",
+      "submitReview": "ដាក់ស្នើមតិ",
+      "submitting": "កំពុងដាក់ស្នើ..."
+    },
+    "travelers": {
+      "solo": "អ្នកដំណើរតែម្នាក់",
+      "couple": "គូ",
+      "family": "គ្រួសារ",
+      "business": "អាជីវកម្ម",
+      "friends": "មិត្តភក្តិ"
+    },
+    "preview": {
+      "title": "ការមើលមុនមតិរបស់អ្នក",
+      "subtitle": "មតិរបស់អ្នកនឹងបង្ហាញដូចនេះ។",
+      "outOf": "ក្នុងចំណោម 5",
+      "defaultTitle": "បទពិសោធន៍ដ៏អស្ចារ្យ!",
+      "defaultText": "ប្រាប់អ្នកដំណើរផ្សេងទៀតអំពីភាពស្អាត ថ្នាក់ដឹកនាំ ទីតាំង និងបទពិសោធន៍ទូទៅ..."
+    },
+    "progress": {
+      "title": "ភាពរីកចម្រើននៃការមតិ",
+      "description": "បញ្ចប់មតិរបស់អ្នកដើម្បីធ្វើឲ្យវាមានប្រយោជន៍សម្រាប់ភ្ញៀវនៅពេលក្រោយ។",
+      "steps": {
+        "overallRating": "ការវាយតម្លៃទូទៅ",
+        "reviewTitle": "ចំណងជើងមតិ",
+        "yourReview": "មតិរបស់អ្នក",
+        "categoryRatings": "ការវាយតម្លៃប្រភេទ",
+        "addPhotos": "បន្ថែមរូបថត",
+        "submitReview": "ដាក់ស្នើមតិ"
+      }
+    },
+    "hotelCard": {
+      "name": "សណ្ឋាគារ ធំទូលាយ",
+      "reviewCount": "· {count} មតិ",
+      "location": "សៀមរាប, កម្ពុជា"
+    },
+    "tips": {
+      "title": "ដំណឹងសម្រាប់មតិដ៏ល្អ",
+      "staff": "ចែងឈ្មោះបុគ្គលិកពិសេសប្រសិនបើពួកគេស្តាប់របស់អ្នក។",
+      "roomQuality": "ពិពណ៌នាអំពីគុណភាពបន្ទប់ ភាពស្អាត និងបរិក្ខារ",
+      "value": "ពិចារណាអំពីតម្លៃដែលបានបង់",
+      "photos": "បន្ថែមរូបថតដើម្បីធ្វើអោយមតិរបស់អ្នកមានប្រយោជន៍ជាង",
+      "specific": "ច្បាស់លាស់ — ព័ត៌មានលម្អិតជួយភ្ញៀវនាពេលអនាគតបានច្រើន។"
+    },
+    "errors": {
+      "titleRequired": "សូមបញ្ចូលចំណងជើងមតិ។",
+      "titleMinLength": "ចំណងជើងត្រូវមានយ៉ាងហោចណាស់ 5 តួអក្សរ។",
+      "contentRequired": "សូមសរសេរមតិរបស់អ្នក។",
+      "contentMinLength": "មតិត្រូវមានយ៉ាងហោចណាស់ 20 តួអក្សរ។",
+      "ratingRequired": "សូមជ្រើសរើសការវាយតម្លៃ។",
+      "alreadyReviewed": "អ្នកបានសរសេរមតិលើការស្នាក់នៅនេះរួចហើយ។ កំពុងបញ្ជូនទៅទំព័រមតិរបស់អ្នក…"
+    }
+  },
+  "reviewCard": {
+    "verifiedGuest": "ភ្ញៀវដែលបានផ្ទៀងផ្ទាត់",
+    "photoAlt": "រូបថតមតិ"
+  },
+  "roomDetail": {
+    "breadcrumb": {
+      "home": "ទំព័រដើម",
+      "properties": "អចលនទ្រព្យ",
+      "rooms": "បន្ទប់"
+    },
+    "liveAvailability": "បានផ្ទៀងផ្ទាត់ភាពទំនេរផ្ទាល់",
+    "featuredSpace": "កន្លែងពិសេស",
+    "featuredSpaceLabel": "បន្ទប់គេង និងកន្លែងសម្រាក",
+    "exploreGallery": "រុករករូបភាព",
+    "signatureRoom": "បន្ទប់ពិសេស",
+    "showMap": "មើលផែនទី",
+    "maxAllowed": "ភ្ញៀវវត្ថុអតិបរមា",
+    "guests": "នាក់",
+    "beddingConfig": "ប្រភេទគ្រែ",
+    "floorDimension": "ទំហំបន្ទប់",
+    "architectureStory": "អំពីបន្ទប់",
+    "includedLuxuries": "សេវាកម្មប្រណីតដែលរួមបញ្ចូល",
+    "ratesFrom": "តម្លៃចាប់ពី",
+    "perNight": "/ យប់",
+    "bestRate": "តម្លៃល្អបំផុត",
+    "arrivalDate": "ថ្ងៃចូល",
+    "departureDate": "ថ្ងៃចេញ",
+    "accompaniedGuests": "ចំនួនភ្ញៀវវត្ថុ",
+    "adult1": "មនុស្សពេញវ័យ ១ នាក់",
+    "adult2": "មនុស្សពេញវ័យ ២ នាក់",
+    "adult3": "មនុស្សពេញវ័យ ៣ នាក់",
+    "adult4": "មនុស្សពេញវ័យ ៤ នាក់",
+    "baseStayRate": "តម្លៃស្នាក់នៅមូលដ្ឋាន",
+    "nights": "{count} យប់",
+    "resortSurcharges": "ថ្លៃបន្ថែម និងសំអាត",
+    "included": "រួមបញ្ចូលហើយ",
+    "aggregateTotal": "ចំនួនសរុបត្រូវបង់",
+    "confirmReservation": "បញ្ជាក់ និងធានាការកក់",
+    "noDeposit": "មិនចាំបាច់បង់ប្រាក់ជាមុនទេ។",
+    "hotel": "សណ្ឋាគារ អង្គរ ប៉ាឡា ប្រណីត"
+  },
+  "globalPreferencesPage": {
+    "breadcrumb": {
+      "account": "គណនី",
+      "current": "ចំណូលចិត្តទូទៅ"
+    },
+    "title": "ចំណូលចិត្តទូទៅ",
+    "language": {
+      "title": "ភាសាដែលចូលចិត្ត",
+      "description": "ជ្រើសរើសភាសាបង្ហាញលំនាំដើមសម្រាប់មាតិកា និងការពិពណ៌នា។",
+      "en": "English (US)",
+      "km": "ខ្មែរ (កម្ពុជា)"
+    },
+    "currency": {
+      "title": "រូបិយប័ណ្ណដែលចូលចិត្ត",
+      "description": "ទម្រង់រូបិយប័ណ្ណលំនាំដើមសម្រាប់បង្ហាញតម្លៃស្នាក់នៅបន្ទប់។",
+      "usd": "USD ($ - ដុល្លារអាមេរិក)",
+      "khr": "KHR (៛ - រៀលកម្ពុជា)"
+    },
+    "sidebar": {
+      "title": "អំពីចំណូលចិត្ត",
+      "paragraph1": "ការកំណត់ទូទៅដូចជាភាសា និងរូបិយប័ណ្ណ ត្រូវបានផ្ទុកដោយស្វ័យប្រវត្តិ ដើម្បីកែសម្រួលចំណុចប្រទាក់អ្នកប្រើប្រាស់របស់អ្នក។",
+      "paragraph2": "ភាសាខ្មែរបកប្រែផ្ទាំងគ្រប់គ្រង បញ្ជី និងការកំណត់ស្នូលទាំងអស់។ ការផ្លាស់ប្តូររូបិយប័ណ្ណនឹងធ្វើទ្រង់ទ្រាយតម្លៃទៅតាមអត្រាប្តូរប្រាក់ប្រហាក់ប្រហែល។"
+    },
+    "toast": {
+      "languageUpdated": "បានធ្វើបច្ចុប្បន្នភាពចំណូលចិត្តភាសា។",
+      "currencyUpdated": "រូបិយប័ណ្ណត្រូវបានផ្លាស់ប្តូរទៅ {currency}។"
+    }
+  },
+  "owner": {
+    "profile": {
+      "name": "ឈ្មោះ​ម្ចាស់",
+      "role": "ម្ចាស់អចលនទ្រព្យ"
+    },
+    "header": {
+      "search": "ស្វែងរក…"
+    },
+    "sidebar": {
+      "navigation": "ការរុករក",
+      "dashboard": "ផ្ទាំងគ្រប់គ្រង",
+      "properties": "អចលនទ្រព្យ",
+      "rooms": "បន្ទប់",
+      "amenities": "សម្ភារៈ និង សេវាកម្ម",
+      "bookingCalendar": "ប្រតិទិន",
+      "reservations": "ការកក់",
+      "payments": "ការទូទាត់ និងការបង្វិលសង",
+      "reviews": "មតិ",
+      "messages": "សារ",
+      "paymentAccounts": "គណនីទូទាត់",
+      "settings": "ការកំណត់",
+      "categories": {
+        "overview": "ទិដ្ឋភាពទូទៅ",
+        "listings": "អចលនទ្រព្យ",
+        "bookings": "ការកក់",
+        "finance": "ហិរញ្ញវត្ថុ",
+        "guestRelations": "ទំនាក់ទំនងភ្ញៀវ"
+      }
+    },
+    "reservationsPage": {
+      "title": "សេចក្តីសង្ខេបការកក់",
+      "subtitle": "ទិដ្ឋភាពទូទៅនៃការកក់ថ្មីៗពីម៉ាស៊ីនមេ។",
+      "refresh": "ផ្ទុកឡើងវិញ",
+      "refreshing": "កំពុងផ្ទុកឡើងវិញ...",
+      "totalEarnings": "ចំណូលសរុប",
+      "totalBookings": "ការកក់សរុប",
+      "pendingAction": "ត្រូវការសកម្មភាព",
+      "loading": "កំពុងផ្ទុកការកក់...",
+      "loadError": "មិនអាចផ្ទុកការកក់បានទេ។",
+      "noReservations": "រកមិនឃើញការកក់ថ្មីៗទេ។",
+      "to": "ដល់",
+      "columns": {
+        "bookingId": "លេខកក់",
+        "guest": "ភ្ញៀវ",
+        "property": "អចលនទ្រព្យ",
+        "amount": "ចំនួនទឹកប្រាក់",
+        "date": "កាលបរិច្ឆេទ",
+        "status": "ស្ថានភាព"
+      }
+    },
+    "reservationDetail": {
+      "backToList": "ត្រឡប់ទៅបញ្ជី",
+      "loading": "កំពុងផ្ទុកព័ត៌មានលម្អិតការកក់...",
+      "loadError": "មិនអាចផ្ទុកព័ត៌មានលម្អិតការកក់បានទេ។",
+      "reservationHash": "ការកក់ #",
+      "guestInformation": "ព័ត៌មានភ្ញៀវ",
+      "fullName": "ឈ្មោះពេញ",
+      "phoneNumber": "លេខទូរស័ព្ទ",
+      "emailAddress": "អាសយដ្ឋានអ៊ីមែល",
+      "stayDetails": "ព័ត៌មានលម្អិតការស្នាក់នៅ",
+      "property": "អចលនទ្រព្យ",
+      "room": "បន្ទប់",
+      "guests": "ភ្ញៀវ",
+      "checkIn": "ចូលស្នាក់នៅ",
+      "checkOut": "ចេញពីស្នាក់នៅ",
+      "nights": "ចំនួនយប់",
+      "pricePerNight": "តម្លៃក្នុងមួយយប់",
+      "specialRequest": "សំណើពិសេស",
+      "cancellationReason": "មូលហេតុនៃការបោះបង់",
+      "bookingSummary": "សេចក្តីសង្ខេបការកក់",
+      "totalAmount": "ចំនួនទឹកប្រាក់សរុប",
+      "bookingId": "លេខកក់",
+      "createdAt": "បង្កើតនៅ",
+      "lastUpdated": "ធ្វើបច្ចុប្បន្នភាពចុងក្រោយ",
+      "viewProperty": "មើលអចលនទ្រព្យ"
+    },
+    "bookingCalendarPage": {
+      "title": "ប្រតិទិនការកក់",
+      "subtitle": "ប្រតិទិនភាពទំនេររបស់អចលនទ្រព្យ",
+      "selectProperty": "ជ្រើសរើសអចលនទ្រព្យ",
+      "loadingProperties": "កំពុងផ្ទុកអចលនទ្រព្យរបស់អ្នក...",
+      "loadError": "មិនអាចផ្ទុកអចលនទ្រព្យរបស់អ្នកបានទេ។",
+      "retry": "ព្យាយាមម្តងទៀត",
+      "noProperties": "អ្នកមិនទាន់មានអចលនទ្រព្យនៅឡើយទេ។ បន្ថែមអចលនទ្រព្យដើម្បីមើលប្រតិទិនការកក់នៅទីនេះ។"
+    },
+    "manageRoomsPage": {
+      "title": "បន្ទប់",
+      "subtitle": "គ្រប់គ្រងបន្ទប់នៅគ្រប់អចលនទ្រព្យរបស់អ្នក។",
+      "addRoom": "បន្ថែមបន្ទប់",
+      "editRoom": "កែសម្រួលបន្ទប់",
+      "saveRoom": "រក្សាទុកបន្ទប់",
+      "saveChanges": "រក្សាទុកការផ្លាស់ប្តូរ",
+      "searchPlaceholder": "ស្វែងរកតាមឈ្មោះបន្ទប់ ប្រភេទ ឬអចលនទ្រព្យ...",
+      "clearSearch": "សម្អាតការស្វែងរក",
+      "resetFilters": "កំណត់តម្រងឡើងវិញ",
+      "dismiss": "បិទ",
+      "noRoomsFoundTitle": "រកមិនឃើញបន្ទប់",
+      "noRoomsTitle": "រកមិនឃើញបន្ទប់",
+      "noRoomsFoundMessage": "សាកល្បងពាក្យស្វែងរកផ្សេង ឬសម្អាតតម្រង។",
+      "noRoomsMessage": "មិនទាន់មានបន្ទប់ត្រូវបានបន្ថែមទេ។ ចុចបន្ថែមបន្ទប់ដើម្បីចាប់ផ្តើម។",
+      "previous": "មុន",
+      "next": "បន្ទាប់",
+      "sort": {
+        "default": "លំដាប់លំដោយធម្មតា",
+        "priceLow": "តម្លៃ៖ ទាបទៅខ្ពស់",
+        "priceHigh": "តម្លៃ៖ ខ្ពស់ទៅទាប",
+        "newest": "ថ្មីបំផុត",
+        "idAsc": "លេខសម្គាល់បន្ទប់ (លំដាប់ឡើង)"
+      },
+      "errors": {
+        "floorRequired": "អចលនទ្រព្យនេះមានបន្ទប់នៅជាន់ផ្សេងគ្នារួចហើយ សូមកំណត់ជាន់សម្រាប់បន្ទប់នេះ។",
+        "floorNotNumber": "លេខជាន់ត្រូវតែជាលេខ។",
+        "floorNotInteger": "លេខជាន់ត្រូវតែជាចំនួនគត់ (គ្មានទសភាគ)។",
+        "floorTooLow": "លេខជាន់មិនអាចតិចជាង {min} បានទេ។",
+        "floorTooHigh": "លេខជាន់ហាក់ដូចជាខ្ពស់ពេក សូមពិនិត្យម្តងទៀត។",
+        "chooseProperty": "សូមជ្រើសរើសអចលនទ្រព្យមួយ។",
+        "typeRequired": "ត្រូវការប្រភេទបន្ទប់។",
+        "nameRequired": "ត្រូវការឈ្មោះបន្ទប់។",
+        "priceRequired": "ត្រូវការតម្លៃ។",
+        "inventoryRequired": "ត្រូវការចំនួនបន្ទប់សរុប។",
+        "inventoryNotNumber": "ចំនួនបន្ទប់សរុបត្រូវតែជាលេខ។",
+        "inventoryNotInteger": "ចំនួនបន្ទប់សរុបត្រូវតែជាចំនួនគត់ (គ្មានទសភាគ)។",
+        "inventoryTooLow": "ចំនួនបន្ទប់សរុបមិនអាចតិចជាង {min} បានទេ។"
+      },
+      "toasts": {
+        "roomAdded": "បានបន្ថែមបន្ទប់ដោយជោគជ័យ។",
+        "roomUpdated": "បានធ្វើបច្ចុប្បន្នភាពបន្ទប់ដោយជោគជ័យ។",
+        "roomDeleted": "បានលុបបន្ទប់ដោយជោគជ័យ។",
+        "roomDeleteFailed": "មិនអាចលុបបន្ទប់បានទេ។ សូមព្យាយាមម្តងទៀត។",
+        "imageRemoveFailed": "រូបភាពមួយចំនួនមិនអាចលុបបានទេ។ សូមព្យាយាមម្តងទៀត។",
+        "imageUploadFailed": "បានធ្វើបច្ចុប្បន្នភាពបន្ទប់ ប៉ុន្តែរូបភាពថ្មីមិនអាចផ្ទុកឡើងបានទេ។"
+      }
+    },
+    "roomDetailPage": {
+      "loading": "កំពុងផ្ទុកព័ត៌មានលម្អិតបន្ទប់...",
+      "loadError": "មិនអាចផ្ទុកព័ត៌មានលម្អិតបន្ទប់បានទេ។",
+      "retry": "ព្យាយាមម្តងទៀត",
+      "backToRooms": "ត្រឡប់ទៅបន្ទប់",
+      "roomDetail": "ព័ត៌មានលម្អិតបន្ទប់",
+      "photosCount": "រូបភាព {count}",
+      "pricePerNight": "តម្លៃក្នុងមួយយប់",
+      "maxGuests": "ភ្ញៀវអតិបរមា",
+      "totalRooms": "បន្ទប់សរុប",
+      "description": "ការពិពណ៌នា",
+      "noDescription": "មិនទាន់មានការពិពណ៌នាទេ។",
+      "tabAvailability": "ភាពទំនេរ",
+      "tabBookings": "ការកក់",
+      "tabImages": "រូបភាព",
+      "availabilityCalendar": "ប្រតិទិនភាពទំនេរបន្ទប់",
+      "loadingBookings": "កំពុងផ្ទុកការកក់...",
+      "noBookings": "មិនទាន់មានការកក់ទេ",
+      "noBookingsDesc": "ការកក់សម្រាប់បន្ទប់នេះនឹងបង្ហាញនៅទីនេះ។",
+      "guest": "ភ្ញៀវ",
+      "checkIn": "ចូលស្នាក់នៅ",
+      "checkOut": "ចេញពីស្នាក់នៅ",
+      "nightsCount": "{count} យប់",
+      "total": "សរុប",
+      "imagesCount": "{count} រូបភាព",
+      "uploading": "កំពុងផ្ទុកឡើង...",
+      "uploadImages": "ផ្ទុករូបភាពឡើង",
+      "noImages": "មិនទាន់មានរូបភាពទេ",
+      "noImagesDesc": "ផ្ទុករូបភាពឡើងដើម្បីបង្ហាញបន្ទប់នេះ។",
+      "cover": "គម្រប",
+      "setAsCover": "កំណត់ជាគម្រប",
+      "deleteImage": "លុបរូបភាព",
+      "updatedTitle": "បានធ្វើបច្ចុប្បន្នភាព",
+      "updateFailed": "មិនអាចធ្វើបច្ចុប្បន្នភាពបន្ទប់បានទេ។",
+      "updateFailedTitle": "ការធ្វើបច្ចុប្បន្នភាពបរាជ័យ",
+      "imagesUploaded": "បានផ្ទុករូបភាពឡើងដោយជោគជ័យ។",
+      "uploadedTitle": "បានផ្ទុកឡើង",
+      "imagesUploadFailed": "មិនអាចផ្ទុករូបភាពឡើងបានទេ។",
+      "uploadFailedTitle": "ការផ្ទុកឡើងបរាជ័យ",
+      "imageDeleted": "បានលុបរូបភាព។",
+      "deletedTitle": "បានលុប",
+      "imageDeleteFailed": "មិនអាចលុបរូបភាពបានទេ។",
+      "deleteFailedTitle": "ការលុបបរាជ័យ",
+      "coverUpdated": "បានធ្វើបច្ចុប្បន្នភាពរូបភាពគម្រប។",
+      "coverUpdateFailed": "មិនអាចកំណត់រូបភាពគម្របបានទេ។",
+      "errorTitle": "កំហុស"
+    },
+    "paymentsPage": {
+      "title": "បញ្ជីគណនីហិរញ្ញវត្ថុ",
+      "subtitle": "ត្រួតពិនិត្យការទូទាត់ចូលរបស់ភ្ញៀវ និងដោះស្រាយសំណើសងប្រាក់វិញរបស់ភ្ញៀវ។",
+      "refreshData": "ផ្ទុកទិន្នន័យឡើងវិញ",
+      "confirmedEarnings": "ប្រាក់ចំណូលដែលបានបញ្ជាក់",
+      "totalRecords": "កំណត់ត្រាសរុប",
+      "awaitingVerification": "កំពុងរង់ចាំការផ្ទៀងផ្ទាត់",
+      "pendingRefunds": "ការសងប្រាក់វិញកំពុងរង់ចាំ",
+      "incomingReceipts": "បង្កាន់ដៃផ្ទៀងផ្ទាត់ដែលចូលមក",
+      "refundRequests": "សំណើសងប្រាក់វិញ",
+      "loadingRecords": "កំពុងផ្ទុកកំណត់ត្រាទិន្នន័យ...",
+      "noEntries": "គ្មានធាតុណាត្រូវនឹងតម្រងដែលបានជ្រើសរើសទេ។",
+      "paymentReference": "លេខយោងការទូទាត់៖",
+      "roomLabel": "បន្ទប់៖",
+      "noReasonSpecified": "មិនបានបញ្ជាក់ហេតុផល",
+      "to": "ដល់",
+      "reasonRequired": "សូមផ្តល់ហេតុផលនៃការបដិសេធ ឬលុបចោលសម្រាប់ភ្ញៀវ។",
+      "changeReservationStatus": "ផ្លាស់ប្តូរស្ថានភាពការកក់",
+      "confirmPayment": "បញ្ជាក់ការទូទាត់",
+      "approveRefund": "អនុម័តការសងប្រាក់វិញ",
+      "setStatusTo": "កំណត់ស្ថានភាពទៅជា {status}",
+      "confirmPaymentSlip": "បញ្ជាក់ស្លីបទូទាត់",
+      "confirmOperationPrompt": "តើអ្នកប្រាកដថាចង់បន្តប្រតិបត្តិការនេះទេ? វានឹងផ្លាស់ប្តូរសេចក្តីថ្លែងកំណត់ត្រាតាមពេលវេលាជាក់ស្តែងនៅលើប្រព័ន្ធគណនី។",
+      "cancel": "បោះបង់",
+      "yesProceed": "បាទ/ចាស ធ្វើបន្ត",
+      "modifyStatusReason": "កែប្រែហេតុផលនៃស្ថានភាព",
+      "rejectPaymentSlip": "បដិសេធស្លីបទូទាត់",
+      "rejectRefund": "បដិសេធការសងប្រាក់វិញ",
+      "changeStatusReasonPrompt": "សូមផ្តល់ហេតុផលសង្ខេបសម្រាប់ការផ្លាស់ប្តូរស្ថានភាពការកក់ទៅជា \"{status}\"។",
+      "rejectionFeedbackPrompt": "ផ្តល់មតិយោបល់ច្បាស់លាស់ដើម្បីជួយអ្នកប្រើប្រាស់យល់ពីលក្ខខណ្ឌនៃការលុបចោល ឬបដិសេធ។",
+      "specifyJustification": "បញ្ជាក់ហេតុផលកំណត់ត្រា",
+      "specifyReasonsPlaceholder": "បញ្ជាក់ហេតុផល...",
+      "justificationRequired": "ការព្រមាន៖ ត្រូវការបំពេញប្រអប់ហេតុផល។",
+      "confirmAction": "បញ្ជាក់សកម្មភាព",
+      "columns": {
+        "guestInfo": "ព័ត៌មានភ្ញៀវ",
+        "propertyRoom": "អចលនទ្រព្យ / បន្ទប់",
+        "amount": "ចំនួនទឹកប្រាក់",
+        "stayPeriod": "រយៈពេលស្នាក់នៅ",
+        "paymentStatus": "ស្ថានភាពទូទាត់",
+        "reservationStatus": "ស្ថានភាពការកក់",
+        "reservationAction": "សកម្មភាពការកក់",
+        "paymentAction": "សកម្មភាពទូទាត់",
+        "refundId": "លេខសំណើសងប្រាក់វិញ",
+        "refundAmount": "ចំនួនប្រាក់សង",
+        "reason": "ហេតុផល",
+        "status": "ស្ថានភាព",
+        "actions": "សកម្មភាព"
+      }
+    },
+    "paymentDetail": {
+      "backToList": "ត្រឡប់ទៅបញ្ជី",
+      "loadingRecords": "កំពុងផ្ទុកកំណត់ត្រាប្រតិបត្តិការ...",
+      "paymentNotFound": "រកមិនឃើញកំណត់ត្រាទូទាត់ទេ។",
+      "loadFailed": "មិនអាចផ្ទុកព័ត៌មានលម្អិតបានទេ។",
+      "guestInformation": "ព័ត៌មានភ្ញៀវ",
+      "fullName": "ឈ្មោះពេញ",
+      "phoneNumber": "លេខទូរស័ព្ទ",
+      "emailAddress": "អាសយដ្ឋានអ៊ីមែល",
+      "stayDetails": "ព័ត៌មានលម្អិតការស្នាក់នៅ",
+      "propertyName": "ឈ្មោះអចលនទ្រព្យ",
+      "room": "បន្ទប់",
+      "duration": "រយៈពេល",
+      "nightsSuffix": "យប់",
+      "checkInDate": "កាលបរិច្ឆេទចូលស្នាក់នៅ",
+      "checkOutDate": "កាលបរិច្ឆេទចេញពីស្នាក់នៅ",
+      "financialAudit": "ការត្រួតពិនិត្យហិរញ្ញវត្ថុ",
+      "amountRequested": "ចំនួនទឹកប្រាក់ស្នើសុំ",
+      "paymentMethod": "វិធីទូទាត់",
+      "bookingId": "លេខការកក់",
+      "transactionReference": "លេខយោងប្រតិបត្តិការ",
+      "requestedAt": "ស្នើសុំនៅ",
+      "paymentStatus": "ស្ថានភាពទូទាត់",
+      "reservationStatus": "ស្ថានភាពការកក់",
+      "customerRefundReason": "ហេតុផលសំណើសងប្រាក់វិញរបស់ភ្ញៀវ",
+      "refundRejectionReasonOwner": "ហេតុផលបដិសេធការសងប្រាក់វិញ (ការសម្រេចរបស់ម្ចាស់)",
+      "paymentRejectionReason": "ហេតុផលបដិសេធការទូទាត់",
+      "cancellationReason": "ហេតុផលលុបចោល",
+      "noCancellationDetails": "មិនបានផ្តល់ព័ត៌មានលម្អិត",
+      "reasonForRejectingPayment": "ហេតុផលនៃការបដិសេធការទូទាត់ *",
+      "stateRejectPaymentPlaceholder": "បញ្ជាក់ហេតុផលដែលអ្នកបដិសេធការទូទាត់នេះ...",
+      "reasonForRejectingRefund": "ហេតុផលនៃការបដិសេធការសងប្រាក់វិញ *",
+      "stateRejectRefundPlaceholder": "បញ្ជាក់ហេតុផលដែលអ្នកបដិសេធសំណើសងប្រាក់វិញនេះ...",
+      "customerSubmittedProof": "ភស្តុតាងដែលភ្ញៀវបានដាក់ស្នើ",
+      "paymentProof": "ភស្តុតាងទូទាត់",
+      "clickToViewFull": "ចុចដើម្បីមើលរូបភាពពេញ",
+      "placeholderGraphic": "រូបភាពគំរូ",
+      "fullPaymentProof": "ភស្តុតាងទូទាត់ពេញ",
+      "verificationNote": "កំណត់ចំណាំផ្ទៀងផ្ទាត់",
+      "verificationNoteDesc": "ទទួលយកតែភស្តុតាងទូទាត់ច្បាស់លាស់ និងត្រឹមត្រូវដែលបង្ហាញព័ត៌មានលម្អិតប្រតិបត្តិការប៉ុណ្ណោះ។",
+      "back": "ត្រឡប់ក្រោយ",
+      "rejecting": "កំពុងបដិសេធ...",
+      "approving": "កំពុងអនុម័ត...",
+      "confirmRejectPayment": "បញ្ជាក់ការបដិសេធការទូទាត់",
+      "rejectPayment": "បដិសេធការទូទាត់",
+      "confirmPayment": "បញ្ជាក់ការទូទាត់",
+      "confirmRejectRefund": "បញ្ជាក់ការបដិសេធការសងប្រាក់វិញ",
+      "rejectRefund": "បដិសេធការសងប្រាក់វិញ",
+      "approveRefund": "អនុម័តការសងប្រាក់វិញ",
+      "refundAmount": "ចំនួនប្រាក់សងវិញ",
+      "paymentColon": "ការទូទាត់៖",
+      "reservationColon": "ការកក់៖",
+      "paymentVerified": "បានផ្ទៀងផ្ទាត់ការទូទាត់ដោយជោគជ័យ!",
+      "approvedTitle": "បានអនុម័ត",
+      "verifyFailed": "មិនអាចផ្ទៀងផ្ទាត់ការទូទាត់បានទេ",
+      "enterRejectionReason": "សូមបញ្ចូលហេតុផលនៃការបដិសេធ។",
+      "validationError": "កំហុសក្នុងការផ្ទៀងផ្ទាត់",
+      "paymentRejected": "ការទូទាត់ត្រូវបានបដិសេធ។",
+      "rejectedTitle": "បានបដិសេធ",
+      "rejectFailed": "មិនអាចបដិសេធការទូទាត់បានទេ",
+      "refundApproved": "សំណើសងប្រាក់វិញត្រូវបានអនុម័តដោយជោគជ័យ!",
+      "refundApproveFailed": "មិនអាចអនុម័តការសងប្រាក់វិញបានទេ",
+      "enterRefundRejectionReason": "សូមបញ្ចូលហេតុផលសម្រាប់ការបដិសេធសំណើសងប្រាក់វិញនេះ។",
+      "refundRejected": "សំណើសងប្រាក់វិញត្រូវបានបដិសេធ។",
+      "refundRejectFailed": "មិនអាចបដិសេធការសងប្រាក់វិញបានទេ"
+    },
+    "paymentAccountsPage": {
+      "eyebrow": "មជ្ឈមណ្ឌលគ្រប់គ្រងការទូទាត់",
+      "title": "គណនីទូទាត់",
+      "subtitle": "គ្រប់គ្រងគណនីធនាគារ និងកូដ QR ទាំងអស់របស់អ្នកសម្រាប់ទទួលការទូទាត់ជាសាច់ប្រាក់ពីការកក់។",
+      "createAccount": "បង្កើតគណនី",
+      "active": "សកម្ម",
+      "deactivated": "បានផ្អាក",
+      "editAccount": "កែសម្រួលគណនី",
+      "deactivateAccount": "ផ្អាកគណនី",
+      "activateAccount": "ធ្វើឱ្យគណនីសកម្ម",
+      "accountName": "ឈ្មោះគណនី",
+      "bankName": "ឈ្មោះធនាគារ",
+      "accountNumber": "លេខគណនី",
+      "paymentQrCode": "កូដ QR ទូទាត់",
+      "clickQrToView": "ចុច QR ដើម្បីមើលទំហំពេញ",
+      "created": "បង្កើតនៅ៖",
+      "updated": "ធ្វើបច្ចុប្បន្នភាពនៅ៖",
+      "noAccountsFound": "រកមិនឃើញគណនីទូទាត់ទេ។",
+      "closePreview": "បិទការមើលជាមុន"
+    },
+    "propertiesPage": {
+      "title": "អចលនទ្រព្យរបស់ខ្ញុំ",
+      "subtitle": "តាមដានស្ថានភាពទ្រព្យសម្បត្តិ ធ្វើបច្ចុប្បន្នភាពព័ត៌មាន និងពិនិត្យកំណត់ត្រាដំណើរការជាក់ស្តែង។",
+      "addProperty": "បន្ថែមអចលនទ្រព្យថ្មី",
+      "addFirstProperty": "បន្ថែមអចលនទ្រព្យដំបូង",
+      "filters": {
+        "allProperties": "អចលនទ្រព្យទាំងអស់",
+        "pendingChanges": "ការផ្លាស់ប្តូរកំពុងរង់ចាំ",
+        "underReview": "កំពុងពិនិត្យ",
+        "sort": "តម្រៀប",
+        "searchPlaceholder": "ស្វែងរកតាមឈ្មោះ ស្លាក ឬតំបន់...",
+        "allCities": "ទីក្រុងទាំងអស់",
+        "allTypes": "ប្រភេទអចលនទ្រព្យទាំងអស់",
+        "reset": "កំណត់ឡើងវិញ"
+      },
+      "types": {
+        "hotel": "សណ្ឋាគារ",
+        "villa": "វីឡា",
+        "apartment": "អាផាតមិន",
+        "homestay": "សំណាក់ផ្ទះ",
+        "guesthouse": "ផ្ទះសំណាក់"
+      },
+      "emptyStates": {
+        "noPropertiesTitle": "មិនទាន់មានអចលនទ្រព្យចុះបញ្ជីទេ",
+        "noPropertiesMessage": "អ្នកមិនទាន់បានចុះបញ្ជីអចលនទ្រព្យណាមួយនៅឡើយទេ។ បន្ថែមអចលនទ្រព្យដំបូងរបស់អ្នកដើម្បីចាប់ផ្តើមទទួលការកក់។",
+        "noResultsTitle": "រកមិនឃើញអចលនទ្រព្យទេ",
+        "noResultsMessage": "យើងមិនអាចរកឃើញអចលនទ្រព្យណាមួយដែលត្រូវនឹងលក្ខខណ្ឌស្វែងរករបស់អ្នកទេ។",
+        "clearFilters": "សម្អាតតម្រង"
+      },
+      "pagination": {
+        "prev": "មុន",
+        "next": "បន្ទាប់"
+      },
+      "modal": {
+        "detailsTitle": "ព័ត៌មានលម្អិតអចលនទ្រព្យ",
+        "imagesTitle": "រូបភាពអចលនទ្រព្យ",
+        "stepDetails": "ព័ត៌មានលម្អិត",
+        "stepImages": "រូបភាព",
+        "form": {
+          "nameLabel": "ឈ្មោះអចលនទ្រព្យ",
+          "namePlaceholder": "ឧ. Skyline Residency Tower",
+          "typeLabel": "ប្រភេទអចលនទ្រព្យ",
+          "locationLabel": "ទីក្រុង / ទីតាំង",
+          "addressLabel": "អាសយដ្ឋានផ្លូវ",
+          "addressPlaceholder": "ឧ. ផ្លូវលេខ ២១០ សង្កាត់បឹងកេងកង១",
+          "phoneLabel": "លេខទូរស័ព្ទទំនាក់ទំនង",
+          "phonePlaceholder": "ឧ. +855 12 345 678",
+          "emailLabel": "អ៊ីមែលទំនាក់ទំនង",
+          "emailPlaceholder": "ឧ. desks{'@'}property.com",
+          "floorsLabel": "ចំនួនជាន់",
+          "floorsPlaceholder": "1",
+          "descriptionLabel": "ការពិពណ៌នាអចលនទ្រព្យ",
+          "descriptionPlaceholder": "ពិពណ៌នាអំពីរចនាសម្ព័ន្ធ ទីតាំងជិតខាង និងសម្ភារៈប្រណីត...",
+          "mapLabel": "ចំណុចទីតាំងអចលនទ្រព្យលើផែនទី (ចុច ឬអូសដើម្បីកំណត់ទីតាំង)",
+          "latitude": "រយៈទទឹង៖",
+          "longitude": "រយៈបណ្តោយ៖",
+          "notSet": "មិនទាន់កំណត់",
+          "cancel": "បោះបង់",
+          "saveAndAdvance": "រក្សាទុក & បន្ត"
+        },
+        "images": {
+          "dropzoneTitle": "ទម្លាក់រូបភាពអចលនទ្រព្យទីនេះ ឬចុចដើម្បីរកមើល",
+          "dropzoneHint": "គាំទ្រ PNG, JPEG, WebP គុណភាពខ្ពស់ (អតិបរមា 10MB ក្នុងមួយឯកតា កំណត់ 10 ធាតុ)",
+          "stagedUploadLabel": "រូបភាពត្រៀមផ្ទុកឡើង ({count})",
+          "coverPriority": "អាទិភាពគម្រប",
+          "uploadAndFinish": "ផ្ទុកឡើង & បញ្ចប់"
+        },
+        "editProperty": {
+          "title": "កែសម្រួលអចលនទ្រព្យ",
+          "uploadedImagesTitle": "រូបភាពដែលបានផ្ទុកឡើង",
+          "activeCover": "គម្របសកម្ម",
+          "makeCover": "កំណត់ជាគម្រប",
+          "setCover": "កំណត់គម្រប",
+          "deleteImageTitle": "លុបរូបភាព",
+          "addPhoto": "បន្ថែមរូបថត",
+          "unsavedImages": "រូបភាពមិនទាន់រក្សាទុក ({count})",
+          "uploadImages": "ផ្ទុករូបភាពឡើង",
+          "closePanel": "បិទផ្ទាំង",
+          "saveChanges": "រក្សាទុកការផ្លាស់ប្តូរ"
+        },
+        "deleteProperty": {
+          "title": "លុបអចលនទ្រព្យ",
+          "confirmTitle": "លុបអចលនទ្រព្យ??",
+          "confirmMessage": "តើអ្នកប្រាកដថាចង់លុបអចលនទ្រព្យនេះទេ? សកម្មភាពនេះជាអចិន្ត្រៃយ៍ និងមិនអាចត្រឡប់វិញបានទេ។",
+          "cancel": "បោះបង់",
+          "confirm": "លុបអចលនទ្រព្យ"
+        }
+      },
+      "errors": {
+        "nameRequired": "ត្រូវការឈ្មោះអចលនទ្រព្យ។",
+        "nameMinLength": "យ៉ាងហោចណាស់ ៣ តួអក្សរ។",
+        "addressRequired": "ត្រូវការអាសយដ្ឋាន។",
+        "addressMinLength": "យ៉ាងហោចណាស់ ៥ តួអក្សរ។",
+        "phoneRequired": "ត្រូវការលេខទូរស័ព្ទ។",
+        "emailRequired": "ត្រូវការអ៊ីមែល។",
+        "emailInvalid": "ទម្រង់អ៊ីមែលមិនត្រឹមត្រូវ។",
+        "invalidCity": "សូមជ្រើសរើសទីក្រុងត្រឹមត្រូវ។",
+        "imageTypeNotSupported": "\"{name}\" មិនត្រូវបានគាំទ្រទេ។ សូមប្រើតែ PNG ឬ JPG ប៉ុណ្ណោះ។",
+        "imageTooLarge": "\"{name}\" លើសទំហំកំណត់ 10MB។",
+        "maxImagesExceeded": "អ្នកអាចផ្ទុកឡើងបានអតិបរមា {max} រូបភាព។ អ្នកមានរួចហើយ {count}។",
+        "minOneImage": "សូមផ្ទុករូបភាពយ៉ាងហោចណាស់ ១ សន្លឹកដើម្បីបន្ត។"
+      },
+      "toasts": {
+        "addPropertyFailed": "មិនអាចបន្ថែមអចលនទ្រព្យបានទេ។ សូមព្យាយាមម្តងទៀត។",
+        "propertyCreated": "បានបង្កើតអចលនទ្រព្យដោយជោគជ័យ!",
+        "imageUploadFailed": "មិនអាចផ្ទុករូបភាពឡើងបានទេ។ អ្នកអាចបន្ថែមពួកវានៅពេលក្រោយ។",
+        "loadPropertyDetailsFailed": "មិនអាចផ្ទុកព័ត៌មានលម្អិតអចលនទ្រព្យបានទេ។",
+        "deleteImageFailed": "មិនអាចលុបរូបភាពបានទេ។",
+        "setCoverFailed": "មិនអាចកំណត់រូបភាពគម្របបានទេ។",
+        "imagesUploaded": "បានផ្ទុករូបភាពឡើង។",
+        "imagesUploadFailedGeneric": "មិនអាចផ្ទុករូបភាពឡើងបានទេ។",
+        "propertyChangesSubmitted": "ការផ្លាស់ប្តូរអចលនទ្រព្យរបស់អ្នកត្រូវបានដាក់ស្នើសម្រាប់ការអនុម័តពីអ្នកគ្រប់គ្រង។",
+        "propertyUpdated": "បានធ្វើបច្ចុប្បន្នភាពអចលនទ្រព្យដោយជោគជ័យ!",
+        "submitChangesFailed": "មិនអាចដាក់ស្នើការផ្លាស់ប្តូរបានទេ។ សូមព្យាយាមម្តងទៀត។",
+        "propertyDeactivated": "អចលនទ្រព្យត្រូវបានផ្អាក។",
+        "propertyActivated": "អចលនទ្រព្យត្រូវបានធ្វើឱ្យសកម្ម។",
+        "deactivatePropertyFailed": "មិនអាចផ្អាកអចលនទ្រព្យបានទេ។ សូមព្យាយាមម្តងទៀត។",
+        "activatePropertyFailed": "មិនអាចធ្វើឱ្យអចលនទ្រព្យសកម្មបានទេ។ សូមព្យាយាមម្តងទៀត។",
+        "loadPropertiesFailed": "មិនអាចផ្ទុកអចលនទ្រព្យបានទេ។",
+        "assetPurged": "ទ្រព្យសម្បត្តិត្រូវបានលុបចោលដោយជោគជ័យ។",
+        "destructionFailed": "ខ្សែសង្វាក់លុបបំបាត់បរាជ័យ។"
+      }
+    },
+    "propertyDetailPage": {
+      "loading": "កំពុងផ្ទុកព័ត៌មានលម្អិតអចលនទ្រព្យ...",
+      "notAvailable": "មិនអាចរកបានទេ",
+      "backToProperties": "ត្រឡប់ទៅអចលនទ្រព្យ",
+      "cover": "គម្រប",
+      "noImagesUploaded": "មិនទាន់មានរូបភាពដែលបានផ្ទុកឡើងទេ។",
+      "noImagesAlt": "គ្មានរូបភាព",
+      "closePreview": "បិទការមើលជាមុន",
+      "propertyImageAlt": "រូបភាពអចលនទ្រព្យ",
+      "sections": {
+        "propertyImages": "រូបភាពអចលនទ្រព្យ",
+        "availabilityCalendar": "ប្រតិទិនភាពទំនេរ",
+        "propertyInformation": "ព័ត៌មានអចលនទ្រព្យ",
+        "contactInformation": "ព័ត៌មានទំនាក់ទំនង",
+        "locationCoordinates": "កូអរដោនេទីតាំង",
+        "ownerInformation": "ព័ត៌មានម្ចាស់",
+        "quickActions": "សកម្មភាពរហ័ស",
+        "timeline": "កាលវិភាគ"
+      },
+      "fields": {
+        "propertyName": "ឈ្មោះអចលនទ្រព្យ",
+        "category": "ប្រភេទ",
+        "city": "ទីក្រុង",
+        "province": "ខេត្ត",
+        "country": "ប្រទេស",
+        "numberOfFloors": "ចំនួនជាន់",
+        "address": "អាសយដ្ឋាន",
+        "description": "ការពិពណ៌នា",
+        "phone": "ទូរស័ព្ទ",
+        "email": "អ៊ីមែល",
+        "latitude": "រយៈទទឹង",
+        "longitude": "រយៈបណ្តោយ",
+        "name": "ឈ្មោះ",
+        "created": "បង្កើតនៅ",
+        "lastUpdated": "ធ្វើបច្ចុប្បន្នភាពចុងក្រោយ"
+      },
+      "badges": {
+        "pendingChanges": "ការផ្លាស់ប្តូរកំពុងរង់ចាំ",
+        "changesRejected": "ការផ្លាស់ប្តូរត្រូវបានបដិសេធ"
+      },
+      "banners": {
+        "pendingTitle": "ការផ្លាស់ប្តូរកំពុងរង់ចាំ — កំពុងរង់ចាំការអនុម័តពីអ្នកគ្រប់គ្រង",
+        "pendingMessage": "អតិថិជននៅតែឃើញអចលនទ្រព្យដើមដែលបានអនុម័ត។ វានឹងធ្វើបច្ចុប្បន្នភាពដោយស្វ័យប្រវត្តិនៅពេលអ្នកគ្រប់គ្រងអនុម័តសំណើកែប្រែរបស់អ្នក។",
+        "rejectedTitle": "ការផ្លាស់ប្តូរអចលនទ្រព្យរបស់អ្នកត្រូវបានបដិសេធ",
+        "reasonLabel": "ហេតុផល",
+        "rejectedMessage": "អចលនទ្រព្យដើមរបស់អ្នកនៅតែដំណើរការ និងមិនផ្លាស់ប្តូរ។ អ្នកអាចកែសម្រួល និងដាក់ស្នើការផ្លាស់ប្តូររបស់អ្នកម្តងទៀតខាងក្រោម។",
+        "editAndResubmit": "កែសម្រួល & ដាក់ស្នើម្តងទៀត",
+        "propertyRejectedTitle": "អចលនទ្រព្យរបស់អ្នកត្រូវបានបដិសេធ",
+        "propertyRejectedMessage": "សូមពិនិត្យមើលហេតុផលខាងក្រោម ធ្វើការកែប្រែចាំបាច់ ហើយដាក់ស្នើសុំការអនុម័តម្តងទៀត។"
+      },
+      "actions": {
+        "editProperty": "កែសម្រួលអចលនទ្រព្យ",
+        "editPendingApproval": "កែសម្រួលកំពុងរង់ចាំការអនុម័ត",
+        "locked": "បានចាក់សោ",
+        "manageRooms": "គ្រប់គ្រងបន្ទប់",
+        "processing": "កំពុងដំណើរការ...",
+        "deactivateProperty": "ផ្អាកអចលនទ្រព្យ",
+        "activateProperty": "ធ្វើឱ្យអចលនទ្រព្យសកម្ម"
+      },
+      "confirm": {
+        "deactivateTitle": "ផ្អាកអចលនទ្រព្យ",
+        "deactivateMessage": "ផ្អាកអចលនទ្រព្យនេះ? វានឹងលាក់ពីភ្ញៀវ។",
+        "activateTitle": "ធ្វើឱ្យអចលនទ្រព្យសកម្ម",
+        "activateMessage": "ធ្វើឱ្យអចលនទ្រព្យនេះសកម្ម? វានឹងអាចមើលឃើញដោយភ្ញៀវម្តងទៀត។"
+      },
+      "errors": {
+        "nameRequired": "ត្រូវការឈ្មោះអចលនទ្រព្យ។",
+        "nameMinLength": "យ៉ាងហោចណាស់ ៣ តួអក្សរ។",
+        "addressRequired": "ត្រូវការអាសយដ្ឋាន។",
+        "addressMinLength": "យ៉ាងហោចណាស់ ៥ តួអក្សរ។",
+        "phoneRequired": "ត្រូវការលេខទូរស័ព្ទ។",
+        "emailRequired": "ត្រូវការអ៊ីមែល។",
+        "emailInvalid": "ទម្រង់អ៊ីមែលមិនត្រឹមត្រូវ។"
+      },
+      "toasts": {
+        "loadPropertyDetailsFailed": "មិនអាចផ្ទុកព័ត៌មានលម្អិតអចលនទ្រព្យបានទេ។",
+        "propertyChangesSubmitted": "ការផ្លាស់ប្តូររបស់អ្នកត្រូវបានដាក់ស្នើសម្រាប់ការអនុម័តពីអ្នកគ្រប់គ្រង។",
+        "propertyUpdated": "បានធ្វើបច្ចុប្បន្នភាពអចលនទ្រព្យដោយជោគជ័យ!",
+        "submitChangesFailed": "មិនអាចដាក់ស្នើការផ្លាស់ប្តូរបានទេ។ សូមព្យាយាមម្តងទៀត។"
+      },
+      "modal": {
+        "editPropertyTitle": "កែសម្រួលអចលនទ្រព្យ",
+        "requestChangesTitle": "ស្នើសុំកែប្រែអចលនទ្រព្យ",
+        "approvalRequiredTitle": "ត្រូវការការអនុម័តពីអ្នកគ្រប់គ្រង។",
+        "approvalRequiredMessage": "អចលនទ្រព្យនេះកំពុងដំណើរការ — ការផ្លាស់ប្តូររបស់អ្នកនឹងត្រូវបានដាក់ស្នើជាសំណើកែប្រែកំពុងរង់ចាំ។ បញ្ជីបច្ចុប្បន្ននឹងនៅដដែលរហូតដល់អ្នកគ្រប់គ្រងអនុម័ត។",
+        "previousRejectionReason": "ហេតុផលបដិសេធពីមុន៖",
+        "cancel": "បោះបង់",
+        "submitting": "កំពុងដាក់ស្នើ...",
+        "submitForApproval": "ដាក់ស្នើសម្រាប់ការអនុម័ត",
+        "saveChanges": "រក្សាទុកការផ្លាស់ប្តូរ",
+        "form": {
+          "nameLabel": "ឈ្មោះអចលនទ្រព្យ *",
+          "namePlaceholder": "ឧ. Sunset Villa",
+          "typeLabel": "ប្រភេទ *",
+          "locationLabel": "ទីក្រុង *",
+          "floorsLabel": "ចំនួនជាន់ *",
+          "floorsPlaceholder": "ឧ. 5",
+          "phoneLabel": "លេខទូរស័ព្ទទំនាក់ទំនង *",
+          "phonePlaceholder": "+855 12 345 678",
+          "emailLabel": "អ៊ីមែលទំនាក់ទំនង *",
+          "emailPlaceholder": "contact{'@'}example.com",
+          "addressLabel": "អាសយដ្ឋាន *",
+          "addressPlaceholder": "អាសយដ្ឋានផ្លូវ",
+          "descriptionLabel": "ការពិពណ៌នា",
+          "descriptionPlaceholder": "ការពិពណ៌នាសង្ខេបសម្រាប់ភ្ញៀវ..."
+        }
+      }
+    },
+    "analytics": {
+      "loadingDashboard": "កំពុងផ្ទុកផ្ទាំងគ្រប់គ្រងម្ចាស់...",
+      "retry": "ព្យាយាមម្តងទៀត",
+      "dashboardEyebrow": "ទិន្នន័យប្រចាំឆ្នាំ · ទិន្នន័យផ្ទាល់",
+      "dashboardTitle": "ផ្ទាំងវិភាគ",
+      "dashboardSubtitle": "តាមដានប្រាក់ចំណូល ចរាចរណ៍ការកក់ និងដំណើរការអចលនទ្រព្យតាមពេលវេលាជាក់ស្តែង។",
+      "year": "ជ្រើសរើសឆ្នាំ",
+      "summaryMetrics": "សូចនាករសរុប",
+      "quickActions": "សកម្មភាពរហ័ស",
+      "quickActionsSubtitle": "រុករកទៅផ្នែកសំខាន់ៗភ្លាមៗ",
+      "approvalTitle": "ស្ថានភាពអនុម័តអចលនទ្រព្យ",
+      "quickNavigation": "រុករករហ័ស",
+      "noApprovalStatuses": "មិនមានស្ថានភាពអនុម័តទេ។",
+      "noQuickLinks": "មិនមានតំណរហ័សទេ។",
+      "totalProperties": "អចលនទ្រព្យសរុប",
+      "approval": {
+        "activeListings": "បញ្ជីដែលបានអនុម័ត និងសកម្ម",
+        "pendingAudits": "កំពុងរង់ចាំការត្រួតពិនិត្យ",
+        "draftModeSuspended": "របៀបព្រាង / ផ្អាក"
+      },
+      "empty": {
+        "title": "មិនទាន់មានទិន្នន័យនៅឡើយទេ",
+        "subtitle": "បន្ថែមអចលនទ្រព្យដំបូងរបស់អ្នក ដើម្បីចាប់ផ្តើមទទួលការកក់— ទិន្នន័យវិភាគរបស់អ្នកនឹងបង្ហាញនៅទីនេះនៅពេលអ្នកធ្វើដូច្នេះ។"
+      },
+      "yearly": "ប្រចាំឆ្នាំ",
+      "reservationOverviewTitle": "ទិដ្ឋភាពទូទៅនៃការកក់",
+      "bookingsCompleted": "ការកក់ដែលបានបញ្ចប់",
+      "revenueBySegmentTitle": "ប្រាក់ចំណូលតាមផ្នែក",
+      "currentQuarter": "ត្រីមាសបច្ចុប្បន្ន",
+      "recentReservationsTitle": "ការកក់ថ្មីៗ",
+      "recentReservationsSubtitle": "ការកក់ចុងក្រោយនៅទូទាំងអចលនទ្រព្យរបស់អ្នក។",
+      "recentReservationsTrafficSubtitle": "ការកក់ចុងក្រោយពីអចលនទ្រព្យរបស់អ្នក។",
+      "reservations": {
+        "guest": "ភ្ញៀវ",
+        "propertyRoom": "អចលនទ្រព្យ / បន្ទប់",
+        "checkInOut": "ថ្ងៃចូល / ថ្ងៃចេញ",
+        "amount": "ចំនួនទឹកប្រាក់",
+        "status": "ស្ថានភាព"
+      },
+      "items": "ធាតុ",
+      "noRoomAssigned": "មិនបានកំណត់បន្ទប់",
+      "to": "ទៅ",
+      "unknownProperty": "អចលនទ្រព្យមិនស្គាល់",
+      "trafficOverviewTitle": "ទិដ្ឋភាពចរាចរណ៍",
+      "trafficOverviewSubtitle": "វគ្គប្រចាំសប្ដាហ៍ និងការបម្លែង",
+      "sessions": "វគ្គ",
+      "conversions": "ការបម្លែង",
+      "dailyConversionRate": "អត្រាបម្លែងប្រចាំថ្ងៃ",
+      "thisWeek": "សប្ដាហ៍នេះ",
+      "propertyMix": "សមាសភាពអចលនទ្រព្យ",
+      "revenueBySegment": "ប្រាក់ចំណូលតាមផ្នែក",
+      "byPercent": "តាម %",
+      "error": {
+        "failedToLoadDashboardData": "បរាជ័យក្នុងការផ្ទុកទិន្នន័យផ្ទាំងគ្រប់គ្រង។ សូមប្រាកដថា data.json មាន។"
+      },
+      "summary": {
+        "totalProperties": "អចលនទ្រព្យសរុប",
+        "totalBookings": "ការកក់សរុប",
+        "totalRevenue": "ប្រាក់ចំណូលសរុប",
+        "paidRevenue": "ប្រាក់ចំណូលដែលបានទទួល"
+      }
+    },
+    "reviews": {
+      "title": "មតិយោបល់របស់ភ្ញៀវ",
+      "subtitle": "ឆ្លើយតបភ្ញៀវ និងបង្កើនកេរ្តិ៍ឈ្មោះរបស់អ្នក។",
+      "refresh": "ធ្វើឱ្យទាន់សម័យ",
+      "stats": {
+        "totalReviews": "មតិយោបល់សរុប",
+        "avgRating": "ការវាយតម្លៃជាមធ្យម",
+        "replied": "បានឆ្លើយតប",
+        "needsReply": "ត្រូវការឆ្លើយតប"
+      },
+      "breakdown": "ការបែងចែកការវាយតម្លៃ",
+      "filters": {
+        "all": "ទាំងអស់",
+        "needsReply": "ត្រូវការឆ្លើយតប",
+        "replied": "បានឆ្លើយតប",
+        "fiveStar": "5★",
+        "low": "ទាប (≤3★)"
+      },
+      "sort": {
+        "newest": "ថ្មីបំផុត",
+        "oldest": "ចាស់បំផុត",
+        "highest": "ការវាយតម្លៃខ្ពស់បំផុត",
+        "lowest": "ការវាយតម្លៃទាបបំផុត"
+      },
+      "search": "ស្វែងរកភ្ញៀវ ឬអចលនទ្រព្យ…",
+      "empty": "មិនទាន់មានមតិយោបល់ពីភ្ញៀវទេ។",
+      "emptyFilter": "រកមិនឃើញមតិយោបល់ដែលត្រូវនឹងការច្រោះ។",
+      "loading": "កំពុងផ្ទុកមតិយោបល់...",
+      "tryAgain": "ព្យាយាមម្តងទៀត",
+      "loadFailed": "មិនអាចផ្ទុកមតិយោបល់បានទេ។",
+      "replyPosted": "បានប្រកាសការឆ្លើយតបដោយជោគជ័យ!",
+      "replyPostFailed": "មិនអាចប្រកាសការឆ្លើយតបបានទេ។",
+      "replyRemoved": "បានលុបការឆ្លើយតប។",
+      "replyRemoveFailed": "មិនអាចលុបការឆ្លើយតបបានទេ។",
+      "card": {
+        "noReplyYet": "មិនទាន់មានការឆ្លើយតប",
+        "replyToGuest": "ឆ្លើយតបភ្ញៀវ",
+        "yourReply": "ការឆ្លើយតបរបស់អ្នក",
+        "edit": "កែប្រែ",
+        "remove": "លុប",
+        "editReply": "កែប្រែការឆ្លើយតបរបស់អ្នក",
+        "replyToThis": "ឆ្លើយតបភ្ញៀវវិញ",
+        "posting": "កំពុងបង្ហោះ…",
+        "saveChanges": "រក្សាទុកការផ្លាស់ប្តូរ",
+        "postReply": "បង្ហោះការឆ្លើយតប",
+        "cancel": "បោះបង់",
+        "updatePlaceholder": "ធ្វើបច្ចុប្បន្នភាពការឆ្លើយតបរបស់អ្នក…",
+        "replyPlaceholder": "អរគុណភ្ញៀវ ហើយឆ្លើយតបទៅនឹងមតិយោបល់របស់ពួកគេ…",
+        "confirmRemove": "លុបការឆ្លើយតបរបស់អ្នករចំពោះការពិនិត្យនេះ?",
+        "removeTitle": "លុបការឆ្លើយតប?",
+        "ratings": {
+          "excellent": "ល្អប្រសើរ",
+          "veryGood": "ល្អណាស់",
+          "good": "ល្អ",
+          "fair": "មធ្យម",
+          "poor": "មិនល្អ"
+        }
+      }
+    }
+  },
+  "reviewManagement": {
+    "hero": {
+      "eyebrow": "ប្រវត្តិមតិរបស់អ្នក",
+      "title": "រៀងរាល់ការស្នាក់នៅ,<br />សំឡេងរបស់អ្នក។",
+      "subtitle": "គ្រប់គ្រងមតិ កែប្រែគំនិត និងជួយអ្នកដំណើរនាពេលអនាគតធ្វើជម្រើសបានត្រឹមត្រូវ។",
+      "writeReview": "សរសេរមតិ",
+      "totalReviews": "មតិសរុប",
+      "avgRating": "ពិន្ទុមធ្យម",
+      "readyToReview": "រង់ចាំសរសេរមតិ"
+    },
+    "ratingLabel": {
+      "poor": "ខ្សោយ",
+      "fair": "ល្មមល្អ",
+      "good": "ល្អ",
+      "veryGood": "ល្អណាស់",
+      "excellent": "ល្អឥតខ្ចោះ"
+    },
+    "filter": {
+      "searchPlaceholder": "ស្វែងរកមតិ...",
+      "sortRecent": "ថ្មីបំផុត",
+      "sortHighest": "ពិន្ទុខ្ពស់បំផុត",
+      "sortLowest": "ពិន្ទុទាបបំផុត",
+      "tabAll": "ទាំងអស់",
+      "tab4plus": "4+ ផ្កាយ",
+      "tabReplied": "ម្ចាស់ផ្ទះឆ្លើយតប"
+    },
+    "state": {
+      "loading": "កំពុងផ្ទុកមតិរបស់អ្នក…",
+      "errorTitle": "មិនអាចផ្ទុកមតិបានទេ",
+      "errorFallback": "មានបញ្ហាកើតឡើង",
+      "tryAgain": "ព្យាយាមម្តងទៀត",
+      "emptyTitle": "មិនទាន់មានមតិទេ",
+      "emptySub": "ចែករំលែកបទពិសោធន៍ពីការស្នាក់នៅរបស់អ្នក។",
+      "writeFirst": "សរសេរមតិដំបូងរបស់អ្នក",
+      "noCompletedStays": "អ្នកមិនទាន់មានការស្នាក់នៅណាមួយដែលបានបញ្ចប់ និងអាចសរសេរមតិបានទេ។ សូមពិនិត្យប្រវត្តិការកក់របស់អ្នក។",
+      "noReservations": "អ្នកមិនទាន់មានការកក់ទេ។ សូមរុករកទីតាំងស្នាក់នៅ ដើម្បីធ្វើការកក់ដំបូងរបស់អ្នក។"
+    },
+    "card": {
+      "room": "បន្ទប់",
+      "to": "ដល់",
+      "propertyResponse": "ការឆ្លើយតបពីម្ចាស់ទីតាំង",
+      "edit": "កែប្រែ",
+      "delete": "លុប",
+      "defaultProperty": "ទីតាំងស្នាក់នៅ"
+    },
+    "sidebar": {
+      "yourStats": "ស្ថិតិរបស់អ្នក",
+      "reviews": "មតិ",
+      "avgRating": "ពិន្ទុមធ្យម",
+      "completedStays": "ការស្នាក់នៅដែលបានបញ្ចប់",
+      "ctaTitle": "ចែករំលែកបទពិសោធន៍របស់អ្នក",
+      "ctaSub": "មតិរបស់អ្នកជួយអ្នកដំណើរផ្សេងទៀតជ្រើសរើសការស្នាក់នៅបានត្រឹមត្រូវ។"
+    },
+    "editModal": {
+      "title": "កែប្រែមតិ",
+      "ratingLabel": "ការវាយតម្លៃ",
+      "commentLabel": "មតិយោបល់",
+      "commentPlaceholder": "ចែករំលែកបទពិសោធន៍របស់អ្នក...",
+      "saving": "កំពុងរក្សាទុក…",
+      "saveChanges": "រក្សាទុកការផ្លាស់ប្តូរ",
+      "saveSuccess": "បានធ្វើបច្ចុប្បន្នភាពមតិដោយជោគជ័យ",
+      "saveFailed": "មិនអាចធ្វើបច្ចុប្បន្នភាពមតិបានទេ"
+    },
+    "deleteModal": {
+      "title": "លុបមតិ",
+      "body": "ការធ្វើនេះនឹងលុបមតិរបស់អ្នកជាអចិន្ត្រៃយ៍។ សកម្មភាពនេះមិនអាចត្រឡប់វិញបានទេ។",
+      "deleting": "កំពុងលុប…",
+      "confirm": "លុបមតិ",
+      "deleteSuccess": "បានលុបមតិដោយជោគជ័យ",
+      "deleteFailed": "មិនអាចលុបមតិបានទេ"
+    }
+  },
+  "amenityManagement": {
+    "breadcrumb": {
+      "dashboard": "← ផ្ទាំងគ្រប់គ្រង",
+      "amenities": "សម្ភារៈ"
+    },
+    "title": "សម្ភារៈ",
+    "subtitle": "មើលសម្ភារៈទាំងអស់ដែលមាន និងគ្រប់គ្រងវាសម្រាប់អចលនទ្រព្យរបស់អ្នក",
+    "tabs": {
+      "catalogue": "កាតាឡុក",
+      "myProperties": "អចលនទ្រព្យរបស់ខ្ញុំ"
+    },
+    "catalogue": {
+      "loading": "កំពុងផ្ទុកសម្ភារៈ...",
+      "selectProperty": "អចលនទ្រព្យ",
+      "selectPropertyPlaceholder": "ជ្រើសរើសអចលនទ្រព្យ...",
+      "noPropertySelected": "ជ្រើសរើសអចលនទ្រព្យខាងលើដើម្បីមើល និងកែសម្រួលសម្ភារៈរបស់វា។"
+    },
+    "myProperties": {
+      "subtitle": "ជ្រើសរើសអចលនទ្រព្យដើម្បីមើល និងកែប្រែសម្ភារៈ។",
+      "allProperties": "អចលនទ្រព្យទាំងអស់",
+      "loading": "កំពុងផ្ទុកអចលនទ្រព្យ...",
+      "empty": {
+        "title": "មិនទាន់មានអចលនទ្រព្យ",
+        "description": "បន្ថែមអចលនទ្រព្យដំបូងរបស់អ្នក",
+        "button": "បន្ថែមអចលនទ្រព្យ"
+      },
+      "amenitiesAssigned": "បានកំណត់ {count} សម្ភារៈ",
+      "editButton": "កែប្រែសម្ភារៈ",
+      "addMore": "បន្ថែមទៀត"
+    },
+    "saveBar": {
+      "selected": "បានជ្រើសរើស {count} សម្ភារៈ",
+      "discard": "បោះបង់",
+      "saving": "កំពុងរក្សាទុក...",
+      "saved": "✓ រក្សាទុករួច",
+      "saveChanges": "រក្សាទុកការផ្លាស់ប្តូរ"
+    },
+    "modal": {
+      "title": "កែប្រែសម្ភារៈ",
+      "cancel": "បោះបង់",
+      "saving": "កំពុងរក្សាទុក...",
+      "saved": "✓ រក្សាទុករួច",
+      "saveChanges": "រក្សាទុកការផ្លាស់ប្តូរ"
+    },
+    "selector": {
+      "searchPlaceholder": "ស្វែងរកសម្ភារៈ...",
+      "all": "ទាំងអស់",
+      "noResults": "រកមិនឃើញសម្ភារៈ",
+      "amenityCount": "{count} សម្ភារៈ"
+    },
+    "errors": {
+      "loadAmenities": "មិនអាចផ្ទុកសម្ភារៈបានទេ។",
+      "loadProperties": "មិនអាចផ្ទុកអចលនទ្រព្យរបស់អ្នកបានទេ។",
+      "loadPropertyAmenities": "មិនអាចផ្ទុកសម្ភារៈរបស់អចលនទ្រព្យនេះបានទេ។",
+      "saveAmenities": "មិនអាចរក្សាទុកសម្ភារៈបានទេ។"
+    }
+  },
+  "bookingHistory": {
+    "breadcrumb": {
+      "dashboard": "ផ្ទាំងគ្រប់គ្រង",
+      "title": "ប្រវត្តិការកក់"
+    },
+    "export": "នាំចេញការស្នាក់នៅ (CSV)",
+    "stats": {
+      "totalBookings": "ការកក់សរុប",
+      "acrossProperties": "នៅទូទាំងអចលនទ្រព្យ",
+      "totalNights": "យប់សរុប",
+      "tierStatus": "កម្រិត",
+      "tierLabel": "មាសអេលីត",
+      "capitalInvested": "ទឹកប្រាក់បានបង់",
+      "inclusive": "រួមមានការអាប់ដេតបន្ទប់",
+      "activeItinerary": "កម្មវិធីដំណើរសកម្ម",
+      "live": "{count} កំពុងដំណើរការ",
+      "checkInActive": "ពេលវេលាឆែកឆេរកំពុងដំណើរការ"
+    },
+    "filters": {
+      "title": "ប្រវត្តិការកក់របស់អ្នក",
+      "subtitle": "គ្រប់គ្រង វាយតម្លៃ ឬធ្វើបច្ចុប្បន្នភាពកំណត់ត្រាការស្នាក់នៅ។",
+      "all": "ការស្នាក់នៅទាំងអស់",
+      "upcoming": "ខាងមុខ",
+      "completed": "បានបញ្ចប់"
+    },
+    "state": {
+      "loading": "កំពុងទាញយកទិន្នន័យ...",
+      "error": "មិនអាចផ្ទុកការកក់បានទេ។",
+      "retry": "ព្យាយាមម្តងទៀត",
+      "empty": "រកមិនឃើញការកក់ទេ។",
+      "cancelFailed": "មិនអាចលុបចោលការកក់បានទេ។ សូមព្យាយាមម្តងទៀត។",
+      "noPayment": "រកមិនឃើញការទូទាត់សម្រាប់ការកក់នេះទេ។",
+      "noPaymentTitle": "គ្មានការទូទាត់"
+    }
+  },
+  "reservationDetail": {
+    "back": "ថយក្រោយ",
+    "title": "ព័ត៌មានលម្អិតការកក់",
+    "yourStay": "ការស្នាក់នៅរបស់អ្នក",
+    "loading": "កំពុងផ្ទុកការកក់…",
+    "error": "មិនអាចផ្ទុកព័ត៌មានលម្អិតការកក់បានទេ។",
+    "retry": "ព្យាយាមម្តងទៀត",
+    "bookingSummary": {
+      "label": "សរុបការកក់",
+      "checkIn": "ឆែកឆេរ",
+      "checkOut": "ចេញ",
+      "nights": "យប់",
+      "guests": "ភ្ញៀវ",
+      "totalPaid": "បង់ប្រាក់សរុប",
+      "payment": "ការទូទាត់",
+      "refund": "ការសងប្រាក់វិញ"
+    },
+    "cancellationReason": {
+      "label": "មូលហេតុនៃការលុបចោល"
+    },
+    "policy": {
+      "label": "គោលនយោបាយលុបចោល",
+      "free": "លុបចោលឥតគិតថ្លៃ",
+      "partial": "សងប្រាក់វិញមួយផ្នែក",
+      "strict": "មិនអាចសងប្រាក់វិញ",
+      "youReceive": "អ្នកនឹងទទួលបាន",
+      "cancelBy": "លុបចោលមុន {deadline} ដើម្បីទទួលប្រាក់សងវិញទាំងអស់"
+    },
+    "notice": {
+      "title": "មុននឹងលុបចោល",
+      "irreversible": "ការលុបចោលមិនអាចត្រឡប់វិញបានទេ។",
+      "refundTime": "ការសងប្រាក់វិញត្រូវដំណើរការក្នុងរយៈ ៥–១០ ថ្ងៃធ្វើការ។",
+      "notification": "នឹងមានការជូនដំណឹងនៅពេលការលុបចោលត្រូវបានបញ្ជាក់។"
+    },
+    "form": {
+      "reasonLabel": "មូលហេតុនៃការលុបចោល",
+      "reasonPlaceholder": "ឧទាហរណ៍ ផ្លាស់ប្តូរផែនការ មូលហេតុផ្ទាល់ខ្លួន…",
+      "reasonError": "សូមបញ្ជាក់មូលហេតុនៃការលុបចោល។",
+      "cancelError": "មិនអាចលុបចោលបានទេ។ សូមព្យាយាមម្តងទៀត។"
+    },
+    "actions": {
+      "keep": "រក្សាការកក់",
+      "goBack": "ត្រឡប់ក្រោយ",
+      "cancel": "លុបចោលការកក់",
+      "confirm": "បញ្ជាក់ការលុបចោល",
+      "cancelling": "កំពុងលុបចោល…",
+      "payNow": "បង់ប្រាក់ឥឡូវ",
+      "reupload": "បង្ហោះភស្តុតាងម្តងទៀត"
+    },
+    "blocked": {
+      "paymentSubmitted": "មិនអាចលុបចោលបានទេ — ការទូទាត់របស់អ្នកបានដាក់ស្នើរួចហើយ។",
+      "paymentRejected": "ការទូទាត់ត្រូវបានបដិសេធ។ សូមបង្ហោះភស្តុតាងការទូទាត់ម្តងទៀត។"
+    },
+    "refund": {
+      "eyebrow": "ការទូទាត់បានដាក់ស្នើរួចហើយ",
+      "title": "ស្នើសុំសងប្រាក់វិញ",
+      "description": "ការទូទាត់របស់អ្នកបានដាក់ស្នើរួចហើយ។ ដើម្បីលុបចោលការកក់ សូមដាក់ស្នើសុំសងប្រាក់វិញ។ ម្ចាស់នឹងពិនិត្យ និងដំណើរការ។",
+      "reasonLabel": "មូលហេតុស្នើសុំសងប្រាក់វិញ",
+      "reasonPlaceholder": "ឧទាហរណ៍ ផ្លាស់ប្តូរផែនការ អាសន្ន មូលហេតុផ្ទាល់ខ្លួន…",
+      "reasonError": "សូមបញ្ជាក់មូលហេតុស្នើសុំសងប្រាក់វិញ។",
+      "requestButton": "ស្នើសុំសងប្រាក់វិញ",
+      "submitButton": "ដាក់ស្នើសុំសងប្រាក់វិញ",
+      "submitting": "កំពុងដាក់ស្នើ…",
+      "successTitle": "បានដាក់ស្នើ",
+      "successMessage": "ការស្នើសុំសងប្រាក់វិញបានដាក់ស្នើដោយជោគជ័យ។",
+      "errorMessage": "មិនអាចដាក់ស្នើសុំសងប្រាក់វិញបានទេ។ សូមព្យាយាមម្តងទៀត។",
+      "rejectedTitle": "ការស្នើសុំសងប្រាក់វិញត្រូវបានបដិសេធ",
+      "rejectedDesc": "ម្ចាស់ការស្នាក់នៅបានបដិសេធការស្នើសុំសងប្រាក់វិញរបស់អ្នក។",
+      "ownerNote": "កំណត់សម្គាល់របស់ម្ចាស់៖",
+      "requestAgainTitle": "ស្នើសុំសងប្រាក់វិញម្តងទៀត",
+      "requestAgainDesc": "អ្នកអាចដាក់ស្នើសុំសងប្រាក់វិញម្តងទៀត ដោយបញ្ជាក់ព័ត៌មានលម្អិតបន្ថែម ឬការពន្យល់ទៅកាន់ម្ចាស់ផ្ទះ។",
+      "minChars": "មូលហេតុត្រូវតែមានយ៉ាងហោចណាស់ ១០ តួអក្សរ។"
+    },
+    "toast": {
+      "successTitle": "បានលុបចោល",
+      "successMessage": "ការកក់របស់អ្នកត្រូវបានលុបចោលដោយជោគជ័យ។"
+    }
+  },
+  "cancellationPolicy": {
+    "free": {
+      "description": "លុបចោលយ៉ាងហោចណាស់ ២៤ ម៉ោងមុនការឆែកឆេរ ដើម្បីទទួលប្រាក់សងវិញទាំងអស់។"
+    },
+    "partial": {
+      "description": "ការលុបចោលក្នុងរយៈ ២៤ ម៉ោងមុនការឆែកឆេរ ទទួលបានប្រាក់សងវិញ ៥០%។"
+    },
+    "strict": {
+      "description": "ថ្ងៃឆែកឆេរបានកន្លងផុតហើយ។ មិនអាចសងប្រាក់វិញបានទេ។"
+    },
+    "breakdown": {
+      "sevenPlus": "ច្រើនជាង ២៤ ម៉ោងមុនការឆែកឆេរ",
+      "oneToSix": "ក្នុងរយៈ ២៤ ម៉ោងមុនការឆែកឆេរ",
+      "sameDay": "ថ្ងៃដដែល ឬក្រោយការឆែកឆេរ",
+      "sameDayAfter": "ថ្ងៃដដែល ឬក្រោយការឆែកឆេរ",
+      "fullRefund": "សងប្រាក់វិញ ១០០%",
+      "halfRefund": "សងប្រាក់វិញ ៥០%",
+      "noRefund": "មិនមានការសងប្រាក់វិញ"
+    },
+    "blocked": {
+      "alreadyCancelled": "ការកក់នេះត្រូវបានលុបចោលរួចហើយ។",
+      "completed": "ការស្នាក់នៅដែលបានបញ្ចប់មិនអាចលុបចោលបានទេ។",
+      "checkInPassed": "មិនអាចលុបចោលបន្ទាប់ពីការឆែកឆេរបានចាប់ផ្តើមហើយ។",
+      "notEligible": "ការកក់នេះមិនមានសិទ្ធិលុបចោលទេ។"
+    }
+  },
+  "admin": {
+    "profile": {
+      "name": "ឈ្មោះអ្នកគ្រប់គ្រង",
+      "role": "អ្នកគ្រប់គ្រងជាន់ខ្ពស់"
+    },
+    "sidebar": {
+      "navigation": "ការរុករក",
+      "analytics": "វិភាគ",
+      "properties": "អចលនទ្រព្យ",
+      "reservations": "ការកក់",
+      "users": "អ្នកប្រើប្រាស់",
+      "settings": "ការកំណត់"
+    },
+    "dashboardHero": {
+      "eyebrow": "មជ្ឈមណ្ឌលគ្រប់គ្រងការអនុម័ត",
+      "title": "ការអនុម័តអចលនទ្រព្យ",
+      "subtitle": "ពិនិត្យ និងគ្រប់គ្រងសំណើបញ្ជីម្ចាស់ផ្ទះនៅលើវេទិកា។"
+    },
+    "propertyApprovalPage": {
+      "sort": {
+        "newest": "ថ្មីបំផុតមុន",
+        "oldest": "ចាស់បំផុតមុន"
+      },
+      "errors": {
+        "dataFetchingTitle": "ការទាញយកទិន្នន័យត្រូវបានរំខាន",
+        "retryButton": "ព្យាយាមភ្ជាប់ម្តងទៀត"
+      },
+      "loading": {
+        "syncing": "កំពុងធ្វើសមកាលកម្មមូលដ្ឋានទិន្នន័យអចលនទ្រព្យ..."
+      },
+      "emptyState": {
+        "noMatchTitle": "គ្មានលទ្ធផលដែលត្រូវគ្នា",
+        "noMatchDesc": "យើងមិនអាចរកឃើញកំណត់ត្រាណាមួយត្រូវនឹង \"{query}\" ទេ។ សូមពិនិត្យអក្ខរាវិរុទ្ធរបស់អ្នក។",
+        "noPendingTitle": "គ្មានសំណើកំពុងរង់ចាំ",
+        "noPendingDesc": "ល្អប្រសើរ! គ្មានបញ្ជីអចលនទ្រព្យណាមួយកំពុងរង់ចាំការត្រួតពិនិត្យទេ។",
+        "noApprovedTitle": "គ្មានអចលនទ្រព្យដែលបានអនុម័ត",
+        "noApprovedDesc": "គ្មានការដាក់ស្នើអចលនទ្រព្យត្រូវបានអនុម័តក្នុងវដ្តនេះទេ។",
+        "noRejectedTitle": "គ្មានអចលនទ្រព្យដែលបានបដិសេធ",
+        "noRejectedDesc": "កំណត់ត្រាស្អាត! គ្មានសំណើបញ្ជីអចលនទ្រព្យត្រូវបានផ្ញើទៅឯកសារបដិសេធទេ។",
+        "noSuspendedTitle": "គ្មានអចលនទ្រព្យត្រូវបានផ្អាក",
+        "noSuspendedDesc": "គ្មានបញ្ជីអចលនទ្រព្យណាមួយកំពុងត្រូវបានផ្អាកទេ។",
+        "emptyQueueTitle": "ជួរខ្សែទទេទាំងស្រុង",
+        "emptyQueueDesc": "ម៉ាទ្រីសគ្រប់គ្រងគឺទទេ។ គ្មានកំណត់ត្រាបញ្ជីអចលនទ្រព្យត្រូវបានរកឃើញទេ។"
+      },
+      "toasts": {
+        "approveSuccessTitle": "ការអនុម័តជោគជ័យ",
+        "approveSuccessMessage": "បញ្ជីអចលនទ្រព្យត្រូវបានអនុម័តដោយជោគជ័យ។",
+        "approveFailTitle": "ការអនុម័តបរាជ័យ",
+        "approveFailMessage": "មានកំហុសកើតឡើងខណៈពេលអនុម័តអចលនទ្រព្យ។",
+        "rejectSuccessTitle": "អចលនទ្រព្យត្រូវបានបដិសេធ",
+        "rejectSuccessMessage": "សំណើបញ្ជីដាក់ស្នើត្រូវបានបដិសេធ។",
+        "rejectFailTitle": "ការបដិសេធបរាជ័យ",
+        "rejectFailMessage": "មានកំហុសកើតឡើងខណៈពេលបដិសេធអចលនទ្រព្យ។",
+        "pendingSuccessTitle": "បានធ្វើបច្ចុប្បន្នភាពស្ថានភាព",
+        "pendingSuccessMessage": "ស្ថានភាពអចលនទ្រព្យត្រូវបានកំណត់ឡើងវិញទៅជាកំពុងរង់ចាំដោយជោគជ័យ។",
+        "pendingFailTitle": "កំហុសក្នុងការធ្វើបច្ចុប្បន្នភាព",
+        "pendingFailMessage": "មិនអាចកំណត់ស្ថានភាពអចលនទ្រព្យឡើងវិញបានទេ។ សូមព្យាយាមម្តងទៀត។"
+      },
+      "modal": {
+        "cancel": "បោះបង់",
+        "approve": {
+          "title": "បញ្ជាក់ការអនុម័តបញ្ជី",
+          "description": "តើអ្នកប្រាកដថាចង់អនុម័ត និងផ្សព្វផ្សាយសំណើអចលនទ្រព្យនេះទៅកាន់បញ្ជីផ្សព្វផ្សាយផ្ទាល់នៅលើវេទិកាទេ?",
+          "publishing": "កំពុងផ្សព្វផ្សាយ...",
+          "confirm": "បាទ/ចាស អនុម័ត"
+        },
+        "reject": {
+          "title": "បញ្ជាក់ហេតុផលបដិសេធ",
+          "description": "ផ្តល់មតិយោបល់ច្បាស់លាស់ដើម្បីជួយអ្នកប្រតិបត្តិការម្ចាស់ផ្ទះកែសម្រួលលក្ខខណ្ឌដាក់ស្នើ។",
+          "placeholder": "បញ្ជាក់ហេតុផល...",
+          "validationError": "ការព្រមាន៖ ត្រូវការបំពេញប្រអប់ហេតុផលបដិសេធ។",
+          "rejecting": "កំពុងបដិសេធ...",
+          "confirm": "បញ្ជាក់ការបដិសេធ"
+        },
+        "pending": {
+          "title": "កំណត់ឡើងវិញទៅជួរខ្សែកំពុងរង់ចាំ?",
+          "description": "តើអ្នកប្រាកដថាចង់ផ្លាស់ទីបញ្ជីអចលនទ្រព្យនេះត្រឡប់ទៅជួរខ្សែត្រួតពិនិត្យកំពុងរង់ចាំវិញទេ?",
+          "processing": "កំពុងដំណើរការ...",
+          "confirm": "បាទ/ចាស កំណត់ជាកំពុងរង់ចាំ"
+        }
+      }
+    },
+    "propertyReviewDetailPage": {
+      "nav": {
+        "backToList": "ត្រឡប់ទៅបញ្ជី"
+      },
+      "loading": {
+        "syncing": "កំពុងធ្វើសមកាលកម្មព័ត៌មានមូលដ្ឋានទិន្នន័យ..."
+      },
+      "media": {
+        "title": "ឯកសារមេឌៀអចលនទ្រព្យ",
+        "coverBadge": "គម្រប",
+        "noMedia": "គ្មានឯកសារមេឌៀបានផ្ទុកឡើងទេ"
+      },
+      "specs": {
+        "title": "លក្ខណៈបច្ចេកទេសស្នូល",
+        "propertyName": "ឈ្មោះអចលនទ្រព្យ",
+        "categoryGroup": "ក្រុមប្រភេទ",
+        "categoryFallback": "បញ្ជីស្តង់ដារ",
+        "cityLocation": "ទីតាំងទីក្រុង",
+        "provinceRegion": "ខេត្ត / តំបន់",
+        "provinceFallback": "N/A",
+        "countryIdentity": "អត្តសញ្ញាណប្រទេស",
+        "countryFallback": "កម្ពុជា",
+        "geographicAddress": "អាសយដ្ឋានភូមិសាស្ត្រ",
+        "addressFallback": "N/A",
+        "description": "ការពិពណ៌នាបទបង្ហាញលម្អិត",
+        "descriptionFallback": "មិនទាន់មានការពិពណ៌នាបន្ថែមទេ។",
+        "locationOnMap": "ទីតាំងលើផែនទី"
+      },
+      "rooms": {
+        "title": "បន្ទប់",
+        "noRooms": "មិនទាន់មានបន្ទប់ត្រូវបានបន្ថែមទេ។",
+        "pricePerNight": "តម្លៃ / យប់",
+        "maxGuests": "ភ្ញៀវ",
+        "totalRooms": "ឯកតា"
+      },
+      "amenities": {
+        "title": "សម្ភារៈបរិក្ខារ",
+        "noAmenities": "មិនទាន់បានជ្រើសរើសសម្ភារៈបរិក្ខារទេ។"
+      },
+      "previousRejection": {
+        "title": "ធ្លាប់ត្រូវបានបដិសេធ",
+        "reasonLabel": "ហេតុផលដែលបានផ្តល់"
+      },
+      "contact": {
+        "title": "ព័ត៌មានទំនាក់ទំនងប្រតិបត្តិការ",
+        "phone": "លេខទូរស័ព្ទបញ្ជី",
+        "email": "អាសយដ្ឋានអ៊ីមែលបញ្ជី",
+        "fallback": "N/A"
+      },
+      "host": {
+        "title": "អត្តសញ្ញាណម្ចាស់ផ្ទះអ្នកលក់",
+        "ownerName": "ឈ្មោះម្ចាស់ផ្ទះ",
+        "ownerNameFallback": "អ្នកប្រើប្រាស់មិនស្គាល់",
+        "contactLine": "លេខទំនាក់ទំនងម្ចាស់ផ្ទះ",
+        "emailAccount": "គណនីអ៊ីមែលម្ចាស់ផ្ទះ",
+        "fallback": "N/A"
+      },
+      "logs": {
+        "title": "កំណត់ត្រាមូលដ្ឋានទិន្នន័យ",
+        "created": "ការដាក់ស្នើបានបង្កើត",
+        "updated": "ព្រឹត្តិការណ៍ដំណើរការចុងក្រោយ"
+      },
+      "moderation": {
+        "title": "មជ្ឈមណ្ឌលត្រួតពិនិត្យ",
+        "approvePublish": "អនុម័ត & ផ្សព្វផ្សាយ",
+        "rejectSubmission": "បដិសេធការដាក់ស្នើ",
+        "editStatus": "កែសម្រួលស្ថានភាព",
+        "setPending": "កំណត់ត្រឡប់ទៅកំពុងរង់ចាំ",
+        "approveListing": "អនុម័តបញ្ជី",
+        "rejectListing": "បដិសេធបញ្ជី"
+      },
+      "toasts": {
+        "approveSuccessTitle": "ការអនុម័តជោគជ័យ",
+        "approveSuccessMessage": "បញ្ជីអចលនទ្រព្យត្រូវបានអនុម័តដោយជោគជ័យ។",
+        "approveFailTitle": "ការអនុម័តបរាជ័យ",
+        "approveFailMessage": "មានកំហុសកើតឡើងខណៈពេលអនុម័តអចលនទ្រព្យ។",
+        "rejectSuccessTitle": "អចលនទ្រព្យត្រូវបានបដិសេធ",
+        "rejectSuccessMessage": "សំណើបញ្ជីដាក់ស្នើត្រូវបានបដិសេធ។",
+        "rejectFailTitle": "ការបដិសេធបរាជ័យ",
+        "rejectFailMessage": "មានកំហុសកើតឡើងខណៈពេលបដិសេធអចលនទ្រព្យ។",
+        "pendingSuccessTitle": "បានធ្វើបច្ចុប្បន្នភាពស្ថានភាព",
+        "pendingSuccessMessage": "ស្ថានភាពអចលនទ្រព្យត្រូវបានកំណត់ឡើងវិញទៅជាកំពុងរង់ចាំដោយជោគជ័យ។",
+        "pendingFailTitle": "កំហុសក្នុងការធ្វើបច្ចុប្បន្នភាព",
+        "pendingFailMessage": "មិនអាចកំណត់ស្ថានភាពអចលនទ្រព្យឡើងវិញបានទេ។ សូមព្យាយាមម្តងទៀត។"
+      },
+      "modal": {
+        "cancel": "បោះបង់",
+        "approve": {
+          "title": "បញ្ជាក់ការអនុម័តបញ្ជី",
+          "description": "តើអ្នកប្រាកដថាចង់អនុម័ត និងផ្សព្វផ្សាយសំណើអចលនទ្រព្យនេះទៅកាន់បញ្ជីផ្សព្វផ្សាយផ្ទាល់នៅលើវេទិកាទេ?",
+          "publishing": "កំពុងផ្សព្វផ្សាយ...",
+          "confirm": "បាទ/ចាស អនុម័ត"
+        },
+        "reject": {
+          "title": "បញ្ជាក់ហេតុផលបដិសេធ",
+          "description": "ផ្តល់មតិយោបល់ច្បាស់លាស់ដើម្បីជួយអ្នកប្រតិបត្តិការម្ចាស់ផ្ទះកែសម្រួលលក្ខខណ្ឌដាក់ស្នើ។",
+          "placeholder": "ផ្តល់ហេតុផលពេញលេញសម្រាប់ការបដិសេធ...",
+          "validationError": "ការព្រមាន៖ ត្រូវការបំពេញប្រអប់ហេតុផលបដិសេធ។",
+          "rejecting": "កំពុងបដិសេធ...",
+          "confirm": "បញ្ជាក់ការបដិសេធ"
+        },
+        "pending": {
+          "title": "កំណត់ឡើងវិញទៅជួរខ្សែកំពុងរង់ចាំ?",
+          "description": "តើអ្នកប្រាកដថាចង់ផ្លាស់ទីបញ្ជីអចលនទ្រព្យនេះត្រឡប់ទៅជួរខ្សែត្រួតពិនិត្យកំពុងរង់ចាំវិញទេ?",
+          "processing": "កំពុងដំណើរការ...",
+          "confirm": "បាទ/ចាស កំណត់ជាកំពុងរង់ចាំ"
+        }
+      }
+    },
+    "paymentMonitorPage": {
+      "title": "ការត្រួតពិនិត្យការទូទាត់",
+      "subtitle": "ត្រួតពិនិត្យស្លីបទូទាត់ដែលបានដាក់ស្នើដោយអតិថិជន។",
+      "sort": {
+        "newest": "ថ្មីបំផុតមុន",
+        "oldest": "ចាស់បំផុតមុន"
+      },
+      "tabs": {
+        "all": "ទាំងអស់",
+        "pendingVerification": "កំពុងរង់ចាំការផ្ទៀងផ្ទាត់",
+        "paid": "បានទូទាត់",
+        "failed": "បរាជ័យ"
+      },
+      "searchPlaceholder": "ស្វែងរកតាមអតិថិជន លេខយោង វិធីសាស្ត្រ...",
+      "loading": "កំពុងផ្ទុកការទូទាត់...",
+      "empty": "គ្មានការទូទាត់ណាមួយត្រូវនឹងតម្រងនេះទេ។",
+      "columns": {
+        "id": "លេខសម្គាល់",
+        "customer": "អតិថិជន",
+        "reservation": "ការកក់",
+        "method": "វិធីសាស្ត្រ",
+        "reference": "លេខយោង",
+        "amount": "ចំនួនទឹកប្រាក់",
+        "submitted": "បានដាក់ស្នើ",
+        "receipt": "បង្កាន់ដៃ",
+        "status": "ស្ថានភាព"
+      },
+      "receipt": {
+        "view": "មើល",
+        "close": "បិទ"
+      },
+      "modal": {
+        "title": "បង្កាន់ដៃទូទាត់ — #{id}",
+        "imageAlt": "បង្កាន់ដៃទូទាត់"
+      }
+    },
+    "userManagementPage": {
+      "title": "គ្រប់គ្រងអ្នកប្រើប្រាស់",
+      "subtitle": "ត្រួតពិនិត្យគណនី តួនាទី និងស្ថានភាពគណនីនៅទូទាំងអ្នកប្រើប្រាស់ទាំងអស់។",
+      "tabs": {
+        "all": "ទាំងអស់",
+        "customer": "អតិថិជន",
+        "owner": "ម្ចាស់",
+        "admin": "អ្នកគ្រប់គ្រង"
+      },
+      "searchPlaceholder": "ស្វែងរកតាមឈ្មោះ អ៊ីមែល ទូរស័ព្ទ...",
+      "errors": {
+        "loadTitle": "មិនអាចផ្ទុកអ្នកប្រើប្រាស់បានទេ",
+        "retry": "ព្យាយាមម្តងទៀត"
+      },
+      "loading": "កំពុងផ្ទុកអ្នកប្រើប្រាស់...",
+      "empty": {
+        "title": "រកមិនឃើញអ្នកប្រើប្រាស់",
+        "searchDesc": "គ្មានអ្នកប្រើប្រាស់ណាមួយត្រូវនឹងការស្វែងរករបស់អ្នកទេ។",
+        "categoryDesc": "មិនទាន់មានអ្នកប្រើប្រាស់ក្នុងប្រភេទនេះទេ។"
+      },
+      "columns": {
+        "user": "អ្នកប្រើប្រាស់",
+        "phone": "ទូរស័ព្ទ",
+        "role": "តួនាទី",
+        "status": "ស្ថានភាព",
+        "lastLogin": "ចូលចុងក្រោយ",
+        "joined": "ចូលរួមនៅ",
+        "actions": "សកម្មភាព"
+      },
+      "never": "មិនដែល",
+      "roles": {
+        "customer": "អតិថិជន",
+        "owner": "ម្ចាស់",
+        "admin": "អ្នកគ្រប់គ្រង"
+      },
+      "actions": {
+        "activate": "ធ្វើឱ្យសកម្ម",
+        "suspend": "ផ្អាក"
+      },
+      "toasts": {
+        "activated": "អ្នកប្រើប្រាស់ត្រូវបានធ្វើឱ្យសកម្មដោយជោគជ័យ។",
+        "suspended": "អ្នកប្រើប្រាស់ត្រូវបានផ្អាកដោយជោគជ័យ។",
+        "updateFailed": "មិនអាចធ្វើបច្ចុប្បន្នភាពស្ថានភាពអ្នកប្រើប្រាស់បានទេ។"
+      },
+      "modal": {
+        "confirmTitle": "{action} អ្នកប្រើប្រាស់?",
+        "confirmDescPrefix": "តើអ្នកប្រាកដថាចង់",
+        "confirmDescSuffix": "? វានឹងផ្លាស់ប្តូរស្ថានភាពគណនីរបស់ពួកគេភ្លាមៗ។",
+        "cancel": "បោះបង់"
+      }
+    },
+    "analyticsPage": {
+      "errorMessage": "កំហុស៖ {message}",
+      "retry": "ព្យាយាមម្តងទៀត",
+      "noActivities": "រកមិនឃើញសកម្មភាពប្រព័ន្ធទេ។",
+      "noPipeline": "គ្មានបំពង់អចលនទ្រព្យកំពុងរង់ចាំបានកត់ត្រាទេ។",
+      "hero": {
+        "eyebrow": "មជ្ឈមណ្ឌលបញ្ជាការអ្នកគ្រប់គ្រង",
+        "title": "ផ្ទាំងគ្រប់គ្រងត្រួតពិនិត្យវេទិកា",
+        "subtitle": "តាមដានសកម្មភាពវេទិកា ពិនិត្យការអនុម័តកំពុងរង់ចាំ និងគ្រប់គ្រងអ្នកប្រើប្រាស់។",
+        "historyLabel": "ទិដ្ឋភាពទូទៅប្រវត្តិ"
+      },
+      "metrics": {
+        "totalProperties": "អចលនទ្រព្យសរុប",
+        "pendingProperties": "អចលនទ្រព្យកំពុងរង់ចាំ",
+        "totalBookings": "ការកក់សរុប",
+        "activeUsers": "អ្នកប្រើប្រាស់សកម្ម",
+        "vsLastMonth": "ធៀបនឹងខែមុន",
+        "vsLastWeek": "ធៀបនឹងសប្តាហ៍មុន",
+        "activeCycles": "វដ្តសកម្ម",
+        "bounceRate": "អត្រាចាកចេញ"
+      },
+      "growthChart": {
+        "title": "ទិដ្ឋភាពទូទៅកំណើនវេទិកា",
+        "subtitle": "តាមដានប្រវត្តិអចលនទ្រព្យប្រព័ន្ធ និងអ្នកប្រើប្រាស់ដែលបានចុះឈ្មោះ",
+        "exportAriaLabel": "នាំចេញតំណទិន្នន័យ"
+      },
+      "approvalDoughnut": {
+        "title": "ស្ថានភាពការអនុម័តបញ្ជី",
+        "subtitle": "សូចនាករអនុលោមភាពសម្រាប់អចលនទ្រព្យចុះឈ្មោះម្ចាស់ផ្ទះ",
+        "countMode": "ចំនួន",
+        "percentageMode": "%",
+        "allRequests": "សំណើទាំងអស់",
+        "propertiesUnit": "អចលនទ្រព្យ"
+      },
+      "activityFeed": {
+        "title": "សកម្មភាពប្រព័ន្ធថ្មីៗ"
+      },
+      "pipelineTable": {
+        "title": "បំពង់អចលនទ្រព្យថ្មី & ដំណើរការ",
+        "columnProperty": "អត្តសញ្ញាណរចនាសម្ព័ន្ធអចលនទ្រព្យ",
+        "columnRooms": "បន្ទប់ដែលបានបែងចែក",
+        "columnValuation": "ការវាយតម្លៃមូលដ្ឋាន",
+        "columnStatus": "ស្ថានភាពផ្ទៀងផ្ទាត់"
+      },
+      "quickActions": {
+        "title": "សកម្មភាពរហ័ស",
+        "subtitle": "បើកដំណើរការគ្រប់គ្រងសំខាន់ៗដោយចុចតែម្តង។",
+        "ariaLabel": "ដំណើរការគ្រប់គ្រងរហ័ស"
+      }
+    },
+    "reservationMonitorPage": {
+      "title": "ការកក់",
+      "subtitle": "តាមដាន និងគ្រប់គ្រងការកក់ទាំងអស់នៅលើវេទិកា។",
+      "loading": "កំពុងផ្ទុកការកក់...",
+      "emptyState": "គ្មានការកក់ណាមួយត្រូវនឹងតម្រងនេះទេ។",
+      "nightsCount": "{count} យប់",
+      "sort": {
+        "newest": "ថ្មីបំផុតមុន",
+        "oldest": "ចាស់បំផុតមុន"
+      },
+      "tabs": {
+        "all": "ទាំងអស់",
+        "pending": "កំពុងរង់ចាំ",
+        "confirmed": "បានបញ្ជាក់",
+        "completed": "បានបញ្ចប់",
+        "cancelled": "បានលុបចោល"
+      },
+      "detailTabs": {
+        "reservation": "ការកក់",
+        "payment": "ការទូទាត់",
+        "proof": "ភស្តុតាង"
+      },
+      "filters": {
+        "searchPlaceholder": "ស្វែងរកភ្ញៀវ អចលនទ្រព្យ បន្ទប់..."
+      },
+      "columns": {
+        "id": "លេខសម្គាល់",
+        "guest": "ភ្ញៀវ",
+        "propertyRoom": "អចលនទ្រព្យ / បន្ទប់",
+        "owner": "ម្ចាស់",
+        "dates": "កាលបរិច្ឆេទ",
+        "amount": "ចំនួនទឹកប្រាក់",
+        "status": "ស្ថានភាព"
+      },
+      "aria": {
+        "closePanel": "បិទផ្ទាំង"
+      },
+      "modal": {
+        "loadingPayment": "កំពុងផ្ទុកព័ត៌មានលម្អិតការទូទាត់…",
+        "property": "អចលនទ្រព្យ",
+        "room": "បន្ទប់",
+        "total": "សរុប",
+        "checkIn": "ចូលស្នាក់នៅ",
+        "checkOut": "ចេញពីស្នាក់នៅ",
+        "guest": "ភ្ញៀវ",
+        "owner": "ម្ចាស់",
+        "name": "ឈ្មោះ",
+        "email": "អ៊ីមែល",
+        "reservationId": "លេខការកក់",
+        "noPaymentYet": "មិនទាន់មានការទូទាត់ទេ",
+        "submittedOn": "បានដាក់ស្នើ {date}",
+        "paymentNotReceived": "មិនទាន់ទទួលបានការទូទាត់ទេ",
+        "viewDetailsArrow": "មើលព័ត៌មានលម្អិត →",
+        "noPaymentRecord": "គ្មានកំណត់ត្រាទូទាត់",
+        "noPaymentRecordHint": "ភ្ញៀវមិនទាន់បានដាក់ស្នើការទូទាត់ណាមួយនៅឡើយទេ។",
+        "paymentVerified": "ការទូទាត់បានផ្ទៀងផ្ទាត់",
+        "pendingVerification": "កំពុងរង់ចាំការផ្ទៀងផ្ទាត់",
+        "paymentDetails": "ព័ត៌មានលម្អិតការទូទាត់",
+        "paymentId": "លេខការទូទាត់",
+        "reservation": "ការកក់",
+        "method": "វិធីសាស្ត្រ",
+        "reference": "លេខយោង",
+        "submitted": "បានដាក់ស្នើ",
+        "customer": "អតិថិជន",
+        "customerEmail": "អ៊ីមែលអតិថិជន",
+        "phone": "ទូរស័ព្ទ",
+        "viewPaymentProof": "មើលភស្តុតាងទូទាត់",
+        "paymentProof": "ភស្តុតាងទូទាត់",
+        "noProofUploaded": "មិនទាន់មានភស្តុតាងផ្ទុកឡើងទេ",
+        "noProofUploadedHint": "ភ្ញៀវមិនទាន់បានដាក់ស្នើបង្កាន់ដៃទូទាត់ណាមួយនៅឡើយទេ។",
+        "receiptAlt": "បង្កាន់ដៃទូទាត់",
+        "transferReceipt": "បង្កាន់ដៃផ្ទេរប្រាក់",
+        "openArrow": "បើក ↗",
+        "reservationHash": "ការកក់ #",
+        "close": "បិទ"
+      }
+    }
+  },
+  "wishlists": {
+    "title": "បញ្ជីប្រាថ្នា",
+    "subtitle": "មើល រុករក និងគ្រប់គ្រងអចលនទ្រព្យដែលបានរក្សាទុក",
+    "savedStay": "កន្លែងស្នាក់នៅដែលបានរក្សាទុក",
+    "savedStays": "កន្លែងស្នាក់នៅដែលបានរក្សាទុក",
+    "emptyTitle": "បញ្ជីប្រាថ្នារបស់អ្នកទទេ",
+    "emptyDesc": "អ្នកមិនទាន់បានរក្សាទុកអចលនទ្រព្យណាមួយទេ។ ចាប់ផ្ដើមរុករក ហើយចុចរូបបេះដូងលើកន្លែងស្នាក់នៅ ដើម្បីរក្សាទុកជាចំណូលចិត្ត។",
+    "exploreProperties": "រុករកអចលនទ្រព្យ",
+    "viewDetails": "មើលព័ត៌មានលម្អិត",
+    "perNight": "/ យប់",
+    "showList": "បង្ហាញបញ្ជី",
+    "showMap": "បង្ហាញផែនទី",
+    "propertiesOnMap": "អចលនទ្រព្យលើផែនទី",
+    "propertyFallback": "អចលនទ្រព្យ",
+    "cambodiaFallback": "កម្ពុជា",
+    "newBadge": "ថ្មី"
+  },
+  "reportsPage": {
+    "reportsTitle": "របាយការណ៍",
+    "reportDetailTitle": "ព័ត៌មានលម្អិតរបាយការណ៍",
+    "submitReportTitle": "ដាក់ស្នើរបាយការណ៍"
+  },
+  "chats": {
+    "pane": {
+      "loading": "កំពុងផ្ទុកសារ...",
+      "defaultPropertyName": "ខ្សែសន្ទនា",
+      "empty": {
+        "title": "មិនទាន់មានសារទេ",
+        "subtitle": "ចាប់ផ្តើមការសន្ទនាដោយវាយសារខាងក្រោម។"
+      },
+      "attachmentAlt": "ឯកសារភ្ជាប់",
+      "previewAlt": "មើលរូបភាពជាមុន",
+      "voiceNoteDraft": "សេចក្តីព្រាងសារជាសំឡេង",
+      "status": {
+        "read": "បានអាន",
+        "sent": "បានផ្ញើ"
+      },
+      "actions": {
+        "unsendTitle": "ដកសារត្រឡប់វិញ",
+        "addPhoto": "បន្ថែមរូបថត",
+        "recordVoice": "ថតសារជាសំឡេង"
+      },
+      "recording": {
+        "label": "កំពុងថតសំឡេង...",
+        "discard": "បោះបង់",
+        "stopSend": "បញ្ឈប់ & ផ្ញើ"
+      },
+      "placeholders": {
+        "message": "សរសេរសារ..."
+      },
+      "confirm": {
+        "unsend": "តើអ្នកប្រាកដថាចង់ដកសារនេះត្រឡប់វិញទេ?"
+      },
+      "errors": {
+        "micDenied": "មិនអាចចូលប្រើមីក្រូហ្វូនបានទេ។ សូមពិនិត្យការអនុញ្ញាត។"
+      },
+      "fallback": {
+        "sentImage": "បានផ្ញើរូបភាព"
+      }
+    },
+    "listPage": {
+      "heading": "សារ",
+      "searchPlaceholder": "ស្វែងរកសារ",
+      "yesterday": "ម្សិលមិញ",
+      "noMessagesYet": "មិនទាន់មានសារទេ",
+      "tabs": {
+        "all": "ទាំងអស់",
+        "unread": "មិនទាន់អាន"
+      },
+      "loading": "កំពុងផ្ទុកការសន្ទនា...",
+      "errors": {
+        "title": "មិនអាចផ្ទុកសាររបស់អ្នកបានទេ",
+        "retry": "ព្យាយាមម្តងទៀត"
+      },
+      "empty": {
+        "title": "រកមិនឃើញសារទេ",
+        "searchHint": "សូមសាកល្បងកែសម្រួលលក្ខខណ្ឌស្វែងរករបស់អ្នក។",
+        "noChats": "នៅពេលអ្នកទាក់ទងម្ចាស់ផ្ទះ ការសន្ទនារបស់អ្នកនឹងបង្ហាញនៅទីនេះ។"
+      },
+      "noSelection": {
+        "title": "គ្មានការសន្ទនាណាមួយត្រូវបានជ្រើសរើសទេ",
+        "subtitle": "ជ្រើសរើសខ្សែសន្ទនាមួយពីបញ្ជីខាងឆ្វេងដើម្បីពិនិត្យកំណត់ត្រាសារ។"
+      }
+    }
+  },
+  "paymentDetailPage": {
+    "backButton": "ត្រឡប់ទៅបញ្ជីគណនី",
+    "heading": "សេចក្តីថ្លែងការណ៍ទូទាត់",
+    "subheading": "ពិនិត្យស្ថានភាពទូទាត់ និងព័ត៌មានលម្អិតទ្រព្យសកម្មរបស់អ្នក។",
+    "loadingText": "កំពុងទាញយកទិន្នន័យវិក័យប័ត្រ...",
+    "retryButton": "ព្យាយាមភ្ជាប់ម្តងទៀត",
+    "errors": {
+      "fetchFailed": "មិនអាចធ្វើសមកាលកម្មព័ត៌មានលម្អិតទូទាត់របស់អ្នកបានទេ។"
+    },
+    "status": {
+      "pending": "កំពុងរង់ចាំការផ្ទៀងផ្ទាត់",
+      "submitted": "កំពុងពិនិត្យ",
+      "approved": "ការទូទាត់បានអនុម័ត",
+      "rejected": "បដិសេធ / បរាជ័យ"
+    },
+    "transactionIdLabel": "លេខសម្គាល់ប្រតិបត្តិការ",
+    "transactionIdValue": "#PAY-{id}",
+    "totalLabel": "ចំនួនសរុបដែលបានផ្ញើ",
+    "propertyLabel": "អចលនទ្រព្យបានកក់",
+    "roomLabel": "បន្ទប់ / ឯកតាបានចាត់ចែង",
+    "notAvailable": "N/A",
+    "receiptLabel": "បង្កាន់ដៃផ្ទេរប្រាក់ដែលបានដាក់ស្នើ",
+    "receiptAlt": "ភស្តុតាងរូបភាពបង្កាន់ដៃ",
+    "uploadButton": {
+      "update": "ធ្វើបច្ចុប្បន្នភាពភស្តុតាងទូទាត់",
+      "upload": "ផ្ទុកភស្តុតាងទូទាត់ឡើង"
+    }
+  },
+  "paymentUploadPage": {
+    "backButton": "ត្រឡប់ទៅការកក់",
+    "payVia": "ទូទាត់តាម {method}",
+    "defaultMethod": "ផ្ទេរប្រាក់តាមធនាគារ",
+    "subheading": "ស្កេនកូដ QR ជាមួយកម្មវិធីធនាគារកម្ពុជាណាមួយ ផ្ទេរប្រាក់តាមចំនួនត្រឹមត្រូវ រួចផ្ទុកបង្កាន់ដៃរបស់អ្នកឡើង។",
+    "amountDue": "ចំនួនត្រូវទូទាត់",
+    "securityText": "ប្រតិបត្តិការរបស់អ្នកត្រូវបានអ៊ិនគ្រីប និងមានសុវត្ថិភាព។",
+    "stepLabel": "ជំហានចុងក្រោយ — ផ្ទុកបង្កាន់ដៃរបស់អ្នកឡើង",
+    "formatsHint": "ទម្រង់ដែលទទួលយក៖ PNG, JPG, PDF · អតិបរមា 5 MB",
+    "success": {
+      "heading": "បានដាក់ស្នើភស្តុតាង!",
+      "text": "យើងកំពុងត្រួតពិនិត្យការទូទាត់របស់អ្នក។ អ្នកនឹងទទួលបានការជូនដំណឹងឆាប់ៗនេះ។",
+      "redirecting": "កំពុងបញ្ជូនបន្ត…"
+    }
+  },
+  "bookingCreatePage": {
+    "backButton": "ត្រឡប់ទៅការរុករក",
+    "secureCheckout": "ការទូទាត់សុវត្ថិភាព",
+    "heading": "បញ្ចប់ការកក់របស់អ្នក",
+    "subheading": "ពិនិត្យព័ត៌មានលម្អិតការស្នាក់នៅ និងជ្រើសរើសវិធីទូទាត់ដើម្បីបញ្ជាក់ការកក់របស់អ្នក។",
+    "yourStayLabel": "ការស្នាក់នៅរបស់អ្នក",
+    "loadingRoom": "កំពុងផ្ទុកបន្ទប់…",
+    "loadingProperty": "កំពុងផ្ទុកអចលនទ្រព្យ…",
+    "checkInLabel": "ចូលស្នាក់នៅ",
+    "checkOutLabel": "ចេញពីស្នាក់នៅ",
+    "durationLabel": "រយៈពេល",
+    "nightsCount": "{count} យប់",
+    "baseRateLabel": "តម្លៃមូលដ្ឋាន",
+    "perNight": "/ យប់",
+    "priceDetailsLabel": "ព័ត៌មានលម្អិតតម្លៃ",
+    "roomRateLine": "តម្លៃបន្ទប់ ({count} យប់)",
+    "totalAmountLabel": "ចំនួនទឹកប្រាក់សរុប",
+    "cancellation": {
+      "title": "ការការពារការលុបចោលបត់បែន",
+      "description": "ទទួលបានការធានាសងប្រាក់វិញពេញលេញរហូតដល់ 48 ម៉ោងមុនពេលចូលស្នាក់នៅ។"
+    },
+    "toasts": {
+      "selectPaymentMethod": "សូមជ្រើសរើសវិធីទូទាត់មួយ។",
+      "noPaymentMethodSetup": "ម្ចាស់ផ្ទះនេះមិនទាន់បានកំណត់វិធីទូទាត់ទេ។ សូមទាក់ទងពួកគេមុនពេលកក់។",
+      "bookingCreated": "បានបង្កើតការកក់! សូមផ្ទុកបង្កាន់ដៃរបស់អ្នកឡើង។",
+      "roomAlreadyBooked": "បន្ទប់នេះត្រូវបានកក់រួចហើយសម្រាប់កាលបរិច្ឆេទដែលបានជ្រើសរើស។",
+      "invalidBookingDetails": "ព័ត៌មានលម្អិតការកក់មិនត្រឹមត្រូវ។ សូមពិនិត្យកាលបរិច្ឆេទរបស់អ្នក។",
+      "bookingFailed": "មិនអាចបង្កើតការកក់បានទេ។"
+    }
+  },
+  "settingsPage": {
+    "shell": {
+      "guest": "ភ្ញៀវ",
+      "title": "គណនី",
+      "goToProfile": "ទៅកាន់ប្រវត្តិរូប",
+      "cards": {
+        "personalInfo": {
+          "title": "ព័ត៌មានផ្ទាល់ខ្លួន",
+          "description": "ផ្តល់ព័ត៌មានផ្ទាល់ខ្លួន និងវិធីដែលយើងអាចទាក់ទងអ្នក។"
+        },
+        "loginSecurity": {
+          "title": "ចូលប្រើ & សុវត្ថិភាព",
+          "description": "ធ្វើបច្ចុប្បន្នភាពពាក្យសម្ងាត់ និងធានាសុវត្ថិភាពគណនីរបស់អ្នក។"
+        },
+        "paymentsPayouts": {
+          "title": "ការទូទាត់ & ការទូទាត់ចេញ",
+          "description": "ពិនិត្យការទូទាត់ ការទូទាត់ចេញ គូប៉ុង និងព័ត៌មានវិក្កយបត្រ។"
+        },
+        "notifications": {
+          "title": "ការជូនដំណឹង",
+          "description": "ជ្រើសរើសចំណូលចិត្តការជូនដំណឹង និងវិធីដែលអ្នកចង់ត្រូវបានទាក់ទង។"
+        },
+        "privacySharing": {
+          "title": "ភាពឯកជន & ការចែករំលែក",
+          "description": "គ្រប់គ្រងទិន្នន័យផ្ទាល់ខ្លួន ការកំណត់ការចែករំលែក និងគណនីភ្ជាប់របស់អ្នក។"
+        },
+        "globalPreferences": {
+          "title": "ចំណូលចិត្តទូទៅ",
+          "description": "កំណត់ភាសា រូបិយប័ណ្ណ និងតំបន់ពេលវេលាលំនាំដើមរបស់អ្នក។"
+        }
+      }
+    },
+    "loginSecurity": {
+      "breadcrumb": {
+        "account": "គណនី",
+        "current": "ចូលប្រើ & សុវត្ថិភាព"
+      },
+      "title": "ចូលប្រើ & សុវត្ថិភាព",
+      "password": {
+        "label": "ពាក្យសម្ងាត់",
+        "lastUpdated": "បានធ្វើបច្ចុប្បន្នភាពថ្មីៗនេះ",
+        "currentLabel": "ពាក្យសម្ងាត់បច្ចុប្បន្ន",
+        "currentPlaceholder": "បញ្ចូលពាក្យសម្ងាត់បច្ចុប្បន្ន",
+        "newLabel": "ពាក្យសម្ងាត់ថ្មី",
+        "newPlaceholder": "បញ្ចូលពាក្យសម្ងាត់ថ្មី",
+        "confirmLabel": "បញ្ជាក់ពាក្យសម្ងាត់",
+        "confirmPlaceholder": "បញ្ចូលពាក្យសម្ងាត់ថ្មីម្តងទៀត",
+        "updating": "កំពុងធ្វើបច្ចុប្បន្នភាព...",
+        "updateButton": "ធ្វើបច្ចុប្បន្នភាពពាក្យសម្ងាត់",
+        "cancelButton": "បោះបង់",
+        "updateToggle": "ធ្វើបច្ចុប្បន្នភាព"
+      },
+      "deviceManagement": {
+        "title": "ការគ្រប់គ្រងឧបករណ៍"
+      },
+      "sidebar": {
+        "tipsTitle": "គន្លឹះសុវត្ថិភាព",
+        "tipsDescription": "ប្រើពាក្យសម្ងាត់ដែលមានតែមួយគត់សម្រាប់គណនី Srok-Yerng Booking របស់អ្នក។ ជៀសវាងការប្រើពាក្យសម្ងាត់ដដែលពីសេវាកម្មអនឡាញផ្សេងទៀត។",
+        "sessionActivityTitle": "សកម្មភាពសម័យ",
+        "sessionActivityDescription": "ប្រសិនបើអ្នកសម្គាល់ឃើញការចូលប្រើ ឬឧបករណ៍សកម្មគួរឱ្យសង្ស័យដែលអ្នកមិនស្គាល់ អ្នកអាចដកហូតតូខឹនរបស់វាភ្លាមៗនៅក្រោមការគ្រប់គ្រងឧបករណ៍។"
+      },
+      "errors": {
+        "passwordTooShort": "ពាក្យសម្ងាត់ត្រូវមានយ៉ាងហោចណាស់ ៦ តួអក្សរ",
+        "passwordMismatch": "ពាក្យសម្ងាត់មិនត្រូវគ្នាទេ",
+        "updateFailed": "មិនអាចផ្លាស់ប្តូរពាក្យសម្ងាត់បានទេ"
+      },
+      "toasts": {
+        "passwordUpdated": "ពាក្យសម្ងាត់ត្រូវបានផ្លាស់ប្តូរដោយជោគជ័យ។"
+      }
+    },
+    "notifications": {
+      "breadcrumb": {
+        "account": "គណនី",
+        "current": "ការជូនដំណឹង"
+      },
+      "title": "ការកំណត់ការជូនដំណឹង",
+      "sections": {
+        "stays": {
+          "title": "ការស្នាក់នៅ & ការកក់",
+          "description": "ការធ្វើបច្ចុប្បន្នភាពអំពីសកម្មភាពការកក់ ព័ត៌មានចូលស្នាក់នៅ និងការជូនដំណឹងពីម្ចាស់ផ្ទះ។",
+          "emailTitle": "ការជូនដំណឹងតាមអ៊ីមែល",
+          "emailDescription": "ទទួលបានបង្កាន់ដៃការកក់ និងព័ត៌មានលម្អិតចូលស្នាក់នៅ។",
+          "pushTitle": "ការជូនដំណឹងលើកម្មវិធីទូរស័ព្ទ",
+          "pushDescription": "ការជូនដំណឹងអំពីការធ្វើបច្ចុប្បន្នភាពការស្នាក់នៅ ការរំលឹកពីម្ចាស់ផ្ទះ និងការចេញពីស្នាក់នៅ។"
+        },
+        "messages": {
+          "title": "សារពីម្ចាស់ផ្ទះ",
+          "description": "ការធ្វើបច្ចុប្បន្នភាពអំពីការសន្ទនាសកម្ម សារមិនទាន់អាន និងខ្សែសន្ទនា។",
+          "emailTitle": "ការជូនដំណឹងតាមអ៊ីមែល",
+          "emailDescription": "ទទួលបានអ៊ីមែលនៅពេលអ្នកទទួលបានសារក្រៅបណ្តាញ។",
+          "pushTitle": "ការជូនដំណឹងលើកម្មវិធីទូរស័ព្ទ",
+          "pushDescription": "ការជូនដំណឹងផ្ទាល់ភ្លាមៗនៅពេលម្ចាស់ផ្ទះផ្ញើសារ។"
+        },
+        "security": {
+          "title": "ការជូនដំណឹងសុវត្ថិភាពគណនី",
+          "description": "ការធ្វើបច្ចុប្បន្នភាពទាក់ទងនឹងសកម្មភាពចូលប្រើ ការកែប្រែពាក្យសម្ងាត់ និងការផ្ទៀងផ្ទាត់សុវត្ថិភាព។",
+          "emailTitle": "ការជូនដំណឹងសុវត្ថិភាពតាមអ៊ីមែល",
+          "emailDescription": "ទទួលបានការព្រមានភ្លាមៗអំពីការផ្លាស់ប្តូរពាក្យសម្ងាត់ និងការចូលប្រើឧបករណ៍ថ្មី។",
+          "complianceNote": "សម្រាប់ការអនុលោមតាមសុវត្ថិភាព ការចូលប្រើគណនី និងការជូនដំណឹងសំខាន់ៗតែងតែត្រូវបានផ្ញើទៅអាសយដ្ឋានអ៊ីមែលចម្បងរបស់អ្នក ហើយមិនអាចបិទបានទេ។"
+        }
+      },
+      "sidebar": {
+        "title": "ចំណូលចិត្តផ្ទាល់ខ្លួន",
+        "description": "កម្មវិធីបិទបើករក្សាទុកដោយស្វ័យប្រវត្តិនៅពេលផ្លាស់ប្តូរ។ អ្នកអាចត្រឡប់មកកែសម្រួលចំណូលចិត្តអ៊ីមែល និងឧបករណ៍បានគ្រប់ពេល។"
+      },
+      "toasts": {
+        "updated": "ចំណូលចិត្តការជូនដំណឹងត្រូវបានធ្វើបច្ចុប្បន្នភាពដោយជោគជ័យ។"
+      }
+    },
+    "paymentsPayouts": {
+      "breadcrumb": {
+        "account": "គណនី",
+        "current": "ការទូទាត់ & ការទូទាត់ចេញ"
+      },
+      "title": "ការទូទាត់ & ការទូទាត់ចេញ",
+      "tabs": {
+        "payments": "ការទូទាត់",
+        "payouts": "ការទូទាត់ចេញ"
+      },
+      "methods": {
+        "comingSoonTitle": "វិធីទូទាត់ដែលបានរក្សាទុកនឹងមកដល់ឆាប់ៗនេះ",
+        "comingSoonDesc": "កាតដែលបានរក្សាទុក និងក្រេឌីត Srok-Yerng មិនទាន់អាចប្រើបានទេ។ សូមទូទាត់ការកក់តាមរយៈការផ្ទេរប្រាក់តាមធនាគារ ឬ KHQR ពេលទូទាត់។"
+      },
+      "transactions": {
+        "title": "ប្រតិបត្តិការថ្មីៗ",
+        "columns": {
+          "transaction": "ប្រតិបត្តិការ / ការស្នាក់នៅ",
+          "date": "កាលបរិច្ឆេទ",
+          "amount": "ចំនួនទឹកប្រាក់",
+          "status": "ស្ថានភាព"
+        },
+        "loading": "កំពុងផ្ទុកប្រវត្តិប្រតិបត្តិការ...",
+        "empty": "រកមិនឃើញប្រតិបត្តិការថ្មីៗទេ។",
+        "defaultPropertyName": "ការកក់ស្នាក់នៅ",
+        "defaultRoomType": "ការស្នាក់នៅបន្ទប់",
+        "recent": "ថ្មីៗ"
+      },
+      "payouts": {
+        "title": "ទទួលការទូទាត់ចេញរបស់ម្ចាស់ផ្ទះ",
+        "description": "ប្រសិនបើអ្នកចុះបញ្ជីស្នាក់នៅលើ Srok-Yerng Booking នេះជាវិធីដែលអ្នកកំណត់វិធីទូទាត់ចេញដើម្បីទទួលបានប្រាក់ចំណូលដោយផ្ទាល់ពីការកក់របស់ភ្ញៀវ។",
+        "loadingAccounts": "កំពុងផ្ទុកគណនីទូទាត់...",
+        "noAccountsConfigured": "អ្នកមិនទាន់បានកំណត់គណនីទូទាត់ណាមួយនៅឡើយទេ។",
+        "manageLink": "គ្រប់គ្រងគណនីទូទាត់នៅផ្ទាំងគ្រប់គ្រងម្ចាស់ផ្ទះ",
+        "notPartnerNote": "មានតែគណនីដៃគូ/ម្ចាស់ផ្ទះដែលបានផ្ទៀងផ្ទាត់ប៉ុណ្ណោះដែលអាចទទួលការទូទាត់ចេញការកក់។",
+        "becomePartner": "ក្លាយជាដៃគូ"
+      },
+      "sidebar": {
+        "title": "សុវត្ថិភាពការទូទាត់",
+        "description": "កាតឥណទាន និងប្រតិបត្តិការទាំងអស់ត្រូវបានអ៊ិនគ្រីប និងមានសុវត្ថិភាព។ Srok-Yerng Booking មិនដែលបង្ហាញព័ត៌មានសម្ងាត់ការទូទាត់ដើមទៅម្ចាស់ផ្ទះ ឬភាគីទីបីឡើយ។"
+      }
+    },
+    "personalInfo": {
+      "title": "ព័ត៌មានផ្ទាល់ខ្លួន",
+      "breadcrumbs": {
+        "account": "គណនី",
+        "current": "ព័ត៌មានផ្ទាល់ខ្លួន"
+      },
+      "notProvided": "មិនបានផ្តល់ជូន",
+      "save": "រក្សាទុក",
+      "saving": "កំពុងរក្សាទុក...",
+      "cancel": "បោះបង់",
+      "edit": "កែសម្រួល",
+      "fields": {
+        "fullName": {
+          "label": "ឈ្មោះស្របច្បាប់",
+          "hint": "នេះជាឈ្មោះនៅលើឯកសារធ្វើដំណើររបស់អ្នក ដែលអាចជាប័ណ្ណបើកបរ ឬលិខិតឆ្លងដែន។",
+          "placeholder": "បញ្ចូលឈ្មោះស្របច្បាប់"
+        },
+        "email": {
+          "label": "អាសយដ្ឋានអ៊ីមែល",
+          "hint": "ការផ្ទៀងផ្ទាត់អ៊ីមែលភ្ជាប់ជាមួយការចុះឈ្មោះគណនី ហើយមិនអាចកែប្រែបានទេ។"
+        },
+        "phone": {
+          "label": "លេខទូរស័ព្ទ",
+          "hint": "បន្ថែមលេខសម្រាប់ការធ្វើបច្ចុប្បន្នភាពការកក់ ការជូនដំណឹង និងការផ្ទៀងផ្ទាត់។",
+          "placeholder": "ឧ. +855 12 345 678"
+        },
+        "gender": {
+          "label": "ភេទ",
+          "options": {
+            "select": "ជ្រើសរើសភេទ",
+            "male": "ប្រុស",
+            "female": "ស្រី",
+            "other": "ផ្សេងទៀត"
+          }
+        },
+        "dateOfBirth": {
+          "label": "ថ្ងៃខែឆ្នាំកំណើត"
+        },
+        "address": {
+          "label": "អាសយដ្ឋាន",
+          "placeholder": "ឧ. ផ្លូវលេខ 271 ភ្នំពេញ កម្ពុជា"
+        }
+      },
+      "toasts": {
+        "updateSuccess": "{field} ត្រូវបានធ្វើបច្ចុប្បន្នភាពដោយជោគជ័យ។",
+        "updateError": "មិនអាចធ្វើបច្ចុប្បន្នភាព {field} បានទេ"
+      },
+      "sidebar": {
+        "whyEdit": {
+          "title": "ហេតុអ្វីត្រូវកែសម្រួល?",
+          "description": "Srok-Yerng Booking ប្រើឈ្មោះ អ៊ីមែល និងលេខទូរស័ព្ទដែលបានផ្ទៀងផ្ទាត់របស់អ្នកដើម្បីធានាការកក់ បញ្ជាក់ការស្នាក់នៅ និងផ្ញើការធ្វើបច្ចុប្បន្នភាពការកក់។"
+        },
+        "dataSafety": {
+          "title": "តើទិន្នន័យរបស់ខ្ញុំមានសុវត្ថិភាពទេ?",
+          "description": "អ៊ីមែល និងលេខទូរស័ព្ទរបស់អ្នកត្រូវបានរក្សាទុកជាឯកជន ហើយត្រូវបានចែករំលែកតែជាមួយម្ចាស់ផ្ទះដែលបានផ្ទៀងផ្ទាត់បន្ទាប់ពីការកក់ត្រូវបានបញ្ជាក់ជាផ្លូវការ។"
+        }
+      }
+    },
+    "privacySharing": {
+      "title": "ភាពឯកជន & ការចែករំលែក",
+      "breadcrumbs": {
+        "account": "គណនី",
+        "current": "ភាពឯកជន & ការចែករំលែក"
+      },
+      "sections": {
+        "sharing": {
+          "title": "ការចែករំលែកប្រវត្តិរូប",
+          "description": "គ្រប់គ្រងវិធីដែលប្រវត្តិរូប និងមតិយោបល់របស់អ្នកបង្ហាញនៅលើលទ្ធផលស្វែងរក ឬគេហទំព័រដៃគូ។"
+        },
+        "connections": {
+          "title": "គណនីភ្ជាប់",
+          "description": "ភ្ជាប់គណនី Srok-Yerng Booking របស់អ្នកទៅសេវាកម្មសង្គមសម្រាប់ការផ្ទៀងផ្ទាត់រហ័ស។"
+        },
+        "cookies": {
+          "title": "ចំណូលចិត្តឃុកឃី (Cookie)",
+          "description": "គ្រប់គ្រងបច្ចេកវិទ្យាឃុកឃី និងការតាមដានដែលប្រើដើម្បីផ្តល់ និងកែលម្អបទពិសោធន៍របស់អ្នក។"
+        },
+        "retention": {
+          "title": "ការរក្សាទុកទិន្នន័យ",
+          "description": "ជ្រើសរើសរយៈពេលដែលប្រព័ន្ធរបស់យើងរក្សាទុកសកម្មភាព និងប្រវត្តិនៃការរុករករបស់អ្នក។"
+        },
+        "faq": {
+          "title": "សំណួរដែលសួរញឹកញាប់ & គន្លឹះសុវត្ថិភាព",
+          "description": "ស្វែងយល់បន្ថែមអំពីរបៀបដែលយើងការពារគណនី និងព័ត៌មានផ្ទាល់ខ្លួនរបស់អ្នក។"
+        }
+      },
+      "toggles": {
+        "searchEngines": {
+          "label": "ការចាត់លិបិក្រមម៉ាស៊ីនស្វែងរក",
+          "description": "អនុញ្ញាតឱ្យម៉ាស៊ីនស្វែងរកដូចជា Google និង Bing រាយបញ្ជីទំព័រប្រវត្តិរូបរបស់អ្នក។"
+        },
+        "reviewSharing": {
+          "label": "ការចែករំលែកមតិយោបល់",
+          "description": "បោះពុម្ភផ្សាយមតិយោបល់ និងសេចក្តីអត្ថាធិប្បាយរបស់អ្នកទៅគេហទំព័រធ្វើដំណើរខាងក្រៅ។"
+        }
+      },
+      "cookies": {
+        "essential": {
+          "label": "ឃុកឃីចាំបាច់",
+          "description": "ចាំបាច់សម្រាប់មុខងារស្នូល ដូចជាការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ ការបង់ប្រាក់ដោយសុវត្ថិភាព និងភាពត្រឹមត្រូវនៃប្រព័ន្ធ។"
+        },
+        "analytical": {
+          "label": "ឃុកឃីវិភាគ & ប្រសិទ្ធភាព",
+          "description": "ជួយយើងឱ្យយល់ពីរបៀបដែលភ្ញៀវប្រើប្រាស់គេហទំព័ររបស់យើង ដើម្បីបង្កើនល្បឿន និងបង្កើនភាពងាយស្រួល។"
+        },
+        "marketing": {
+          "label": "ឃុកឃីទីផ្សារ & បុគ្គលកម្ម",
+          "description": "អនុញ្ញាតឱ្យយើងចងចាំចំណូលចិត្តស្វែងរករបស់អ្នក ដើម្បីបង្ហាញការណែនាំអំពីកន្លែងស្នាក់នៅសមស្រប។"
+        }
+      },
+      "retention": {
+        "label": "ការរក្សាទុកកំណត់ហេតុសកម្មភាព",
+        "options": {
+          "indefinite": "រក្សាទុកជារៀងរហូត (ណែនាំ)",
+          "m3": "លុបដោយស្វ័យប្រវត្តិកំពុងដំណើរការក្រោយ ៣ ខែ",
+          "m6": "លុបដោយស្វ័យប្រវត្តិកំពុងដំណើរការក្រោយ ៦ ខែ",
+          "m12": "លុបដោយស្វ័យប្រវត្តិកំពុងដំណើរការក្រោយ ១២ ខែ"
+        }
+      },
+      "faq": {
+        "items": {
+          "q1": "តើទិន្នន័យផ្ទាល់ខ្លួនរបស់ខ្ញុំត្រូវបានការពារកូដសម្ងាត់យ៉ាងដូចម្តេច?",
+          "a1": "រាល់ការទំនាក់ទំនងរវាងឧបករណ៍របស់អ្នក និងម៉ាស៊ីនមេរបស់យើងត្រូវបានការពារដោយប្រើការសម្ងាត់ TLS 1.3។ ពាក្យសម្ងាត់ និងភស្តុតាងនៃការបង់ប្រាក់ទាំងអស់ត្រូវបានរក្សាទុកដោយសុវត្ថិភាព។",
+          "q2": "តើនរណាខ្លះដែលអាចឃើញប្រវត្តិការកក់របស់ខ្ញុំ?",
+          "a2": "មានតែអ្នក ម្ចាស់គណនី និងម្ចាស់កន្លែងស្នាក់នៅជាក់លាក់ដែលអ្នកបានកក់ប៉ុណ្ណោះដែលអាចមើលព័ត៌មានការកក់បាន។ យើងមិនដែលចែករំលែកវាជាមួយភ្នាក់ងារផ្សាយពាណិជ្ជកម្មឡើយ។",
+          "q3": "តើខ្ញុំត្រូវស្នើសុំលុបគណនីដោយរបៀបណា?",
+          "a3": "ដើម្បីលុបគណនីរបស់អ្នកជាអចិន្ត្រៃយ៍ និងលុបព័ត៌មានផ្ទាល់ខ្លួនទាំងអស់ សូមទាក់ទងផ្នែកគាំទ្រតាមរយៈ privacy{'@'}srokyerng.com។ យើងនឹងដំណើរការការលុបក្នុងរយៈពេល ៣០ ថ្ងៃធ្វើការ។"
+        }
+      },
+      "connections": {
+        "google": {
+          "label": "គណនី Google",
+          "linked": "បានភ្ជាប់ជាមួយអ៊ីមែលរបស់អ្នក"
+        },
+        "facebook": {
+          "label": "គណនី Facebook",
+          "linked": "បានភ្ជាប់ដោយជោគជ័យ"
+        },
+        "notLinked": "មិនទាន់ភ្ជាប់ទេ",
+        "connect": "ភ្ជាប់",
+        "disconnect": "ផ្តាច់"
+      },
+      "dataArchive": {
+        "exportCard": {
+          "title": "នាំចេញទិន្នន័យប្រវត្តិរូបរបស់ខ្ញុំ",
+          "description": "ចងក្រងកំណត់ត្រាទាំងអស់របស់អ្នកទៅជាឯកសារ PDF ដែលអាចយកតាមខ្លួនបាន។",
+          "button": "ស្នើសុំឯកសារ"
+        },
+        "documentTitle": "Srok-Yerng Booking - ឯកសារទិន្នន័យផ្ទាល់ខ្លួន",
+        "reportTitle": "របាយការណ៍ឯកសារទិន្នន័យ",
+        "generatedOn": "បង្កើតនៅ {date}",
+        "personalProfileSection": "ព័ត៌មានប្រវត្តិរូបផ្ទាល់ខ្លួន",
+        "legalName": "ឈ្មោះស្របច្បាប់",
+        "emailAddress": "អាសយដ្ឋានអ៊ីមែល",
+        "phoneNumber": "លេខទូរស័ព្ទ",
+        "gender": "ភេទ",
+        "dateOfBirth": "ថ្ងៃខែឆ្នាំកំណើត",
+        "address": "អាសយដ្ឋាន",
+        "notProvided": "មិនបានផ្តល់ជូន",
+        "accountMetadataSection": "ព័ត៌មានលម្អិតគណនី",
+        "accountId": "លេខសម្គាល់គណនី",
+        "memberRole": "តួនាទីសមាជិក",
+        "customerRoleFallback": "អតិថិជន",
+        "dateJoined": "ថ្ងៃចូលរួម",
+        "recent": "ថ្មីៗ",
+        "notAvailable": "N/A",
+        "googleAccount": "គណនី Google",
+        "facebookAccount": "គណនី Facebook",
+        "connectedLinked": "បានភ្ជាប់ / បានតភ្ជាប់",
+        "notLinked": "មិនទាន់ភ្ជាប់ទេ",
+        "footerConfidential": "ការនាំចេញទិន្នន័យឯកជនភាព Srok-Yerng Booking • សម្ងាត់។ សម្រាប់ការយោងផ្ទាល់ខ្លួនរបស់អ្នកប្រើប្រាស់ប៉ុណ្ណោះ។",
+        "footerRights": "{year} Srok-Yerng Booking។ រក្សាសិទ្ធិគ្រប់យ៉ាង។"
+      },
+      "toasts": {
+        "preferencesUpdated": "ចំណូលចិត្តភាពឯកជនត្រូវបានធ្វើបច្ចុប្បន្នភាពដោយជោគជ័យ។",
+        "googleConnected": "បានភ្ជាប់ទៅគណនី Google។",
+        "googleDisconnected": "បានផ្តាច់គណនី Google។",
+        "facebookConnected": "បានភ្ជាប់ទៅគណនី Facebook។",
+        "facebookDisconnected": "បានផ្តាច់គណនី Facebook។"
+      },
+      "sidebar": {
+        "privacyCommitment": {
+          "title": "ការប្តេជ្ញាចិត្តភាពឯកជន",
+          "description": "យើងយកចិត្តទុកដាក់ចំពោះភាពឯកជនរបស់អ្នក។ យើងមិនដែលលក់ទិន្នន័យផ្ទាល់ខ្លួន ឬកម្មវិធីធ្វើដំណើររបស់អ្នកទៅឱ្យក្រុមហ៊ុនផ្សាយពាណិជ្ជកម្មឡើយ។"
+        },
+        "appConnections": {
+          "title": "ការភ្ជាប់កម្មវិធី",
+          "description": "ការភ្ជាប់ប្រវត្តិរូប Google របស់អ្នកអនុញ្ញាតឱ្យអ្នកចូលប្រើដោយចុចតែម្តងគត់ ដោយប្រើព័ត៌មានសម្ងាត់ផ្ទៀងផ្ទាត់សង្គម។"
+        }
+      }
+    }
+  },
+  "rooms": {
+    "propertyRoomsPage": {
+      "home": "ទំព័រដើម",
+      "properties": "អចលនទ្រព្យ",
+      "verifiedReviews": "មតិយោបល់ដែលបានផ្ទៀងផ្ទាត់ {count}",
+      "newListing": "បញ្ជីថ្មី",
+      "availableRoomsAt": "បន្ទប់ទំនេរនៅ",
+      "loading": "កំពុងផ្ទុក...",
+      "addressPlaceholder": "ផ្លូវជាតិលេខ ៦ ស្រុកព្រលានយន្តហោះ សៀមរាប កម្ពុជា",
+      "roomCoverAlt": "រូបភាពគម្របបន្ទប់",
+      "availableConfigurations": "ការកំណត់ដែលមាន",
+      "roomsFound": "រកឃើញបន្ទប់ {count}",
+      "sortBy": "តម្រៀបតាម៖",
+      "sortRecommended": "ណែនាំ",
+      "sortPriceAsc": "តម្លៃ៖ ទាបទៅខ្ពស់",
+      "sortPriceDesc": "តម្លៃ៖ ខ្ពស់ទៅទាប",
+      "availableRoomFallback": "បន្ទប់ទំនេរ",
+      "guestsCount": "ភ្ញៀវ {count} នាក់",
+      "viewDetailedSpecs": "មើលលក្ខណៈបន្ទប់លម្អិត →",
+      "rateFrom": "តម្លៃចាប់ពី",
+      "perNight": "ក្នុងមួយយប់",
+      "bookRoom": "កក់បន្ទប់",
+      "noRoomsMatch": "គ្មានបន្ទប់ណាមួយត្រូវនឹងតម្រងរបស់អ្នកទេ។ សូមសាកល្បងកែសម្រួលលក្ខខណ្ឌរបស់អ្នក។",
+      "resetFilters": "កំណត់តម្រងឡើងវិញ"
+    }
+  }
+}

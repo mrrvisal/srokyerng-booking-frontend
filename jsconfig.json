@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "types": [],
+    "skipLibCheck": true
+  },
+  "exclude": ["node_modules", "dist"]
+}
