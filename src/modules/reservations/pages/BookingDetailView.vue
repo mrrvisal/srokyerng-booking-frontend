@@ -466,7 +466,7 @@ onMounted(fetchReservation);
             <div class="policy-refund-block" :class="`policy-refund-block--${policy.tone}`">
               <p class="policy-refund-eyebrow">{{ t("reservationDetail.policy.youReceive") }}</p>
               <p class="policy-refund-amount">{{ formatPrice(policy.refundAmount ?? 0) }}</p>
-              <span v-if="policy.tone === 'partial'" class="refund-tag">50% REFUND</span>
+              <span v-if="policy.tone === 'partial'" class="refund-tag">{{ t("bookingHistory.refundTag") }}</span>
             </div>
           </div>
           <p class="policy-desc">{{ policy.description }}</p>

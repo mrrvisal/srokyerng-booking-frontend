@@ -78,7 +78,7 @@ const goToCity = (city) => {
           <div class="flex items-center gap-1.5 mb-2">
             <span
               class="text-[9px] font-black text-(--color-primary) border-2 border-(--color-primary)/30 px-1.5 py-0.5 rounded-md"
-              >KH</span
+              >{{ t("home.destinations.khCountry") }}</span
             >
             <p
               class="text-(--color-primary) font-black tracking-widest text-xs uppercase"

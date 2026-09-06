@@ -269,7 +269,7 @@ const executeLogout = async () => {
   <AppModal
     :open="logoutModalOpen"
     @close="logoutModalOpen = false"
-    title="Confirm Logout"
+    :title="t('dashboardSidebar.confirmLogoutTitle')"
   >
     <div class="p-2 text-center">
       <div class="modal-icon-container bg-(--color-danger-soft)">
@@ -278,9 +278,9 @@ const executeLogout = async () => {
         />
       </div>
 
-      <h3 class="modal-main-title">Confirm Account Logout</h3>
+      <h3 class="modal-main-title">{{ t('dashboardSidebar.confirmLogout') }}</h3>
       <p class="modal-description">
-        Are you sure you want to log out from your admin moderation account?
+        {{ t('dashboardSidebar.confirmLogoutDesc') }}
       </p>
 
       <div class="flex gap-3 justify-center mt-6">
@@ -289,7 +289,7 @@ const executeLogout = async () => {
           :disabled="isLoggingOut"
           class="btn-modal-cancel"
         >
-          Cancel
+          {{ t("common.cancel") }}
         </button>
         <button
           @click="executeLogout"
@@ -297,9 +297,9 @@ const executeLogout = async () => {
           class="btn-modal-danger-confirm"
         >
           <template v-if="isLoggingOut">
-            <span>Logging out...</span>
+            <span>{{ t('dashboardSidebar.loggingOut') }}</span>
           </template>
-          <template v-else>Yes, Logout</template>
+          <template v-else>{{ t('dashboardSidebar.yesLogout') }}</template>
         </button>
       </div>
     </div>

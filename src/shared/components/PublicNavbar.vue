@@ -117,13 +117,13 @@ watch(
           <img
             v-if="resolvedTheme === 'dark'"
             :src="darkModeLogo"
-            alt="Srokyerng Booking"
+            :alt="t('app.name')"
             class="h-9 w-auto object-contain brightness-200 group-hover:scale-105 transition-transform duration-200"
           />
           <img
             v-else
             :src="lightModeLogo"
-            alt="Srokyerng Booking"
+            :alt="t('app.name')"
             class="h-9 w-auto object-contain group-hover:scale-105 transition-transform duration-200"
           />
           <span
@@ -177,7 +177,7 @@ watch(
         <RouterLink
           :to="{ name: 'public.properties' }"
           class="h-9 w-9 bg-(--color-primary) hover:opacity-90 text-white! rounded-full flex items-center justify-center ml-2 shadow-md transition-all duration-200 active:scale-95 hover:scale-105 cursor-pointer"
-          title="Search properties"
+          :title="t('nav.searchProperties')"
         >
           <MagnifyingGlassIcon class="h-4 w-4" />
         </RouterLink>
@@ -191,7 +191,7 @@ watch(
             @click="handleDone"
             class="px-6 py-2 rounded-full bg-(--color-surface-soft) text-(--color-text) border border-(--color-border) text-sm font-bold shadow-xs hover:opacity-90 transition-all duration-200 active:scale-95 cursor-pointer"
           >
-            Done
+            {{ t("nav.done") }}
           </button>
         </template>
         <template v-else>
@@ -252,7 +252,7 @@ watch(
         type="button"
         class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-(--color-border) bg-(--color-surface-soft) text-(--color-text) transition hover:border-(--color-primary) hover:text-(--color-primary) lg:hidden pointer-events-auto shadow-sm cursor-pointer"
         :aria-expanded="mobileMenuOpen"
-        aria-label="Toggle navigation menu"
+        :aria-label="t('nav.toggleMenu')"
         @click="toggleMobileMenu"
       >
         <svg
@@ -332,7 +332,7 @@ watch(
             class="flex flex-col items-center gap-1.5 py-3 rounded-2xl bg-(--color-surface) text-(--color-text) hover:text-(--color-primary) transition-colors text-xs font-semibold"
           >
             <HeartIcon class="h-5 w-5" />
-            <span>Wishlist</span>
+            <span>{{ t('nav.wishlist') }}</span>
           </RouterLink>
           <RouterLink
             :to="{ name: 'customer.chats' }"
@@ -340,7 +340,7 @@ watch(
             class="flex flex-col items-center gap-1.5 py-3 rounded-2xl bg-(--color-surface) text-(--color-text) hover:text-(--color-primary) transition-colors text-xs font-semibold"
           >
             <ChatBubbleLeftRightIcon class="h-5 w-5" />
-            <span>Messages</span>
+            <span>{{ t('nav.messages') }}</span>
           </RouterLink>
           <RouterLink
             :to="{ name: 'customer.booking-history' }"
@@ -348,7 +348,7 @@ watch(
             class="flex flex-col items-center gap-1.5 py-3 rounded-2xl bg-(--color-surface) text-(--color-text) hover:text-(--color-primary) transition-colors text-xs font-semibold"
           >
             <TicketIcon class="h-5 w-5" />
-            <span>Bookings</span>
+            <span>{{ t('nav.bookings') }}</span>
           </RouterLink>
         </div>
 
@@ -397,7 +397,7 @@ watch(
             class="block w-full rounded-2xl bg-(--color-primary) hover:opacity-90 px-5 py-3.5 text-base font-bold text-white transition shadow-md hover:shadow-lg active:scale-95 cursor-pointer"
             @click="handleLogout"
           >
-            Logout
+            {{ t("nav.logout") }}
           </button>
         </div>
 
@@ -439,7 +439,7 @@ watch(
               class="h-4 w-4 text-(--color-primary)"
               aria-hidden="true"
             />
-            <span>Phnom Penh, Cambodia</span>
+            <span>{{ t('footer.address') }}</span>
           </div>
           <div class="flex items-center gap-3 px-2">
             <PhoneIcon

@@ -86,24 +86,24 @@ const features = computed(() => [
         <div class="space-y-4">
           <img
             :src="img1"
-            alt="Resort"
+            :alt="t('home.categories.resort')"
             class="rounded-2xl object-cover h-64 w-full"
           />
           <img
             :src="img2"
-            alt="Villa"
+            :alt="t('home.categories.villa')"
             class="rounded-2xl object-cover h-48 w-full"
           />
         </div>
         <div class="space-y-4 pt-12">
           <img
             :src="img3"
-            alt="Interior"
+            :alt="t('home.images.interior')"
             class="rounded-2xl object-cover h-48 w-full"
           />
           <img
             :src="img4"
-            alt="Angkor Wat"
+            :alt="t('home.images.angkorWat')"
             class="rounded-2xl object-cover h-64 w-full"
           />
         </div>

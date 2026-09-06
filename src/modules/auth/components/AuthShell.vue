@@ -93,8 +93,8 @@ const resolvedHeroImage = computed(() => {
             <img :src="logoUrl" :alt="t('app.name')" />
           </span>
           <span>
-            <strong>SrokYerng</strong>
-            <small>Booking</small>
+            <strong>{{ t("brand.name") }}</strong>
+            <small>{{ t("brand.suffix") }}</small>
           </span>
         </RouterLink>
 

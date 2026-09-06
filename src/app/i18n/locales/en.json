@@ -5,7 +5,8 @@
   "roles": {
     "customer": "Traveler",
     "owner": "Host",
-    "admin": "Admin"
+    "admin": "Admin",
+    "member": "Member"
   },
   "common": {
     "back": "Back",
@@ -39,7 +40,13 @@
       "active": "Active",
       "inactive": "Inactive",
       "suspended": "Suspended"
-    }
+    },
+    "langEnglish": "English (US)",
+    "langKhmer": "Khmer",
+    "toggleTheme": "Toggle theme",
+    "clearAll": "Clear all",
+    "clear": "Clear",
+    "breadcrumb": "Breadcrumb"
   },
   "auth": {
     "accountType": "Account type",
@@ -168,7 +175,24 @@
     "emailVerified": "Email Verified",
     "verifyEmailTitle": "Verify email",
     "verifyingEmail": "Verifying email...",
-    "welcomeBack": "Welcome back"
+    "welcomeBack": "Welcome back",
+    "socialLoginOptions": "Social login options",
+    "waitingForVerification": "Waiting for email verification...",
+    "pasteTokenLabel": "Or paste the link or token from your email:",
+    "verifyButton": "Verify",
+    "resendEmailIn": "Resend email in",
+    "resendVerificationEmail": "Resend Verification Email",
+    "pasteTokenPlaceholder": "Paste token or link here...",
+    "emailVerification": {
+      "waiting": "Waiting for email verification...",
+      "pasteOrToken": "Or paste the link or token from your email:",
+      "verify": "Verify",
+      "resendIn": "Resend email in",
+      "resend": "Resend Verification Email",
+      "pastePlaceholder": "Paste token or link here..."
+    },
+    "verificationResent": "Verification email has been resent.",
+    "verificationResendFailed": "Could not resend email."
   },
   "components": {
     "comingSoonMessage": "This area is prepared for module implementation.",
@@ -535,7 +559,16 @@
     "language": "Language",
     "theme": "Theme",
     "becomeHost": "Become a host",
-    "startHosting": "It's easy to start hosting and earn extra income."
+    "startHosting": "It's easy to start hosting and earn extra income.",
+    "switchToKhmer": "Switch to Khmer",
+    "switchToEnglish": "Switch to English",
+    "openAccountMenu": "Open account menu",
+    "toggleMenu": "Toggle navigation menu",
+    "done": "Done",
+    "wishlist": "Wishlist",
+    "searchProperties": "Search properties",
+    "goToProfile": "Go to profile",
+    "bookings": "Bookings"
   },
   "ownerLanding": {
     "nav": {
@@ -616,7 +649,7 @@
     "email": "info{'@'}srokyerng.com",
     "phone": "+855 12 345 678",
     "rights": "All rights reserved.",
-    "madeWith": "Made with ❤️ in Cambodia"
+    "madeWith": "Made By SrokYerng"
   },
   "profile": {
     "account": "Account",
@@ -655,7 +688,8 @@
       "cropDescription": "Move and resize the crop area so your face is centered in the avatar.",
       "applyCrop": "Apply crop",
       "previewSelected": "Preview selected. Save to update your profile image.",
-      "saveImage": "Save image"
+      "saveImage": "Save image",
+      "removeImage": "Remove image"
     },
     "completion": {
       "title": "Profile completion",
@@ -730,14 +764,16 @@
       "profileUpdated": "Profile updated",
       "passwordChanged": "Password changed",
       "imageUpdated": "Profile image updated",
-      "verificationSent": "Verification email sent"
+      "verificationSent": "Verification email sent",
+      "imageRemoved": "Profile image removed successfully"
     },
     "errors": {
       "loadProfile": "Could not load profile",
       "updateProfile": "Could not update profile",
       "changePassword": "Could not change password",
       "uploadImage": "Could not upload profile image",
-      "resendVerification": "Could not send verification email"
+      "resendVerification": "Could not send verification email",
+      "removeImage": "Failed to remove profile image"
     },
     "sessionErrors": {
       "load": "Could not load sessions",
@@ -792,7 +828,10 @@
       "title": "Profile",
       "subtitle": "Manage your host profile, photo, and account security.",
       "personalDetails": "Personal details"
-    }
+    },
+    "navAriaLabel": "Profile navigation",
+    "updatePhoto": "Update photo",
+    "profileNavigation": "Profile navigation"
   },
   "notifications": {
     "title": "Notifications",
@@ -828,7 +867,8 @@
     "pageTitles": {
       "all": "Notifications",
       "unread": "Unread notifications",
-      "read": "Read notifications"
+      "read": "Read notifications",
+      "archived": "Archived Notifications"
     },
     "empty": {
       "allTitle": "No notifications yet",
@@ -856,14 +896,17 @@
     "toast": {
       "markAllRead": "All notifications marked as read",
       "markRead": "Notification marked as read",
-      "archived": "Notification archived"
+      "archived": "Notification archived",
+      "markedAsRead": "Marked as read"
     },
     "actions": {
       "viewDetails": "View Details",
       "viewBooking": "View Booking",
       "viewPayment": "View Payment",
       "viewProperty": "View Property",
-      "viewChat": "View Chat"
+      "viewChat": "View Chat",
+      "markRead": "Mark read",
+      "archive": "Archive"
     },
     "metadata": {
       "reservationId": "Reservation ID",
@@ -882,7 +925,8 @@
       "update": "Could not update notifications",
       "updateOne": "Could not update notification",
       "archive": "Could not archive notification"
-    }
+    },
+    "selectAll": "Select all"
   },
   "home": {
     "hero": {
@@ -902,14 +946,21 @@
       "checkInOut": "Check-in / Out",
       "properties": "Properties",
       "happyGuests": "Happy Guests",
-      "cities": "Cities"
+      "cities": "Cities",
+      "imFlexible": "I'm flexible",
+      "where": "Where",
+      "allDestinations": "All destinations",
+      "who": "Who",
+      "addGuests": "Add guests",
+      "searchStays": "Search stays"
     },
     "cities": {
       "phnomPenh": "Phnom Penh",
       "siemReap": "Siem Reap",
       "sihanoukville": "Sihanoukville",
       "battambang": "Battambang",
-      "kampot": "Kampot"
+      "kampot": "Kampot",
+      "kohRong": "Koh Rong"
     },
     "categories": {
       "eyebrow": "Stay Your Way",
@@ -922,7 +973,8 @@
       "bungalow": "Bungalow",
       "apartment": "Apartment",
       "resort": "Resort",
-      "hostel": "Hostel"
+      "hostel": "Hostel",
+      "allStays": "All Stays"
     },
     "featured": {
       "eyebrow": "Recommended for you",
@@ -950,6 +1002,7 @@
       "badges": {
         "mostPopular": "Most Popular",
         "topRated": "Top Rated",
+        "topPicks": "Top Picks",
         "bestValue": "Best Value"
       },
       "amenities": {
@@ -971,7 +1024,9 @@
         "sihanoukville": "Sihanoukville",
         "battambang": "Battambang",
         "kampot": "Kampot"
-      }
+      },
+      "khBadge": "KH",
+      "khCountry": "KH"
     },
     "steps": {
       "eyebrow": "Simple Process",
@@ -1066,6 +1121,11 @@
       "feature2": "No setup fees",
       "feature3": "Full control",
       "feature4": "Direct bookings"
+    },
+    "images": {
+      "cambodianResort": "Cambodian Resort",
+      "interior": "Interior",
+      "angkorWat": "Angkor Wat"
     }
   },
   "about": {
@@ -1179,6 +1239,21 @@
       "title": "Acknowledgment",
       "subtitle": "Our Deepest Gratitude To",
       "message": "We would like to express our sincere thanks to the Ministry of Post and Telecommunications (MPTC), the CBRD Fund, and ANT Training Center. Our team honored to have received scholarships for Web Developement. This support has significantly reduced our financial burden and allowed us to focus on our studies. We are committed to working hard and using our skills to contribute positively to society in the future."
+    },
+    "alts": {
+      "hero": "SrokYerng accommodation in Cambodia",
+      "pool": "Boutique hotel pool",
+      "room": "Comfortable guest room"
+    },
+    "social": {
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "telegram": "Telegram"
+    },
+    "partners": {
+      "mptc": "MPTC Logo",
+      "cbrd": "CBRD Fund Logo",
+      "ant": "ANT Logo"
     }
   },
   "contact": {
@@ -1249,6 +1324,9 @@
       "title": "Turn your property into bookings",
       "subtitle": "List your hotel, guesthouse, villa, or homestay and reach travelers looking for trusted places to stay in Cambodia.",
       "button": "List Property"
+    },
+    "alts": {
+      "hero": "SrokYerng contact support"
     }
   },
   "privacy": {
@@ -1430,7 +1508,15 @@
       "allStays": "All stays",
       "maxPricePerNight": "Max price per night",
       "minimumRating": "Minimum rating",
-      "all": "All"
+      "all": "All",
+      "propertyType": "Property Type",
+      "checkIn": "Check in",
+      "checkOut": "Check out",
+      "priceRange": "Price Range / Night",
+      "min": "Min",
+      "max": "Max",
+      "popularAmenities": "Popular Amenities",
+      "reset": "Clear All Filters"
     },
     "sort": {
       "label": "Sort",
@@ -1521,7 +1607,10 @@
       "skyPenthouse": "A polished high-rise stay with rooftop skyline views, gym access, and a quieter home-base feel.",
       "templeGarden": "Private villa styling with lush landscaping, family-friendly rooms, and a soft luxury atmosphere.",
       "saltBreeze": "Clifftop bungalows with dramatic sunset decks, spa rituals, and a more secluded resort mood."
-    }
+    },
+    "loading": "Searching available properties...",
+    "noResults": "No properties match your filter criteria",
+    "noResultsDesc": "Try loosening your filter metrics, adjusting price thresholds, or resetting your query parameters."
   },
   "propertyDetail": {
     "home": "Home",
@@ -1618,7 +1707,21 @@
       "title": "Explore all accommodation options",
       "description": "Looking for more options? Browse all available rooms for this property to find your perfect match.",
       "viewAllRooms": "View all available rooms"
-    }
+    },
+    "mostLovedHomes": "One of the most loved homes on Srok-Yerng",
+    "noReviewsDesc": "This property is waiting for its very first guest review. Book a stay and be the first to share your wonderful experience!",
+    "noReviewsYetShort": "No reviews (yet)",
+    "new": "New",
+    "share": "Share",
+    "saved": "Saved",
+    "save": "Save",
+    "shareSuccess": "Property link copied to clipboard!",
+    "selectRoomPrompt": "Please select a room type first.",
+    "selectDatesPrompt": "Please select your check-in and check-out dates.",
+    "pastDatePrompt": "Check-in date cannot be in the past.",
+    "invalidDatesPrompt": "Check-out date must be after check-in date.",
+    "zoomIn": "Zoom in (Key: Z)",
+    "zoomOut": "Zoom out (Key: Z)"
   },
   "reviewCreate": {
     "breadcrumb": {
@@ -1725,11 +1828,18 @@
       "contentMinLength": "Review must be at least 20 characters.",
       "ratingRequired": "Please select a rating.",
       "alreadyReviewed": "You've already reviewed this stay. Redirecting to your reviews…"
-    }
+    },
+    "accessDenied": "Access Denied",
+    "backToMyReviews": "Back to My Reviews",
+    "verifyingReservation": "Verifying reservation…",
+    "fallbackHotelName": "Test Hotel",
+    "bannerAlt": "banner",
+    "propertyAlt": "Property"
   },
   "reviewCard": {
     "verifiedGuest": "Verified Guest",
-    "photoAlt": "Review photo"
+    "photoAlt": "Review photo",
+    "ownerReply": "Response from host"
   },
   "roomDetail": {
     "breadcrumb": {
@@ -1766,7 +1876,19 @@
     "aggregateTotal": "Aggregate Total Due",
     "confirmReservation": "Confirm & Secure Reservation",
     "noDeposit": "No upfront deposit required today.",
-    "hotel": "Angkor Palace Luxury Hotel Resort"
+    "hotel": "Angkor Palace Luxury Hotel Resort",
+    "roomNotFound": "Room not found.",
+    "share": "Share",
+    "selectCheckInDateHint": "Add your travel dates for exact pricing",
+    "checkout": "Checkout",
+    "cleaningFee": "Cleaning fee",
+    "serviceFee": "Srok-Yerng service fee",
+    "totalBeforeTaxes": "Total before taxes",
+    "reserve": "Reserve",
+    "loginToSave": "Please log in to save listings.",
+    "noReviewsYet": "No reviews yet",
+    "showAllPhotos": "Show all photos",
+    "whatThisPlaceOffers": "What this place offers"
   },
   "globalPreferencesPage": {
     "breadcrumb": {
@@ -2110,7 +2232,8 @@
       "created": "Created:",
       "updated": "Updated:",
       "noAccountsFound": "No payment accounts found.",
-      "closePreview": "Close Preview"
+      "closePreview": "Close Preview",
+      "fullQrCode": "Full QR Code"
     },
     "propertiesPage": {
       "title": "My Properties",
@@ -2466,6 +2589,11 @@
     }
   },
   "reviewManagement": {
+    "pageTitle": "Reviews",
+    "tabs": {
+      "byYou": "Reviews by you",
+      "aboutYou": "Reviews about you"
+    },
     "hero": {
       "eyebrow": "Your Review History",
       "title": "Every stay,<br />your voice.",
@@ -2500,7 +2628,9 @@
       "emptySub": "Share your experience from a completed stay.",
       "writeFirst": "Write your first review",
       "noCompletedStays": "You don't have any completed stays ready for review yet. Check your booking history for updates.",
-      "noReservations": "You don't have any bookings yet. Browse properties to plan your first stay."
+      "noReservations": "You don't have any bookings yet. Browse properties to plan your first stay.",
+      "allReviewed": "You've written reviews for all your past trips. Nice work!",
+      "aboutYouSub": "Reviews written by hosts after check-out will appear here when they are published."
     },
     "card": {
       "room": "Room",
@@ -2508,7 +2638,12 @@
       "propertyResponse": "Property Response",
       "edit": "Edit",
       "delete": "Delete",
-      "defaultProperty": "Property"
+      "defaultProperty": "Property",
+      "pastReviews": "Past reviews you've written",
+      "stayed": "Stayed:",
+      "reviewed": "Reviewed:",
+      "responseFromHost": "Response from host",
+      "noResults": "No reviews found."
     },
     "sidebar": {
       "yourStats": "Your Stats",
@@ -2535,6 +2670,12 @@
       "confirm": "Delete Review",
       "deleteSuccess": "Review deleted successfully",
       "deleteFailed": "Failed to delete review"
+    },
+    "errors": {
+      "loadFailed": "Failed to load reviews"
+    },
+    "sections": {
+      "toWrite": "Reviews to write"
     }
   },
   "amenityManagement": {
@@ -2615,7 +2756,7 @@
     "filters": {
       "title": "Your Reservation Timeline",
       "subtitle": "Manage, evaluate, or update your registered accommodations records.",
-      "all": "All Stays",
+      "all": "All",
       "upcoming": "Upcoming",
       "completed": "Completed"
     },
@@ -2627,7 +2768,12 @@
       "cancelFailed": "Failed to cancel reservation. Please try again.",
       "noPayment": "No payment found for this reservation.",
       "noPaymentTitle": "No Payment"
-    }
+    },
+    "past": "Past",
+    "emptyTitle": "No trips booked... yet!",
+    "emptyDesc": "Time to dust off your bags and start planning your next adventure.",
+    "startSearching": "Start searching",
+    "refundTag": "50% REFUND"
   },
   "reservationDetail": {
     "back": "Back",
@@ -3665,5 +3811,144 @@
       "noRoomsMatch": "No rooms match your filters. Try adjusting your criteria.",
       "resetFilters": "Reset Filters"
     }
+  },
+  "brand": {
+    "name": "SrokYerng",
+    "suffix": "Booking",
+    "tagline": "Find your next stay with confidence"
+  },
+  "filters": {
+    "priceRangePerNight": "Price Range / Night",
+    "min": "Min",
+    "max": "Max",
+    "popularAmenities": "Popular Amenities"
+  },
+  "gallery": {
+    "showAllPhotos": "Show all photos",
+    "original": "Original",
+    "mainView": "Main view",
+    "view2": "View 2",
+    "view3": "View 3",
+    "view4": "View 4",
+    "view5": "View 5",
+    "downloadOriginal": "Download / Open Original",
+    "closeEsc": "Close (Key: Esc)",
+    "galleryPreview": "Gallery preview",
+    "thumbnail": "Thumbnail"
+  },
+  "searchResults": {
+    "thumbAlt": "thumb"
+  },
+  "ownerVerification": {
+    "verifyPaid": "Verify Paid",
+    "rejectSlip": "Reject Slip",
+    "decisionLogged": "Decision Logged",
+    "setPending": "Set Pending",
+    "confirmRes": "Confirm Res",
+    "completeRes": "Complete Res",
+    "cancelRes": "Cancel Res",
+    "approve": "Approve",
+    "reject": "Reject",
+    "editStatus": "Edit Status"
+  },
+  "logoutModal": {
+    "title": "Confirm Account Logout",
+    "message": "Are you sure you want to log out from your admin moderation account?",
+    "loading": "Logging out...",
+    "confirm": "Yes, Logout",
+    "trigger": "Confirm Logout"
+  },
+  "search": {
+    "newListing": "New Listing",
+    "thumbAlt": "thumb",
+    "goToSlide": "Go to slide {n}"
+  },
+  "dashboardSidebar": {
+    "confirmLogout": "Confirm Account Logout",
+    "confirmLogoutDesc": "Are you sure you want to log out from your admin moderation account?",
+    "loggingOut": "Logging out...",
+    "yesLogout": "Yes, Logout",
+    "confirmLogoutTitle": "Confirm Logout"
+  },
+  "propertyGallery": {
+    "showAllPhotos": "Show all photos",
+    "original": "Original",
+    "mainView": "Main view",
+    "view2": "View 2",
+    "view3": "View 3",
+    "view4": "View 4",
+    "view5": "View 5",
+    "downloadOriginal": "Download / Open Original",
+    "closeEsc": "Close (Key: Esc)",
+    "galleryPreview": "Gallery preview",
+    "thumbnail": "Thumbnail"
+  },
+  "colorSystem": {
+    "eyebrow": "Design tokens",
+    "title": "SrokYerng light and dark color system",
+    "intro": "The frontend uses logo-blue design tokens with both light and dark modes. Components should use CSS variables, not hardcoded colors, so they adapt automatically.",
+    "lightMode": "Light mode",
+    "cleanMarketplace": "Clean marketplace",
+    "lightDesc": "Best for public pages, search, property cards, forms, and general booking flow.",
+    "darkMode": "Dark mode",
+    "nightMarketplace": "Night marketplace",
+    "darkDesc": "Best for optional dark theme, dashboards, low-light browsing, and modern admin UI.",
+    "destination": "Destination",
+    "searchStays": "Search stays",
+    "statusApproved": "Approved",
+    "statusPaid": "Paid",
+    "lightPalette": "Light palette",
+    "defaultTokens": "Default tokens",
+    "darkPalette": "Dark palette",
+    "statusColors": "Status colors",
+    "reusableBadges": "Reusable status badges",
+    "rules": "Rules",
+    "howToUse": "How teammates should use this",
+    "statusPending": "Pending",
+    "statusConfirmed": "Confirmed",
+    "statusCancelled": "Cancelled",
+    "statusFailed": "Failed",
+    "statusRejected": "Rejected",
+    "statusRefunded": "Refunded"
+  },
+  "componentsDemo": {
+    "eyebrow": "Shared components",
+    "title": "Tailwind component examples",
+    "buttons": "Buttons",
+    "inputs": "Inputs",
+    "table": "Table",
+    "propertyOverview": "Property overview",
+    "openModal": "Open modal",
+    "noReservations": "No reservations yet",
+    "noReservationsDesc": "Reservations will appear here when customers start booking rooms.",
+    "refresh": "Refresh",
+    "loadingRooms": "Loading available rooms",
+    "confirmPattern": "Confirm component pattern",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "small": "Small",
+    "primary": "Primary",
+    "large": "Large",
+    "secondary": "Secondary",
+    "ghost": "Ghost",
+    "danger": "Danger",
+    "saving": "Saving",
+    "destination": "Destination",
+    "enterDestination": "Enter destination",
+    "checkInDate": "Check-in date",
+    "invalidDate": "Please choose a valid date.",
+    "notes": "Notes",
+    "addNotes": "Add reservation notes",
+    "intro": "These examples show how teammates should use shared components with Tailwind utility classes and SrokYerng CSS variables.",
+    "modalDesc": "This modal uses shared theme tokens, so it works with light and dark mode without hardcoded colors."
+  },
+  "language": {
+    "switchToKhmer": "Switch to Khmer",
+    "switchToEnglish": "Switch to English",
+    "english": "English",
+    "khmer": "Khmer"
+  },
+  "map": {
+    "noCoordinates": "Location not available"
   }
 }

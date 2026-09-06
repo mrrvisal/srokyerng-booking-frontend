@@ -6,9 +6,9 @@
     <div v-if="pageReady && accessDenied" class="rc-access-denied">
       <div class="rc-access-denied-inner">
         <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-        <h2>Access Denied</h2>
+        <h2>{{ $t('reviewCreate.accessDenied') }}</h2>
         <p>{{ accessError }}</p>
-        <button class="rc-btn-cancel" @click="cancel">Back to My Reviews</button>
+        <button class="rc-btn-cancel" @click="cancel">{{ $t('reviewCreate.backToMyReviews') }}</button>
       </div>
     </div>
 
@@ -16,13 +16,13 @@
     <div v-else-if="!pageReady" class="rc-access-denied">
       <div class="rc-access-denied-inner">
         <span class="rc-spinner" style="width:32px;height:32px;border-width:3px" />
-        <p style="margin-top:16px;color:var(--rc-muted)">Verifying reservation…</p>
+        <p style="margin-top:16px;color:var(--rc-muted)">{{ $t('reviewCreate.verifyingReservation') }}</p>
       </div>
     </div>
 
     <!-- ── HERO ── -->
     <section v-else class="rc-hero">
-      <img class="rc-hero-img" src="../../../assets/images/reviews/banner/banner1.png" alt="banner" />
+      <img class="rc-hero-img" src="../../../assets/images/reviews/banner/banner1.png" :alt="$t('reviewCreate.bannerAlt')" />
       <div class="rc-hero-overlay" />
       <div class="rc-hero-content">
         <div class="rc-hero-inner">
@@ -235,12 +235,12 @@
         <div class="rc-side-card rc-property-card">
           <img
             src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80"
-            alt="Property"
+            :alt="$t('reviewCreate.propertyAlt')"
             class="rc-property-img"
           />
           <div class="rc-property-info">
             <span class="rc-property-tag">{{ $t('reviewCreate.hotelCard.name') }}</span>
-            <p class="rc-property-name">Test Hotel</p>
+            <p class="rc-property-name">{{ $t('reviewCreate.fallbackHotelName') }}</p>
             <div class="rc-property-rating">
               <RatingStars :model-value="4.9" readonly size="sm" />
               <span>4.9</span>

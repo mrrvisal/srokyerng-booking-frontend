@@ -515,7 +515,7 @@ onUnmounted(() => {
             {{ t("profile.title") }}
           </h1>
 
-          <nav class="space-y-2" aria-label="Profile navigation">
+          <nav class="space-y-2" :aria-label="t('profile.profileNavigation')">
             <!-- About me -->
             <button
               type="button"
@@ -617,7 +617,7 @@ onUnmounted(() => {
                       type="button"
                       class="relative block rounded-full overflow-hidden focus:outline-none focus:ring-2 focus:ring-(--color-wishlist) group-hover:scale-105 transition-all duration-300 shadow-md"
                       @click="cropModalOpen = true"
-                      title="Update photo"
+                      :title="t('profile.updatePhoto')"
                     >
                       <UserAvatar
                         :name="userLabel"

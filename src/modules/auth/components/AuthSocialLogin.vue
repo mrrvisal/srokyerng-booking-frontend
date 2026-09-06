@@ -31,7 +31,7 @@ const {
       <span></span>
     </div>
 
-    <div class="auth-social-grid" aria-label="Social login options">
+    <div class="auth-social-grid" :aria-label="t('auth.socialLoginOptions')">
       <div ref="googleButtonRef" class="auth-google-button"></div>
       <!-- Facebook login is currently disabled
       <button

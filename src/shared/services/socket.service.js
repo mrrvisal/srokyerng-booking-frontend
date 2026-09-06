@@ -10,7 +10,17 @@ let authToken = null;
 
 export const socketService = {
   setAuthToken(token) {
-    authToken = token || null;
+    const next = token || null;
+    const changed = next !== authToken;
+    authToken = next;
+
+    // Upgrade an already-established (anonymous) connection to an
+    // authenticated one — the handshake auth callback re-reads the token on
+    // the next connection attempt.
+    if (changed && next && socket && socket.connected) {
+      socket.disconnect();
+      socket.connect();
+    }
   },
 
   connect() {

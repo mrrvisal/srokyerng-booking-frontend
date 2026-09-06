@@ -1,14 +1,21 @@
 <script setup>
-defineProps({
+import { computed } from "vue";
+import { useI18n } from "vue-i18n";
+
+const props = defineProps({
   showTagline: {
     type: Boolean,
     default: false,
   },
   subtitle: {
     type: String,
-    default: "Find your next stay with confidence",
+    default: "",
   },
 });
+
+const { t } = useI18n();
+
+const resolvedSubtitle = computed(() => props.subtitle || t("brand.tagline"));
 </script>
 
 <template>
@@ -46,10 +53,10 @@ defineProps({
 
     <div class="min-w-0">
       <p class="text-sm font-black leading-tight tracking-tight text-(--color-text) sm:text-base">
-        SrokYerng Booking
+        {{ t("app.name") }}
       </p>
       <p v-if="showTagline" class="text-xs text-(--color-muted)">
-        {{ subtitle }}
+        {{ resolvedSubtitle }}
       </p>
     </div>
   </div>

@@ -115,7 +115,7 @@ const safeT = (key, fallback) => (te(key) ? t(key) : fallback);
           style="border-radius: var(--radius-sm);"
         >
           <XMarkIcon class="w-3.5 h-3.5" />
-          <span>Clear</span>
+          <span>{{ t("common.clear") }}</span>
         </button>
         <button
           v-else

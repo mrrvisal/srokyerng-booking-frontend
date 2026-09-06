@@ -73,13 +73,13 @@ const socialLinks = [
             <img
               v-if="resolvedTheme === 'dark'"
               :src="darkModeLogo"
-              alt="Srokyerng Booking"
+              :alt="t('app.name')"
               class="h-14 w-auto object-contain brightness-200"
             />
             <img
               v-else
               :src="lightModeLogo"
-              alt="Srokyerng Booking"
+              :alt="t('app.name')"
               class="h-14 w-auto object-contain"
             />
           </RouterLink>

@@ -542,7 +542,7 @@ const submit = async () => {
 
       <div class="auth-waiting-badge">
         <i class="bi bi-arrow-repeat spin-loader"></i>
-        <span>Waiting for email verification...</span>
+        <span>{{ t("auth.emailVerification.waiting") }}</span>
       </div>
 
       <div class="auth-email-pill">
@@ -554,13 +554,13 @@ const submit = async () => {
       <div class="auth-verification-box">
         <div class="auth-token-paste-group">
           <label for="verification-token" class="auth-standard-label" style="font-size: 0.85rem; justify-content: center;">
-            Or paste the link or token from your email:
+            {{ t("auth.emailVerification.pasteOrToken") }}
           </label>
           <div class="auth-token-input-shell">
             <input
               v-model="pastedToken"
               id="verification-token"
-              placeholder="Paste token or link here..."
+              :placeholder="t('auth.emailVerification.pastePlaceholder')"
               @keyup.enter="verifyTokenManual"
             />
             <AppButton
@@ -570,7 +570,7 @@ const submit = async () => {
               :loading="verifying"
               @click="verifyTokenManual"
             >
-              Verify
+              {{ t("auth.emailVerification.verify") }}
             </AppButton>
           </div>
         </div>
@@ -580,7 +580,7 @@ const submit = async () => {
 
         <div class="auth-resend-countdown">
           <span v-if="resendCountdown > 0">
-            Resend email in <strong>{{ resendCountdown }}s</strong>
+            {{ t("auth.emailVerification.resendIn") }} <strong>{{ resendCountdown }}s</strong>
           </span>
           <button
             v-else
@@ -589,7 +589,7 @@ const submit = async () => {
             @click="resendVerification"
             :disabled="authStore.loading"
           >
-            Resend Verification Email
+            {{ t("auth.emailVerification.resend") }}
           </button>
         </div>
       </div>

@@ -3,7 +3,7 @@ import { computed } from "vue";
 import { useI18n } from "vue-i18n";
 import { setLocale } from "@/app/i18n";
 
-const { locale } = useI18n();
+const { t, locale } = useI18n();
 const currentLocale = computed(() => locale.value);
 
 const toggle = () => {
@@ -15,21 +15,21 @@ const toggle = () => {
   <button
     type="button"
     @click="toggle"
-    :title="currentLocale === 'en' ? 'Switch to ខ្មែរ' : 'Switch to English'"
+    :title="currentLocale === 'en' ? t('language.switchToKhmer') : t('language.switchToEnglish')"
     class="h-10 w-10 rounded-full flex items-center justify-center border border-(--color-border) bg-(--color-surface) hover:bg-(--color-surface-soft) transition shadow-xs cursor-pointer active:scale-95 shrink-0 overflow-hidden"
   >
     <!-- Show US flag in English mode (indicating current state is English) -->
     <img
       v-if="currentLocale === 'en'"
       src="https://flagcdn.com/w80/us.png"
-      alt="English (US)"
+      :alt="t('language.english')"
       class="h-6 w-6 rounded-full object-cover shadow-xs border border-(--color-border)/40"
     />
     <!-- Show KH flag in Khmer mode (indicating current state is Khmer) -->
     <img
       v-else
       src="https://flagcdn.com/w80/kh.png"
-      alt="Khmer"
+      :alt="t('language.khmer')"
       class="h-6 w-6 rounded-full object-cover shadow-xs border border-(--color-border)/40"
     />
   </button>

@@ -87,7 +87,7 @@ const handleSubmit = () => {
     <section class="relative isolate min-h-[620px] overflow-hidden pt-24">
       <img
         :src="ContactHero"
-        alt="SrokYerng contact support"
+        :alt="t('contact.alts.hero')"
         class="absolute inset-0 -z-20 h-full w-full object-cover"
       />
       <div

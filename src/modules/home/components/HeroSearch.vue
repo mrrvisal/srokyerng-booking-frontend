@@ -85,7 +85,7 @@ onMounted(async () => {
     <div class="absolute inset-0 z-0">
       <img
         :src="HeroImg"
-        alt="Cambodian Resort"
+        :alt="t('home.images.cambodianResort')"
         class="h-full w-full object-cover scale-105"
       />
       <div
@@ -132,7 +132,7 @@ onMounted(async () => {
           class="inline-flex items-center gap-2 rounded-full bg-white px-8 py-3.5 shadow-lg hover:shadow-xl hover:scale-105 active:scale-95 transition-all duration-200 text-sm font-black cursor-pointer text-(--color-primary) border-none"
         >
           <span class="bg-gradient-to-r from-(--color-primary) to-(--color-primary-strong) bg-clip-text text-transparent">
-            I'm flexible
+            {{ t("home.search.imFlexible") }}
           </span>
         </button>
       </div>
@@ -144,13 +144,13 @@ onMounted(async () => {
         <div class="flex-1 text-left px-5 py-3 md:py-2.5 rounded-3xl md:rounded-full hover:bg-(--color-primary-soft) transition-colors cursor-pointer group flex items-center gap-3">
           <MapPinIcon class="h-5 w-5 text-(--color-primary) shrink-0 transition-colors" />
           <div class="flex-1 min-w-0">
-            <span class="block text-[9px] uppercase tracking-wider font-extrabold text-(--color-primary) mb-0.5">Where</span>
+            <span class="block text-[9px] uppercase tracking-wider font-extrabold text-(--color-primary) mb-0.5">{{ t("home.search.where") }}</span>
             <select
               v-model="searchForm.city"
               class="w-full bg-transparent border-none outline-hidden text-sm font-bold text-(--color-text) p-0 focus:ring-0 focus:outline-hidden cursor-pointer"
               :class="{ 'font-kantumruy': locale === 'km' }"
             >
-              <option value="">All destinations</option>
+              <option value="">{{ t("home.search.allDestinations") }}</option>
               <option v-for="city in cities" :key="city" :value="city">
                 {{ city }}
               </option>
@@ -162,7 +162,7 @@ onMounted(async () => {
         <div class="flex-1 text-left px-5 py-3 md:py-2.5 rounded-3xl md:rounded-full hover:bg-(--color-primary-soft) transition-colors cursor-pointer group flex items-center gap-3">
           <CalendarDaysIcon class="h-5 w-5 text-(--color-primary) shrink-0 transition-colors" />
           <div class="flex-1 min-w-0">
-            <span class="block text-[9px] uppercase tracking-wider font-extrabold text-(--color-primary) mb-0.5">Check in</span>
+            <span class="block text-[9px] uppercase tracking-wider font-extrabold text-(--color-primary) mb-0.5">{{ t("home.search.checkIn") }}</span>
             <input
               v-model="searchForm.checkIn"
               type="date"
@@ -176,7 +176,7 @@ onMounted(async () => {
         <div class="flex-1 text-left px-5 py-3 md:py-2.5 rounded-3xl md:rounded-full hover:bg-(--color-primary-soft) transition-colors cursor-pointer group flex items-center gap-3">
           <CalendarDaysIcon class="h-5 w-5 text-(--color-primary) shrink-0 transition-colors" />
           <div class="flex-1 min-w-0">
-            <span class="block text-[9px] uppercase tracking-wider font-extrabold text-(--color-primary) mb-0.5">Check out</span>
+            <span class="block text-[9px] uppercase tracking-wider font-extrabold text-(--color-primary) mb-0.5">{{ t("home.search.checkOut") }}</span>
             <input
               v-model="searchForm.checkOut"
               type="date"
@@ -191,12 +191,12 @@ onMounted(async () => {
           <div class="flex items-center gap-3 flex-1 min-w-0">
             <UserGroupIcon class="h-5 w-5 text-(--color-primary) shrink-0 transition-colors" />
             <div class="flex-1 min-w-0">
-              <span class="block text-[9px] uppercase tracking-wider font-extrabold text-(--color-primary) mb-0.5">Who</span>
+              <span class="block text-[9px] uppercase tracking-wider font-extrabold text-(--color-primary) mb-0.5">{{ t("home.search.who") }}</span>
               <input
                 v-model.number="searchForm.guests"
                 type="number"
                 min="1"
-                placeholder="Add guests"
+                :placeholder="t('home.search.addGuests')"
                 class="w-full bg-transparent border-none outline-hidden text-sm font-bold text-(--color-text) p-0 focus:ring-0 focus:outline-hidden"
               />
             </div>
@@ -207,7 +207,7 @@ onMounted(async () => {
             type="button"
             @click="handleSearch"
             class="h-12 w-12 rounded-full bg-(--color-primary) hover:opacity-95 text-white flex items-center justify-center shrink-0 shadow-md active:scale-95 hover:scale-105 transition-all duration-200 cursor-pointer border-none"
-            title="Search stays"
+            :title="t('home.search.searchStays')"
           >
             <MagnifyingGlassIcon class="h-6 w-6 text-white" />
           </button>

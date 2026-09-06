@@ -173,7 +173,7 @@ const handleCheckInChange = (e) => {
     <div class="border-b border-(--color-border)/60 pb-5 mb-5">
       <p class="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-(--color-muted) mb-3">
         <HomeIcon class="h-3.5 w-3.5 text-(--color-primary)" />
-        Property Type
+        {{ t("propertiesPage.filters.propertyType") }}
       </p>
       <div class="grid grid-cols-2 gap-2">
         <button
@@ -201,7 +201,7 @@ const handleCheckInChange = (e) => {
         <label class="block rounded-sm border border-(--color-border)/60 bg-(--color-surface-soft) px-2.5 py-1.5 transition-all duration-200 focus-within:border-(--color-primary) focus-within:ring-1 focus-within:ring-(--color-primary)/20 hover:border-(--color-border)" style="border-radius: var(--radius-sm);">
           <span class="flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-(--color-muted)">
             <CalendarDaysIcon class="h-3.5 w-3.5 text-(--color-primary)" />
-            Check in
+            {{ t("propertiesPage.filters.checkIn") }}
           </span>
           <input
             :value="modelValue.checkIn"
@@ -214,7 +214,7 @@ const handleCheckInChange = (e) => {
         <label class="block rounded-sm border border-(--color-border)/60 bg-(--color-surface-soft) px-2.5 py-1.5 transition-all duration-200 focus-within:border-(--color-primary) focus-within:ring-1 focus-within:ring-(--color-primary)/20 hover:border-(--color-border)" style="border-radius: var(--radius-sm);">
           <span class="flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-(--color-muted)">
             <CalendarDaysIcon class="h-3.5 w-3.5 text-(--color-primary)" />
-            Check out
+            {{ t("propertiesPage.filters.checkOut") }}
           </span>
           <input
             :value="modelValue.checkOut"
@@ -229,7 +229,7 @@ const handleCheckInChange = (e) => {
       <label class="block rounded-sm border border-(--color-border)/60 bg-(--color-surface-soft) px-2.5 py-1.5 transition-all duration-200 focus-within:border-(--color-primary) focus-within:ring-1 focus-within:ring-(--color-primary)/20 hover:border-(--color-border)" style="border-radius: var(--radius-sm);">
         <span class="flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-(--color-muted)">
           <UserGroupIcon class="h-3.5 w-3.5 text-(--color-primary)" />
-          Guests
+          {{ t("roomDetail.guests") }}
         </span>
         <input
           :value="modelValue.guests"
@@ -288,14 +288,14 @@ const handleCheckInChange = (e) => {
       <div class="flex items-center justify-between mb-4">
         <label class="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-(--color-muted)">
           <CurrencyDollarIcon class="h-3.5 w-3.5 text-(--color-primary)" />
-          Price Range / Night
+          {{ t("propertiesPage.filters.priceRange") }}
         </label>
       </div>
       
       <!-- Dual Input Boxes -->
       <div class="flex items-center gap-3 mb-5">
         <div class="flex-1 rounded-sm border border-(--color-border)/60 bg-(--color-surface-soft) px-2.5 py-1.5" style="border-radius: var(--radius-sm);">
-          <span class="text-[9px] font-black uppercase text-(--color-muted)">Min</span>
+          <span class="text-[9px] font-black uppercase text-(--color-muted)">{{ t("propertiesPage.filters.min") }}</span>
           <div class="flex items-center text-xs font-bold text-(--color-text)">
             <span class="mr-0.5">{{ currencySymbol }}</span>
             <input type="number" :value="modelValue.minPrice" @change="onMinInput" class="w-full bg-transparent border-none p-0 outline-none focus:ring-0" />
@@ -303,7 +303,7 @@ const handleCheckInChange = (e) => {
         </div>
         <div class="h-px w-4 bg-(--color-border)"></div>
         <div class="flex-1 rounded-sm border border-(--color-border)/60 bg-(--color-surface-soft) px-2.5 py-1.5" style="border-radius: var(--radius-sm);">
-          <span class="text-[9px] font-black uppercase text-(--color-muted)">Max</span>
+          <span class="text-[9px] font-black uppercase text-(--color-muted)">{{ t("propertiesPage.filters.max") }}</span>
           <div class="flex items-center text-xs font-bold text-(--color-text)">
             <span class="mr-0.5">{{ currencySymbol }}</span>
             <input type="number" :value="modelValue.maxPrice" @change="onMaxInput" class="w-full bg-transparent border-none p-0 outline-none focus:ring-0" />
@@ -341,7 +341,7 @@ const handleCheckInChange = (e) => {
     <div class="border-b border-(--color-border)/60 pb-5 mb-5">
       <p class="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-(--color-muted) mb-3">
         <SparklesIcon class="h-3.5 w-3.5 text-(--color-primary)" />
-        Popular Amenities
+        {{ t("propertiesPage.filters.popularAmenities") }}
       </p>
       <div class="grid grid-cols-2 gap-2">
         <label

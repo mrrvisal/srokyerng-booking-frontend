@@ -155,7 +155,7 @@ const team = computed(() => [
     <section class="relative isolate min-h-[680px] overflow-hidden pt-24">
       <img
         :src="aboutHero"
-        alt="SrokYerng accommodation in Cambodia"
+        :alt="t('about.alts.hero')"
         class="absolute inset-0 -z-20 h-full w-full object-cover"
       />
       <div
@@ -243,7 +243,7 @@ const team = computed(() => [
           >
             <img
               src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1200&auto=format&fit=crop"
-              alt="Boutique hotel pool"
+              :alt="t('about.alts.pool')"
               class="h-full w-full object-cover"
             />
           </div>
@@ -252,7 +252,7 @@ const team = computed(() => [
           >
             <img
               src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=900&auto=format&fit=crop"
-              alt="Comfortable guest room"
+              :alt="t('about.alts.room')"
               class="h-full w-full object-cover"
             />
           </div>
@@ -579,7 +579,7 @@ const team = computed(() => [
                   target="_blank"
                   rel="noopener noreferrer"
                   class="flex h-7 w-7 items-center justify-center rounded-md bg-(--color-surface) border border-(--color-border) text-(--color-text) transition-colors duration-200 hover:border-(--color-primary) hover:bg-(--color-primary) hover:text-white! hover:scale-105"
-                  aria-label="LinkedIn"
+                  :aria-label="t('about.social.linkedin')"
                 >
                   <svg
                     class="h-3.5 w-3.5 fill-current transition-colors duration-200"
@@ -596,7 +596,7 @@ const team = computed(() => [
                   target="_blank"
                   rel="noopener noreferrer"
                   class="flex h-7 w-7 items-center justify-center rounded-md bg-(--color-surface) border border-(--color-border) text-(--color-text) transition-colors duration-200 hover:border-(--color-primary) hover:bg-(--color-primary) hover:text-white! hover:scale-105"
-                  aria-label="GitHub"
+                  :aria-label="t('about.social.github')"
                 >
                   <svg
                     class="h-3.5 w-3.5 fill-current transition-colors duration-200"
@@ -615,7 +615,7 @@ const team = computed(() => [
                   target="_blank"
                   rel="noopener noreferrer"
                   class="flex h-7 w-7 items-center justify-center rounded-md bg-(--color-surface) border border-(--color-border) text-(--color-text) transition-colors duration-200 hover:border-(--color-primary) hover:bg-(--color-primary) hover:text-white! hover:scale-105"
-                  aria-label="Telegram"
+                  :aria-label="t('about.social.telegram')"
                 >
                   <svg
                     class="h-3.5 w-3.5 fill-current transition-colors duration-200"
@@ -646,17 +646,17 @@ const team = computed(() => [
         >
           <img
             src="@/assets/images/about/thanks/mptc_logo.png"
-            alt="MPTC Logo"
+            :alt="t('about.partners.mptc')"
             class="mx-auto h-24 w-full object-contain"
           />
           <img
             src="@/assets/images/about/thanks/cbrd_fund_logo.png"
-            alt="CBRD Fund Logo"
+            :alt="t('about.partners.cbrd')"
             class="mx-auto h-24 w-full object-contain"
           />
           <img
             src="@/assets/images/about/thanks/ant_logo.png"
-            alt="ANT Logo"
+            :alt="t('about.partners.ant')"
             class="mx-auto h-24 w-full object-contain"
           />
         </div>

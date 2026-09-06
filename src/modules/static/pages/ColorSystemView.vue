@@ -5,34 +5,31 @@
         <ThemeToggle />
         <LanguageToggle />
       </div>
-      <p class="eyebrow">Design tokens</p>
-      <h1>SrokYerng light and dark color system</h1>
+      <p class="eyebrow">{{ t("colorSystem.eyebrow") }}</p>
+      <h1>{{ t("colorSystem.title") }}</h1>
       <p class="muted">
-        The frontend uses logo-blue design tokens with both light and dark
-        modes. Components should use CSS variables, not hardcoded colors, so
-        they adapt automatically.
+        {{ t("colorSystem.intro") }}
       </p>
     </section>
 
     <section class="theme-grid">
       <article class="theme-preview light-preview">
         <div class="preview-header">
-          <p class="eyebrow">Light mode</p>
-          <h2>Clean marketplace</h2>
+          <p class="eyebrow">{{ t("colorSystem.lightMode") }}</p>
+          <h2>{{ t("colorSystem.cleanMarketplace") }}</h2>
           <p>
-            Best for public pages, search, property cards, forms, and general
-            booking flow.
+            {{ t("colorSystem.lightDesc") }}
           </p>
         </div>
         <div class="preview-search">
           <label>
-            Destination
+            {{ t("colorSystem.destination") }}
             <input type="text" value="Siem Reap" />
           </label>
-          <button type="button">Search stays</button>
+          <button type="button">{{ t("colorSystem.searchStays") }}</button>
         </div>
         <div class="preview-card">
-          <span class="status-badge status-approved">Approved</span>
+          <span class="status-badge status-approved">{{ t("colorSystem.statusApproved") }}</span>
           <h3>Angkor Garden Hotel</h3>
           <p>Siem Reap · 4.8 rating · Breakfast included</p>
           <strong>$48/night</strong>
@@ -41,22 +38,21 @@
 
       <article class="theme-preview dark-preview">
         <div class="preview-header">
-          <p class="eyebrow">Dark mode</p>
-          <h2>Night marketplace</h2>
+          <p class="eyebrow">{{ t("colorSystem.darkMode") }}</p>
+          <h2>{{ t("colorSystem.nightMarketplace") }}</h2>
           <p>
-            Best for optional dark theme, dashboards, low-light browsing, and
-            modern admin UI.
+            {{ t("colorSystem.darkDesc") }}
           </p>
         </div>
         <div class="preview-search">
           <label>
-            Destination
+            {{ t("colorSystem.destination") }}
             <input type="text" value="Kampot" />
           </label>
-          <button type="button">Search stays</button>
+          <button type="button">{{ t("colorSystem.searchStays") }}</button>
         </div>
         <div class="preview-card">
-          <span class="status-badge status-paid">Paid</span>
+          <span class="status-badge status-paid">{{ t("colorSystem.statusPaid") }}</span>
           <h3>Riverside Boutique Stay</h3>
           <p>Phnom Penh · 4.6 rating · Airport shuttle</p>
           <strong>$62/night</strong>
@@ -66,8 +62,8 @@
 
     <section class="section-block">
       <div class="section-heading">
-        <p class="eyebrow">Light palette</p>
-        <h2>Default tokens</h2>
+        <p class="eyebrow">{{ t("colorSystem.lightPalette") }}</p>
+        <h2>{{ t("colorSystem.defaultTokens") }}</h2>
       </div>
       <div class="color-grid">
         <article
@@ -88,7 +84,7 @@
 
     <section class="section-block dark-token-section">
       <div class="section-heading">
-        <p class="eyebrow">Dark palette</p>
+        <p class="eyebrow">{{ t("colorSystem.darkPalette") }}</p>
         <h2><code>[data-theme="dark"]</code> tokens</h2>
       </div>
       <div class="color-grid">
@@ -110,24 +106,24 @@
 
     <section class="section-block">
       <div class="section-heading">
-        <p class="eyebrow">Status colors</p>
-        <h2>Reusable status badges</h2>
+        <p class="eyebrow">{{ t("colorSystem.statusColors") }}</p>
+        <h2>{{ t("colorSystem.reusableBadges") }}</h2>
       </div>
       <div class="status-list">
-        <span class="status-badge status-pending">Pending</span>
-        <span class="status-badge status-confirmed">Confirmed</span>
-        <span class="status-badge status-paid">Paid</span>
-        <span class="status-badge status-approved">Approved</span>
-        <span class="status-badge status-cancelled">Cancelled</span>
-        <span class="status-badge status-failed">Failed</span>
-        <span class="status-badge status-rejected">Rejected</span>
-        <span class="status-badge status-refunded">Refunded</span>
+        <span class="status-badge status-pending">{{ t("colorSystem.statusPending") }}</span>
+        <span class="status-badge status-confirmed">{{ t("colorSystem.statusConfirmed") }}</span>
+        <span class="status-badge status-paid">{{ t("colorSystem.statusPaid") }}</span>
+        <span class="status-badge status-approved">{{ t("colorSystem.statusApproved") }}</span>
+        <span class="status-badge status-cancelled">{{ t("colorSystem.statusCancelled") }}</span>
+        <span class="status-badge status-failed">{{ t("colorSystem.statusFailed") }}</span>
+        <span class="status-badge status-rejected">{{ t("colorSystem.statusRejected") }}</span>
+        <span class="status-badge status-refunded">{{ t("colorSystem.statusRefunded") }}</span>
       </div>
     </section>
 
     <section class="section-block usage-notes">
-      <p class="eyebrow">Rules</p>
-      <h2>How teammates should use this</h2>
+      <p class="eyebrow">{{ t("colorSystem.rules") }}</p>
+      <h2>{{ t("colorSystem.howToUse") }}</h2>
       <ul>
         <li>
           Use variables like <code>var(--color-primary)</code>, not hardcoded
@@ -157,6 +153,9 @@
 <script setup>
 import LanguageToggle from "@/shared/components/LanguageToggle.vue";
 import ThemeToggle from "@/shared/components/ThemeToggle.vue";
+import { useI18n } from "vue-i18n";
+
+const { t } = useI18n();
 
 const lightColors = [
   { name: "Page", token: "--color-page", value: "#FDFDFD" },

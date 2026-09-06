@@ -1,5 +1,6 @@
 <script setup>
 import { ref } from "vue";
+import { useI18n } from "vue-i18n";
 
 import AppButton from "@/shared/components/AppButton.vue";
 import AppInput from "@/shared/components/AppInput.vue";
@@ -10,6 +11,8 @@ import EmptyState from "@/shared/components/EmptyState.vue";
 import LoadingSpinner from "@/shared/components/LoadingSpinner.vue";
 import LanguageToggle from "@/shared/components/LanguageToggle.vue";
 import ThemeToggle from "@/shared/components/ThemeToggle.vue";
+
+const { t } = useI18n();
 
 const isModalOpen = ref(false);
 const destination = ref("Siem Reap");
@@ -63,8 +66,8 @@ const statusClass = (status) => {
     >
       <div class="mb-4 flex flex-wrap items-start justify-between gap-4">
         <div>
-          <p class="eyebrow">Shared components</p>
-          <h1 class="text-(--color-text)">Tailwind component examples</h1>
+          <p class="eyebrow">{{ t("componentsDemo.eyebrow") }}</p>
+          <h1 class="text-(--color-text)">{{ t("componentsDemo.title") }}</h1>
         </div>
         <div class="flex flex-wrap justify-end gap-2">
           <ThemeToggle />
@@ -72,8 +75,7 @@ const statusClass = (status) => {
         </div>
       </div>
       <p class="muted max-w-2xl">
-        These examples show how teammates should use shared components with Tailwind utility
-        classes and SrokYerng CSS variables.
+        {{ t("componentsDemo.intro") }}
       </p>
     </section>
 
@@ -81,40 +83,40 @@ const statusClass = (status) => {
       <article
         class="rounded-lg border border-(--color-border) bg-(--color-surface) p-6 shadow-(--shadow-card)"
       >
-        <p class="eyebrow">Buttons</p>
+        <p class="eyebrow">{{ t("componentsDemo.buttons") }}</p>
         <div class="mt-4 flex flex-wrap gap-3">
-          <AppButton size="sm">Small</AppButton>
-          <AppButton>Primary</AppButton>
-          <AppButton size="lg">Large</AppButton>
-          <AppButton variant="secondary">Secondary</AppButton>
-          <AppButton variant="ghost">Ghost</AppButton>
-          <AppButton variant="danger">Danger</AppButton>
-          <AppButton loading>Saving</AppButton>
+          <AppButton size="sm">{{ t("componentsDemo.small") }}</AppButton>
+          <AppButton>{{ t("componentsDemo.primary") }}</AppButton>
+          <AppButton size="lg">{{ t("componentsDemo.large") }}</AppButton>
+          <AppButton variant="secondary">{{ t("componentsDemo.secondary") }}</AppButton>
+          <AppButton variant="ghost">{{ t("componentsDemo.ghost") }}</AppButton>
+          <AppButton variant="danger">{{ t("componentsDemo.danger") }}</AppButton>
+          <AppButton loading>{{ t("componentsDemo.saving") }}</AppButton>
         </div>
       </article>
 
       <article
         class="rounded-lg border border-(--color-border) bg-(--color-surface) p-6 shadow-(--shadow-card)"
       >
-        <p class="eyebrow">Inputs</p>
+        <p class="eyebrow">{{ t("componentsDemo.inputs") }}</p>
         <div class="mt-4 grid gap-4">
           <AppInput
             id="destination"
             v-model="destination"
-            label="Destination"
-            placeholder="Enter destination"
+            :label="t('componentsDemo.destination')"
+            :placeholder="t('componentsDemo.enterDestination')"
           />
           <AppInput
             id="invalid-date"
-            label="Check-in date"
+            :label="t('componentsDemo.checkInDate')"
             type="date"
-            error="Please choose a valid date."
+            :error="t('componentsDemo.invalidDate')"
           />
           <AppTextarea
             id="notes"
             v-model="notes"
-            label="Notes"
-            placeholder="Add reservation notes"
+            :label="t('componentsDemo.notes')"
+            :placeholder="t('componentsDemo.addNotes')"
           />
         </div>
       </article>
@@ -125,10 +127,10 @@ const statusClass = (status) => {
     >
       <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
         <div>
-          <p class="eyebrow">Table</p>
-          <h2 class="m-0 text-2xl font-semibold text-(--color-text)">Property overview</h2>
+          <p class="eyebrow">{{ t("componentsDemo.table") }}</p>
+          <h2 class="m-0 text-2xl font-semibold text-(--color-text)">{{ t("componentsDemo.propertyOverview") }}</h2>
         </div>
-        <AppButton variant="secondary" @click="isModalOpen = true">Open modal</AppButton>
+        <AppButton variant="secondary" @click="isModalOpen = true">{{ t("componentsDemo.openModal") }}</AppButton>
       </div>
 
       <AppTable :columns="columns" :rows="rows">
@@ -143,29 +145,28 @@ const statusClass = (status) => {
 
     <section class="grid gap-6 lg:grid-cols-2">
       <EmptyState
-        title="No reservations yet"
-        message="Reservations will appear here when customers start booking rooms."
+        :title="t('componentsDemo.noReservations')"
+        :message="t('componentsDemo.noReservationsDesc')"
       >
         <template #action>
-          <AppButton variant="secondary">Refresh</AppButton>
+          <AppButton variant="secondary">{{ t("componentsDemo.refresh") }}</AppButton>
         </template>
       </EmptyState>
 
       <article
         class="grid place-items-center rounded-lg border border-(--color-border) bg-(--color-surface) p-8 shadow-(--shadow-card)"
       >
-        <LoadingSpinner label="Loading available rooms" />
+        <LoadingSpinner :label="t('componentsDemo.loadingRooms')" />
       </article>
     </section>
 
-    <AppModal :open="isModalOpen" title="Confirm component pattern" @close="isModalOpen = false">
+    <AppModal :open="isModalOpen" :title="t('componentsDemo.confirmPattern')" @close="isModalOpen = false">
       <p class="m-0 text-(--color-muted)">
-        This modal uses shared theme tokens, so it works with light and dark mode without
-        hardcoded colors.
+        {{ t("componentsDemo.modalDesc") }}
       </p>
       <template #footer>
-        <AppButton variant="ghost" @click="isModalOpen = false">Cancel</AppButton>
-        <AppButton @click="isModalOpen = false">Confirm</AppButton>
+        <AppButton variant="ghost" @click="isModalOpen = false">{{ t("common.cancel") }}</AppButton>
+        <AppButton @click="isModalOpen = false">{{ t("common.confirm") }}</AppButton>
       </template>
     </AppModal>
   </main>

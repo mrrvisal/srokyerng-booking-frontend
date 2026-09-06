@@ -187,7 +187,7 @@ onUnmounted(() => {
           <img
             :src="allImages[0] || property.image"
             class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-            alt="Main view"
+            :alt="t('propertyGallery.mainView')"
           />
           <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition duration-300"></div>
         </div>
@@ -200,7 +200,7 @@ onUnmounted(() => {
           <img
             :src="allImages[1] || allImages[0] || property.image"
             class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-            alt="View 2"
+            :alt="t('propertyGallery.view2')"
           />
           <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition duration-300"></div>
         </div>
@@ -213,7 +213,7 @@ onUnmounted(() => {
           <img
             :src="allImages[2] || allImages[0] || property.image"
             class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-            alt="View 3"
+            :alt="t('propertyGallery.view3')"
           />
           <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition duration-300"></div>
         </div>
@@ -226,7 +226,7 @@ onUnmounted(() => {
           <img
             :src="allImages[3] || allImages[1] || allImages[0] || property.image"
             class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-            alt="View 4"
+            :alt="t('propertyGallery.view4')"
           />
           <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition duration-300"></div>
         </div>
@@ -239,7 +239,7 @@ onUnmounted(() => {
           <img
             :src="allImages[4] || allImages[2] || allImages[0] || property.image"
             class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-            alt="View 5"
+            :alt="t('propertyGallery.view5')"
           />
           <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition duration-300"></div>
         </div>
@@ -253,7 +253,7 @@ onUnmounted(() => {
           @click="openModal(0)"
         >
           <PhotoIcon class="h-4 w-4 text-gray-900 dark:text-white stroke-[2]" />
-          <span>Show all photos</span>
+          <span>{{ t("propertyGallery.showAllPhotos") }}</span>
         </button>
       </div>
     </div>
@@ -280,28 +280,28 @@ onUnmounted(() => {
             type="button"
             class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/10 backdrop-blur-md text-white border border-white/20 text-xs font-bold transition hover:bg-white/20 hover:scale-105 active:scale-95 shadow-sm cursor-pointer"
             @click="toggleZoom"
-            :title="isZoomed ? 'Zoom Out (Key: Z)' : 'Zoom In (Key: Z)'"
+            :title="isZoomed ? t('propertyDetail.zoomOut') : t('propertyDetail.zoomIn')"
           >
             <MagnifyingGlassMinusIcon v-if="isZoomed" class="h-4 w-4" />
             <MagnifyingGlassPlusIcon v-else class="h-4 w-4" />
-            <span class="hidden md:inline">{{ isZoomed ? 'Zoom Out' : 'Zoom In' }}</span>
+            <span class="hidden md:inline">{{ isZoomed ? t("propertyDetail.zoomOut") : t("propertyDetail.zoomIn") }}</span>
           </button>
           <a
             :href="allImages[activeImageIndex]"
             target="_blank"
             download
             class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/10 backdrop-blur-md text-white border border-white/20 text-xs font-bold transition hover:bg-white/20 hover:scale-105 active:scale-95 shadow-sm cursor-pointer"
-            title="Download / Open Original"
+            :title="t('propertyGallery.downloadOriginal')"
           >
             <ArrowDownTrayIcon class="h-4 w-4" />
-            <span class="hidden md:inline">Original</span>
+            <span class="hidden md:inline">{{ t("propertyGallery.original") }}</span>
           </a>
           <div class="h-6 w-px bg-white/20 mx-1"></div>
           <button
             type="button"
             class="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 backdrop-blur-md text-white border border-white/20 transition hover:bg-white/20 hover:scale-105 active:scale-95 shadow-sm cursor-pointer"
             @click="closeModal"
-            title="Close (Key: Esc)"
+            :title="t('propertyGallery.closeEsc')"
           >
             <XMarkIcon class="h-6 w-6" />
           </button>
@@ -329,7 +329,7 @@ onUnmounted(() => {
             :src="allImages[activeImageIndex]"
             class="max-h-full max-w-full object-contain rounded-2xl shadow-2xl transition-all duration-500 cursor-pointer"
             :class="isZoomed ? 'scale-[1.35] md:scale-[1.5] cursor-zoom-out' : 'scale-100 cursor-zoom-in'"
-            alt="Gallery preview"
+            :alt="t('propertyGallery.galleryPreview')"
           />
           <!-- Rich Metadata Caption Tag -->
           <div class="absolute bottom-6 bg-black/60 backdrop-blur-md border border-white/15 px-6 py-2.5 rounded-full text-white text-sm font-semibold tracking-wide shadow-xl pointer-events-none transition-all duration-300" :class="isZoomed ? 'opacity-0' : 'opacity-100'">
@@ -358,7 +358,7 @@ onUnmounted(() => {
           :class="index === activeImageIndex ? 'border-white scale-105 shadow-2xl ring-2 ring-white/30' : 'border-transparent opacity-50 hover:opacity-90 hover:scale-[1.02]'"
           @click="selectThumbnail(index)"
         >
-          <img :src="img" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" alt="Thumbnail" />
+          <img :src="img" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" :alt="t('propertyGallery.thumbnail')" />
           <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition duration-200" v-if="index !== activeImageIndex"></div>
         </button>
       </div>

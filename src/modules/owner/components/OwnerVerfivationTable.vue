@@ -74,11 +74,11 @@ onUnmounted(() => window.removeEventListener('click', closeAllDropdowns));
                     <div v-if="row.status === 'submitted'" class="flex gap-2">
                       <button @click="emit('approve-payment', row)" :disabled="isProcessing"
                         class="action-inline-btn btn-approve-sm">
-                        <CheckIcon class="btn-icon-sm" /> Verify Paid
+                        <CheckIcon class="btn-icon-sm" /> {{ t("ownerVerification.verifyPaid") }}
                       </button>
                       <button @click="emit('reject-payment', row)" :disabled="isProcessing"
                         class="action-inline-btn btn-reject-sm">
-                        <XMarkIcon class="btn-icon-sm" /> Reject Slip
+                        <XMarkIcon class="btn-icon-sm" /> {{ t("ownerVerification.rejectSlip") }}
                       </button>
                     </div>
                     <span v-else class="text-xs text-(--color-muted) italic px-2 capitalize">
@@ -90,14 +90,14 @@ onUnmounted(() => window.removeEventListener('click', closeAllDropdowns));
                     <div v-if="row.refund_status === 'requested'" class="flex gap-2">
                       <button @click="emit('approve', row)" :disabled="isProcessing"
                         class="action-inline-btn btn-approve-sm">
-                        <CheckIcon class="btn-icon-sm" /> Approve
+                        <CheckIcon class="btn-icon-sm" /> {{ t("ownerVerification.approve") }}
                       </button>
                       <button @click="emit('reject', row)" :disabled="isProcessing"
                         class="action-inline-btn btn-reject-sm">
-                        <XMarkIcon class="btn-icon-sm" /> Reject
+                        <XMarkIcon class="btn-icon-sm" /> {{ t("ownerVerification.reject") }}
                       </button>
                     </div>
-                    <span v-else class="text-xs text-(--color-muted) italic px-2">Decision Logged</span>
+                    <span v-else class="text-xs text-(--color-muted) italic px-2">{{ t("ownerVerification.decisionLogged") }}</span>
                   </template>
                 </div>
               </template>
@@ -110,7 +110,7 @@ onUnmounted(() => window.removeEventListener('click', closeAllDropdowns));
                       <button v-if="!['completed', 'cancelled'].includes(row.reservation_status)"
                         @click="toggleDropdown($event, row.id)" :disabled="isProcessing"
                         class="action-inline-btn btn-edit-sm">
-                        Edit Status
+                        {{ t("ownerVerification.editStatus") }}
                         <ChevronDownIcon class="btn-icon-sm ml-1" />
                       </button>
 
@@ -122,22 +122,22 @@ onUnmounted(() => window.removeEventListener('click', closeAllDropdowns));
                         :class="{ 'open-upward': isDropup }">
                         <button v-if="row.reservation_status !== 'pending'" @click="handleSelectStatus(row, 'pending')"
                           class="dropdown-item text-warning-item">
-                          Set Pending
+                          {{ t("ownerVerification.setPending") }}
                         </button>
 
                         <button v-if="row.reservation_status !== 'confirmed'"
                           @click="handleSelectStatus(row, 'confirmed')" class="dropdown-item text-success-item">
-                          Confirm Res
+                          {{ t("ownerVerification.confirmRes") }}
                         </button>
 
                         <button v-if="row.reservation_status !== 'completed'"
                           @click="handleSelectStatus(row, 'completed')" class="dropdown-item text-primary-item">
-                          Complete Res
+                          {{ t("ownerVerification.completeRes") }}
                         </button>
 
                         <button v-if="row.reservation_status !== 'cancelled'"
                           @click="handleSelectStatus(row, 'cancelled')" class="dropdown-item text-danger-item">
-                          Cancel Res
+                          {{ t("ownerVerification.cancelRes") }}
                         </button>
                       </div>
                     </div>

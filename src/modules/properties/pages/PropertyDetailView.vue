@@ -586,15 +586,15 @@ const displayedAmenities = computed(() => amenities.value.slice(0, 6));
 
             <!-- Modern Bento Highlight Cards -->
             <div class="border-b border-(--color-border) pb-10">
-              <h3 class="text-xl font-bold text-(--color-text) mb-6">Why guests love this stay</h3>
+              <h3 class="text-xl font-bold text-(--color-text) mb-6">{{ t("propertyDetail.highlights.title") }}</h3>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div class="flex items-start gap-4 p-5 rounded-2xl bg-(--color-surface) border border-(--color-border) shadow-xs hover:shadow-md transition-shadow duration-200">
                   <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-(--color-primary-soft) text-(--color-primary) shrink-0 shadow-xs">
                     <MapPinIcon class="h-6 w-6" />
                   </div>
                   <div>
-                    <p class="text-base font-bold text-(--color-text)">Spectacular Location</p>
-                    <p class="text-xs text-(--color-muted) mt-1 leading-relaxed">100% of recent guests gave this property's location a flawless 5-star rating.</p>
+                    <p class="text-base font-bold text-(--color-text)">{{ t("propertyDetail.highlights.location.title") }}</p>
+                    <p class="text-xs text-(--color-muted) mt-1 leading-relaxed">{{ t("propertyDetail.highlights.location.desc") }}</p>
                   </div>
                 </div>
                 <div class="flex items-start gap-4 p-5 rounded-2xl bg-(--color-surface) border border-(--color-border) shadow-xs hover:shadow-md transition-shadow duration-200">
@@ -602,8 +602,8 @@ const displayedAmenities = computed(() => amenities.value.slice(0, 6));
                     <CheckCircleIcon class="h-6 w-6" />
                   </div>
                   <div>
-                    <p class="text-base font-bold text-(--color-text)">Seamless Self Check-In</p>
-                    <p class="text-xs text-(--color-muted) mt-1 leading-relaxed">Checking in is totally effortless with our smart digital lockpad system.</p>
+                    <p class="text-base font-bold text-(--color-text)">{{ t("propertyDetail.highlights.checkIn.title") }}</p>
+                    <p class="text-xs text-(--color-muted) mt-1 leading-relaxed">{{ t("propertyDetail.highlights.checkIn.desc") }}</p>
                   </div>
                 </div>
                 <div class="flex items-start gap-4 p-5 rounded-2xl bg-(--color-surface) border border-(--color-border) shadow-xs hover:shadow-md transition-shadow duration-200">
@@ -611,8 +611,8 @@ const displayedAmenities = computed(() => amenities.value.slice(0, 6));
                     <CalendarDaysIcon class="h-6 w-6" />
                   </div>
                   <div>
-                    <p class="text-base font-bold text-(--color-text)">Flexible Cancellation</p>
-                    <p class="text-xs text-(--color-muted) mt-1 leading-relaxed">Take the stress out of planning with full flexibility on your upcoming travel dates.</p>
+                    <p class="text-base font-bold text-(--color-text)">{{ t("propertyDetail.highlights.cancellation.title") }}</p>
+                    <p class="text-xs text-(--color-muted) mt-1 leading-relaxed">{{ t("propertyDetail.highlights.cancellation.desc") }}</p>
                   </div>
                 </div>
                 <div class="flex items-start gap-4 p-5 rounded-2xl bg-(--color-surface) border border-(--color-border) shadow-xs hover:shadow-md transition-shadow duration-200">
@@ -620,8 +620,8 @@ const displayedAmenities = computed(() => amenities.value.slice(0, 6));
                     <WifiIcon class="h-6 w-6" />
                   </div>
                   <div>
-                    <p class="text-base font-bold text-(--color-text)">Dedicated High-Speed WiFi</p>
-                    <p class="text-xs text-(--color-muted) mt-1 leading-relaxed">Experience ultra-fast, stable internet tailored for remote working or streaming.</p>
+                    <p class="text-base font-bold text-(--color-text)">{{ t("propertyDetail.highlights.wifi.title") }}</p>
+                    <p class="text-xs text-(--color-muted) mt-1 leading-relaxed">{{ t("propertyDetail.highlights.wifi.desc") }}</p>
                   </div>
                 </div>
               </div>
@@ -691,7 +691,7 @@ const displayedAmenities = computed(() => amenities.value.slice(0, 6));
                     </div>
                   </div>
                   <div class="mt-8 pt-4 border-t border-(--color-border)/50 flex items-baseline justify-between w-full">
-                    <span class="text-xs font-bold text-(--color-muted)">Price per night</span>
+                    <span class="text-xs font-bold text-(--color-muted)">{{ t("propertyDetail.pricePerNight") }}</span>
                     <div class="text-right">
                       <span class="text-3xl font-black" style="color: var(--color-primary);">
                         {{ room.price > 0 ? formatPrice(room.price) : 'See Detail' }}
@@ -708,7 +708,7 @@ const displayedAmenities = computed(() => amenities.value.slice(0, 6));
             <!-- What This Place Offers (Amenities Grid) -->
             <div class="border-b border-(--color-border) pb-10">
               <h2 class="text-2xl font-extrabold text-(--color-text) tracking-tight mb-8">
-                What this place offers
+                {{ t("propertyDetail.whatThisPlaceOffers") }}
               </h2>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-6 gap-x-8 text-base font-bold text-(--color-text)">
                 <div v-for="amenity in displayedAmenities" :key="amenity.id" class="flex items-center gap-4 group">
@@ -731,7 +731,7 @@ const displayedAmenities = computed(() => amenities.value.slice(0, 6));
             <!-- Availability Calendar -->
             <div id="availability" class="border-b border-(--color-border) pb-10 scroll-mt-28">
               <h2 class="mb-2 text-2xl font-extrabold text-(--color-text) tracking-tight">
-                Select check-in date
+                {{ t("propertyDetail.selectCheckInDate") }}
               </h2>
               <p class="mb-6 text-sm text-(--color-muted)">
                 Add your travel dates for exact pricing. Unavailable dates are highlighted in red.
@@ -775,7 +775,7 @@ const displayedAmenities = computed(() => amenities.value.slice(0, 6));
                       {{ t("propertyDetail.guestFavorite") }}
                     </span>
                     <h3 class="text-lg font-extrabold text-(--color-text) tracking-tight">
-                      One of the most loved homes on Srok-Yerng
+                      {{ t("propertyDetail.mostLovedHomes") }}
                     </h3>
                     <p class="text-xs text-(--color-muted) mt-0.5 leading-relaxed max-w-xl">
                       {{ t("propertyDetail.guestFavoriteDesc") }}
@@ -891,7 +891,7 @@ const displayedAmenities = computed(() => amenities.value.slice(0, 6));
                   <StarIcon class="h-10 w-10 fill-current text-amber-500" />
                 </div>
                 <h3 class="text-2xl font-black text-(--color-text) tracking-tight">
-                  No reviews (yet)
+                  {{ t("propertyDetail.noReviewsYetShort") }}
                 </h3>
                 <p class="text-sm font-medium text-(--color-muted) max-w-sm mt-3 leading-relaxed">
                   This property is waiting for its very first guest review. Book a stay and be the first to share your wonderful experience!
@@ -917,7 +917,7 @@ const displayedAmenities = computed(() => amenities.value.slice(0, 6));
               <!-- Top Banner Perk -->
               <div class="absolute top-0 left-0 right-0 bg-(--color-primary-soft) border-b border-(--color-border) py-2 px-6 flex items-center justify-center gap-1.5 text-xs font-black text-(--color-primary) tracking-wider uppercase">
                 <BoltIcon class="h-3.5 w-3.5 text-(--color-primary)" />
-                <span>Instant Booking Confirmed</span>
+                <span>{{ t("propertyDetail.instantBookingConfirmed") }}</span>
               </div>
 
               <div class="flex items-baseline justify-between gap-4 pt-6">
@@ -1001,7 +1001,7 @@ const displayedAmenities = computed(() => amenities.value.slice(0, 6));
               </button>
 
               <p class="mt-4 text-center text-xs font-bold text-(--color-muted)">
-                You won't be charged yet
+                {{ t("propertyDetail.notChargedYet") }}
               </p>
 
               <div class="mt-6 space-y-3.5 text-sm text-(--color-muted)">
@@ -1022,7 +1022,7 @@ const displayedAmenities = computed(() => amenities.value.slice(0, 6));
         <div class="mt-12 border-t border-(--color-border) pt-10 pb-4 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
           <div class="max-w-xl">
             <h3 class="text-2xl sm:text-3xl font-black text-(--color-text) tracking-tight">
-              Explore all accommodation options
+              {{ t("propertyDetail.exploreMore.title") }}
             </h3>
             <p class="mt-2 text-base text-(--color-muted) leading-relaxed">
               Looking for more options? Browse all available rooms for this property to find your perfect match.
@@ -1036,7 +1036,7 @@ const displayedAmenities = computed(() => amenities.value.slice(0, 6));
             class="shrink-0 inline-flex items-center gap-2.5 px-7 py-3.5 text-sm font-bold transition-all duration-200 hover:opacity-90 active:scale-95 shadow-sm"
             style="background-color: var(--color-accent); color: var(--color-surface-strong); border-radius: var(--radius-sm);"
           >
-            <span>View all available rooms</span>
+            <span>{{ t("propertyDetail.exploreMore.viewAllRooms") }}</span>
             <ArrowRightIcon class="h-4 w-4" />
           </RouterLink>
         </div>
@@ -1054,7 +1054,7 @@ const displayedAmenities = computed(() => amenities.value.slice(0, 6));
           <!-- Modal Header -->
           <div class="flex items-center justify-between border-b p-7 border-(--color-border)">
             <h3 class="text-2xl font-black text-(--color-text) tracking-tight">
-              What this place offers
+              {{ t("propertyDetail.whatThisPlaceOffers") }}
             </h3>
             <button
               type="button"
@@ -1120,7 +1120,7 @@ const displayedAmenities = computed(() => amenities.value.slice(0, 6));
               </div>
               
               <!-- Stars Breakdown -->
-              <h4 class="text-xs font-black text-(--color-text) uppercase tracking-wider mb-3">Rating distribution</h4>
+              <h4 class="text-xs font-black text-(--color-text) uppercase tracking-wider mb-3">{{ t("propertyDetail.ratingDistribution") }}</h4>
               <div class="space-y-2.5 mb-8">
                 <div
                   v-for="row in reviewSummary.breakdown"
@@ -1139,7 +1139,7 @@ const displayedAmenities = computed(() => amenities.value.slice(0, 6));
               </div>
 
               <!-- Sub-ratings -->
-              <h4 class="text-xs font-black text-(--color-text) uppercase tracking-wider mb-4">Category ratings</h4>
+              <h4 class="text-xs font-black text-(--color-text) uppercase tracking-wider mb-4">{{ t("propertyDetail.categoryRatings") }}</h4>
               <div class="space-y-4">
                 <div v-for="cat in subRatings" :key="'modal-' + cat.label" class="flex flex-col group">
                   <div class="flex items-center justify-between mb-1.5">

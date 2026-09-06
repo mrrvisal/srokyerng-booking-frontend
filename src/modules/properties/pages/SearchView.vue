@@ -539,7 +539,7 @@ onBeforeUnmount(() => {
               style="border-radius: var(--radius-sm);"
               :class="currentSlide === index ? 'bg-(--color-primary) shadow-lg shadow-(--color-primary)/50 scale-105' : 'bg-white/40 hover:bg-white/70'"
               @click="goToSlide(index)"
-              :aria-label="`Go to slide ${index + 1}`"
+              :aria-label="t('search.goToSlide', { n: index + 1 })"
             ></button>
           </div>
         </div>
@@ -672,13 +672,13 @@ onBeforeUnmount(() => {
                     class="inline-flex items-center gap-1 rounded-full bg-white/95 text-gray-900 font-extrabold px-3 py-1 text-[9px] shadow-md tracking-wider uppercase"
                   >
                     <SparklesIcon class="h-3 w-3 text-amber-500 fill-amber-500" />
-                    <span>Guest favorite</span>
+                    <span>{{ t("propertyDetail.guestFavorite") }}</span>
                   </span>
                   <span
                     v-else-if="!property.rating || property.rating === 0"
                     class="inline-flex items-center gap-1 rounded-full bg-emerald-500 text-white font-extrabold px-3 py-1 text-[9px] shadow-md tracking-wider uppercase"
                   >
-                    <span>New Listing</span>
+                    <span>{{ t("search.newListing") }}</span>
                   </span>
                 </div>
               </div>
@@ -713,7 +713,7 @@ onBeforeUnmount(() => {
                 <!-- Price -->
                 <div class="mt-2 flex items-baseline gap-1">
                   <span class="text-sm font-black text-(--color-text)">{{ formatPrice(property.price) }}</span>
-                  <span class="text-xs font-normal text-(--color-muted)">/ night</span>
+                  <span class="text-xs font-normal text-(--color-muted)">{{ t("roomDetail.perNight") }}</span>
                 </div>
               </div>
             </article>
@@ -776,7 +776,7 @@ onBeforeUnmount(() => {
               @mouseleave="hoveredPropertyId = null"
               @click="openProperty(property.id)"
             >
-              <img :src="property.image || placeholderImage" class="h-20 w-20 object-cover rounded-sm shrink-0" style="border-radius: var(--radius-sm);" alt="thumb" />
+              <img :src="property.image || placeholderImage" class="h-20 w-20 object-cover rounded-sm shrink-0" style="border-radius: var(--radius-sm);" :alt="t('search.thumbAlt')" />
               <div class="flex flex-col justify-between min-w-0 flex-1">
                 <div>
                   <h4 class="text-xs font-bold text-(--color-text) truncate">{{ property.name }}</h4>

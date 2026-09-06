@@ -241,8 +241,7 @@ watch(
             : 'border-white/20 bg-white/10 backdrop-blur-md hover:bg-white/20 hover:border-white/30 hover:shadow-[0_4px_15px_rgba(255,255,255,0.1)]'
         "
         :aria-expanded="menuOpen"
-        aria-label="Go to profile"
-        @click="goToProfile"
+        :aria-label="t('nav.goToProfile')"        @click="goToProfile"
       >
         <UserAvatar
           :name="userLabel"
@@ -262,7 +261,7 @@ watch(
             : 'border-white/20 bg-white/10 backdrop-blur-md text-white hover:bg-white/20 hover:border-white/30 hover:shadow-[0_4px_15px_rgba(255,255,255,0.1)]'
         "
         :aria-expanded="menuOpen"
-        aria-label="Open account menu"
+        :aria-label="t('nav.openAccountMenu')"
         @click="toggleMenu"
       >
         <Bars3Icon

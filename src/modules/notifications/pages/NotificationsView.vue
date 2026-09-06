@@ -651,7 +651,7 @@ onMounted(async () => {
                     :disabled="notificationStore.actionLoading"
                     @click.stop="markAsRead(notification)"
                     class="p-1.5 rounded-xl border border-(--color-border)/40 bg-(--color-surface-soft) hover:bg-(--color-surface) text-(--color-muted) hover:text-(--color-primary) transition cursor-pointer"
-                    title="Mark as read"
+                    :title="t('notifications.markAsRead')"
                   >
                     <CheckIcon class="h-3.5 w-3.5" />
                   </button>
@@ -661,7 +661,7 @@ onMounted(async () => {
                     :disabled="notificationStore.actionLoading"
                     @click.stop="archiveNotification(notification)"
                     class="p-1.5 rounded-xl border border-(--color-border)/40 bg-(--color-surface-soft) hover:bg-(--color-surface) text-(--color-muted) hover:text-red-500 transition cursor-pointer"
-                    title="Archive"
+                    :title="t('notifications.archive')"
                   >
                     <ArchiveBoxIcon class="h-3.5 w-3.5" />
                   </button>

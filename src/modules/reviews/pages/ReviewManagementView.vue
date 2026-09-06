@@ -206,7 +206,7 @@ const doDelete = async () => {
         <!-- Page Title -->
         <div class="border-b border-(--color-border) pb-5 mb-8">
           <h1 class="text-4xl font-black tracking-tight text-(--color-text)">
-            Reviews
+            {{ t("reviewManagement.pageTitle") }}
           </h1>
           
           <!-- Airbnb Reviews Tab Switcher -->
@@ -217,7 +217,7 @@ const doDelete = async () => {
               :class="activeTab === 'by-you' ? 'border-(--color-text) text-(--color-text)' : 'border-transparent text-(--color-muted) hover:text-(--color-text)'"
               @click="activeTab = 'by-you'"
             >
-              Reviews by you
+              {{ t("reviewManagement.tabs.byYou") }}
             </button>
             <button
               type="button"
@@ -225,7 +225,7 @@ const doDelete = async () => {
               :class="activeTab === 'about-you' ? 'border-(--color-text) text-(--color-text)' : 'border-transparent text-(--color-muted) hover:text-(--color-text)'"
               @click="activeTab = 'about-you'"
             >
-              Reviews about you
+              {{ t("reviewManagement.tabs.aboutYou") }}
             </button>
           </div>
         </div>
@@ -249,9 +249,9 @@ const doDelete = async () => {
           <!-- Tab: Reviews About You -->
           <div v-else-if="activeTab === 'about-you'" class="py-16 text-left border border-(--color-border) bg-(--color-surface) rounded-[32px] p-8 max-w-xl shadow-xs">
             <span class="text-4xl block mb-4">💬</span>
-            <h2 class="text-2xl font-black text-(--color-text) tracking-tight">No reviews about you yet</h2>
+            <h2 class="text-2xl font-black text-(--color-text) tracking-tight">{{ t("reviewManagement.state.emptyTitle") }}</h2>
             <p class="text-sm text-(--color-muted) leading-relaxed mt-2">
-              Reviews written by hosts after check-out will appear here when they are published.
+              {{ t("reviewManagement.state.aboutYouSub") }}
             </p>
           </div>
 
@@ -260,10 +260,10 @@ const doDelete = async () => {
             
             <!-- SECTION 1: Reviews to Write -->
             <div class="space-y-4">
-              <h3 class="text-lg font-black tracking-tight text-(--color-text)">Reviews to write</h3>
+              <h3 class="text-lg font-black tracking-tight text-(--color-text)">{{ t("reviewManagement.sections.toWrite") }}</h3>
               
               <div v-if="completedStays.length === 0" class="border border-(--color-border) bg-(--color-surface-soft)/40 rounded-3xl p-6 text-sm text-(--color-muted) font-medium">
-                You’ve written reviews for all your past trips. Nice work!
+                {{ t("reviewManagement.state.allReviewed") }}
               </div>
               
               <div v-else class="grid gap-4 sm:grid-cols-2">
@@ -281,7 +281,7 @@ const doDelete = async () => {
                     @click="router.push(`/customer/reservations/${stay.id}/review`)"
                     class="bg-(--color-primary) hover:opacity-90 text-white font-bold text-xs px-4 py-2.5 rounded-xl shadow-sm transition active:scale-95 cursor-pointer whitespace-nowrap flex items-center gap-1.5"
                   >
-                    <span>Write review</span>
+                    <span>{{ t("reviewManagement.hero.writeReview") }}</span>
                     <ChevronRightIcon class="h-3.5 w-3.5" />
                   </button>
                 </div>
@@ -291,7 +291,7 @@ const doDelete = async () => {
             <!-- SECTION 2: Past Reviews You've Written -->
             <div class="space-y-4">
               <div class="flex items-center justify-between border-b border-(--color-border) pb-2">
-                <h3 class="text-lg font-black tracking-tight text-(--color-text)">Past reviews you’ve written</h3>
+                <h3 class="text-lg font-black tracking-tight text-(--color-text)">{{ t("reviewManagement.card.pastReviews") }}</h3>
                 <span class="text-xs bg-(--color-surface-soft) text-(--color-muted) font-bold px-2.5 py-1 rounded-full border border-(--color-border)">
                   {{ totalReviews }} Written
                 </span>
@@ -302,21 +302,21 @@ const doDelete = async () => {
                 <input
                   v-model="searchQuery"
                   type="text"
-                  placeholder="Search reviews..."
+                  :placeholder="t('reviewManagement.filter.searchPlaceholder')"
                   class="w-full sm:max-w-xs bg-(--color-surface) border border-(--color-border) rounded-xl px-4 py-2 text-xs font-semibold text-(--color-text) outline-none focus:border-(--color-primary) transition-all"
                 />
                 
                 <div class="flex items-center gap-2 self-end sm:self-auto">
                   <select v-model="sortBy" class="bg-(--color-surface) border border-(--color-border) rounded-xl px-3 py-2 text-xs font-semibold text-(--color-text) outline-none cursor-pointer">
-                    <option value="recent">Most recent</option>
-                    <option value="highest">Highest rating</option>
-                    <option value="lowest">Lowest rating</option>
+                    <option value="recent">{{ t("reviewManagement.filter.sortRecent") }}</option>
+                    <option value="highest">{{ t("reviewManagement.filter.sortHighest") }}</option>
+                    <option value="lowest">{{ t("reviewManagement.filter.sortLowest") }}</option>
                   </select>
                   <button
                     type="button"
                     @click="fetchMyReviews"
                     class="p-2 border border-(--color-border) bg-(--color-surface) hover:bg-(--color-surface-soft) rounded-xl transition cursor-pointer"
-                    title="Refresh"
+                    :title="t('common.refresh')"
                   >
                     <ArrowPathIcon class="h-4 w-4 text-(--color-text)" />
                   </button>
@@ -325,7 +325,7 @@ const doDelete = async () => {
 
               <div v-if="filteredReviews.length === 0" class="border border-dashed border-(--color-border) rounded-[28px] py-12 text-center text-sm font-semibold text-(--color-muted)">
                 <ChatBubbleLeftRightIcon class="h-10 w-10 mx-auto mb-2 opacity-35" />
-                <p>No reviews found.</p>
+                <p>{{ t("reviewManagement.card.noResults") }}</p>
               </div>
 
               <!-- Reviews List Stack -->
@@ -341,13 +341,13 @@ const doDelete = async () => {
                       #RES-{{ review.reservation_id }}
                     </span>
                     <h4 class="text-base font-black text-(--color-text) tracking-tight">
-                      {{ review.property_name || 'Property' }}
+                      {{ review.property_name || t("reviewManagement.card.defaultProperty") }}
                     </h4>
                     <p class="text-xs text-(--color-muted) font-semibold leading-relaxed">
-                      {{ review.room_name || 'Room' }}
+                      {{ review.room_name || t("reviewManagement.card.room") }}
                     </p>
                     <p class="text-[10px] text-(--color-muted)/80 font-bold">
-                      Stayed: {{ formatDate(review.check_in_date) }} &ndash; {{ formatDate(review.check_out_date) }}
+                      {{ t("reviewManagement.card.stayed") }} {{ formatDate(review.check_in_date) }} &ndash; {{ formatDate(review.check_out_date) }}
                     </p>
                   </div>
 
@@ -359,7 +359,7 @@ const doDelete = async () => {
                         {{ review.rating }}.0 ({{ ratingLabel(review.rating) }})
                       </span>
                       <span class="text-[10px] text-(--color-muted) font-semibold">
-                        Reviewed: {{ formatDate(review.created_at) }}
+                        {{ t("reviewManagement.card.reviewed") }} {{ formatDate(review.created_at) }}
                       </span>
                     </div>
                     
@@ -371,7 +371,7 @@ const doDelete = async () => {
                     <div v-if="review.owner_reply" class="bg-(--color-surface-soft)/40 border border-(--color-border) rounded-2xl p-4 mt-3 relative">
                       <div class="flex items-center gap-2 mb-1.5">
                         <span class="text-xs font-black text-(--color-text) flex items-center gap-1.5">
-                          💬 Response from host
+                          💬 {{ t("reviewManagement.card.responseFromHost") }}
                         </span>
                       </div>
                       <p class="text-xs leading-relaxed text-(--color-muted) font-medium italic break-words">
@@ -388,7 +388,7 @@ const doDelete = async () => {
                       class="flex-1 md:w-28 border border-(--color-border) bg-(--color-surface) hover:bg-(--color-surface-soft) text-(--color-text) font-bold text-xs px-3 py-2 rounded-xl transition cursor-pointer flex items-center justify-center gap-1"
                     >
                       <PencilSquareIcon class="h-3.5 w-3.5" />
-                      <span>Edit</span>
+                      <span>{{ t("reviewManagement.card.edit") }}</span>
                     </button>
                     <button
                       type="button"
@@ -396,7 +396,7 @@ const doDelete = async () => {
                       class="flex-1 md:w-28 text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-500/10 border border-transparent font-bold text-xs px-3 py-2 rounded-xl transition cursor-pointer flex items-center justify-center gap-1"
                     >
                       <TrashIcon class="h-3.5 w-3.5" />
-                      <span>Delete</span>
+                      <span>{{ t("reviewManagement.card.delete") }}</span>
                     </button>
                   </div>
                 </div>
@@ -415,7 +415,7 @@ const doDelete = async () => {
       >
         <div class="bg-(--color-surface) border border-(--color-border) rounded-[28px] w-full max-w-lg shadow-2xl p-6 space-y-6">
           <div class="flex justify-between items-center border-b border-(--color-border) pb-4">
-            <h3 class="text-lg font-black text-(--color-text)">Edit review</h3>
+            <h3 class="text-lg font-black text-(--color-text)">{{ t("reviewManagement.editModal.title") }}</h3>
             <button
               type="button"
               @click="closeEdit"
@@ -427,16 +427,16 @@ const doDelete = async () => {
           
           <div class="space-y-4">
             <div>
-              <label class="block text-xs font-black text-(--color-muted) uppercase tracking-wider mb-2">Rating</label>
+              <label class="block text-xs font-black text-(--color-muted) uppercase tracking-wider mb-2">{{ t("reviewManagement.editModal.ratingLabel") }}</label>
               <RatingStars v-model="editForm.rating" size="lg" />
             </div>
             
             <div>
-              <label class="block text-xs font-black text-(--color-muted) uppercase tracking-wider mb-2">Comment</label>
+              <label class="block text-xs font-black text-(--color-muted) uppercase tracking-wider mb-2">{{ t("reviewManagement.editModal.commentLabel") }}</label>
               <textarea
                 v-model="editForm.comment"
                 rows="5"
-                placeholder="Share details of your experience..."
+                :placeholder="t('reviewManagement.editModal.commentPlaceholder')"
                 maxlength="500"
                 class="w-full bg-(--color-surface-soft)/50 border border-(--color-border) rounded-2xl px-4 py-3 text-sm font-bold text-(--color-text) outline-none focus:border-(--color-primary) focus:bg-(--color-surface) transition"
               ></textarea>
@@ -452,7 +452,7 @@ const doDelete = async () => {
               @click="closeEdit"
               class="px-5 py-2.5 border border-(--color-border) text-(--color-text) text-xs font-bold rounded-xl hover:bg-(--color-surface-soft) transition cursor-pointer"
             >
-              Cancel
+              {{ t("common.cancel") }}
             </button>
             <button
               type="button"
@@ -460,8 +460,8 @@ const doDelete = async () => {
               @click="saveEdit"
               class="px-6 py-2.5 bg-(--color-primary) hover:opacity-90 text-white text-xs font-bold rounded-xl shadow-sm transition active:scale-95 cursor-pointer"
             >
-              <span v-if="saving">Saving...</span>
-              <span v-else>Save Changes</span>
+              <span v-if="saving">{{ t("reviewManagement.editModal.saving") }}</span>
+              <span v-else>{{ t("reviewManagement.editModal.saveChanges") }}</span>
             </button>
           </div>
         </div>
@@ -475,7 +475,7 @@ const doDelete = async () => {
       >
         <div class="bg-(--color-surface) border border-(--color-border) rounded-[28px] w-full max-w-sm shadow-2xl p-6 space-y-6">
           <div class="flex justify-between items-center border-b border-(--color-border) pb-4">
-            <h3 class="text-lg font-black text-(--color-text)">Delete review</h3>
+            <h3 class="text-lg font-black text-(--color-text)">{{ t("reviewManagement.deleteModal.title") }}</h3>
             <button
               type="button"
               @click="cancelDelete"
@@ -486,7 +486,7 @@ const doDelete = async () => {
           </div>
           
           <p class="text-sm text-(--color-muted) leading-relaxed font-semibold">
-            Are you sure you want to delete this review? This action cannot be undone.
+            {{ t("reviewManagement.deleteModal.body") }}
           </p>
           
           <div class="flex items-center justify-end gap-3">
@@ -495,7 +495,7 @@ const doDelete = async () => {
               @click="cancelDelete"
               class="px-5 py-2.5 border border-(--color-border) text-(--color-text) text-xs font-bold rounded-xl hover:bg-(--color-surface-soft) transition cursor-pointer"
             >
-              Cancel
+              {{ t("common.cancel") }}
             </button>
             <button
               type="button"
@@ -503,8 +503,8 @@ const doDelete = async () => {
               @click="doDelete"
               class="px-6 py-2.5 bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold rounded-xl shadow-sm transition active:scale-95 cursor-pointer"
             >
-              <span v-if="deleting">Deleting...</span>
-              <span v-else>Delete</span>
+              <span v-if="deleting">{{ t("reviewManagement.deleteModal.deleting") }}</span>
+              <span v-else>{{ t("reviewManagement.card.delete") }}</span>
             </button>
           </div>
         </div>

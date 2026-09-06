@@ -233,7 +233,7 @@ const handleToggleActive = async (account) => {
         <AppModal :open="isQrModalOpen" :title="selectedAccountName" panelClass="max-w-md"
             @close="isQrModalOpen = false">
             <div class="flex flex-col items-center justify-center p-4 bg-(--color-surface-soft) rounded-xl shadow-inner border my-2">
-                <img :src="selectedQrUrl" alt="Full QR Code" class="w-full max-w-[320px] h-auto object-contain" />
+                <img :src="selectedQrUrl" :alt="t('owner.paymentAccountsPage.fullQrCode')" class="w-full max-w-[320px] h-auto object-contain" />
             </div>
             <template #footer>
                 <button @click="isQrModalOpen = false"

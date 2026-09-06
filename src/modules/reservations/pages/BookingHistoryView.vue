@@ -269,7 +269,7 @@ onMounted(async () => {
         <!-- Airbnb Header -->
         <div class="border-b border-(--color-border) pb-5 mb-8">
           <h1 class="text-4xl font-black tracking-tight text-(--color-text)">
-            Trips
+            {{ t("nav.trips") }}
           </h1>
           
           <!-- Airbnb Tab Switcher -->
@@ -280,7 +280,7 @@ onMounted(async () => {
               :class="activeFilter === 'upcoming' ? 'border-(--color-text) text-(--color-text)' : 'border-transparent text-(--color-muted) hover:text-(--color-text)'"
               @click="activeFilter = 'upcoming'"
             >
-              Upcoming
+              {{ t("bookingHistory.filters.upcoming") }}
             </button>
             <button
               type="button"
@@ -288,7 +288,7 @@ onMounted(async () => {
               :class="activeFilter === 'completed' ? 'border-(--color-text) text-(--color-text)' : 'border-transparent text-(--color-muted) hover:text-(--color-text)'"
               @click="activeFilter = 'completed'"
             >
-              Past
+              {{ t("bookingHistory.past") }}
             </button>
             <button
               type="button"
@@ -296,7 +296,7 @@ onMounted(async () => {
               :class="activeFilter === 'all' ? 'border-(--color-text) text-(--color-text)' : 'border-transparent text-(--color-muted) hover:text-(--color-text)'"
               @click="activeFilter = 'all'"
             >
-              All
+              {{ t("bookingHistory.filters.all") }}
             </button>
           </div>
         </div>
@@ -318,16 +318,16 @@ onMounted(async () => {
           <!-- Empty State (Airbnb style) -->
           <div v-else-if="filteredBookings.length === 0" class="py-16 text-left border border-(--color-border) bg-(--color-surface) rounded-[32px] p-8 max-w-xl shadow-xs">
             <BriefcaseIcon class="h-10 w-10 text-(--color-muted) mb-4" />
-            <h2 class="text-2xl font-black text-(--color-text) tracking-tight">No trips booked... yet!</h2>
+            <h2 class="text-2xl font-black text-(--color-text) tracking-tight">{{ t("bookingHistory.emptyTitle") }}</h2>
             <p class="text-sm text-(--color-muted) leading-relaxed mt-2 max-w-md">
-              Time to dust off your bags and start planning your next adventure.
+              {{ t("bookingHistory.emptyDesc") }}
             </p>
             <RouterLink :to="{ name: 'public.properties' }">
               <button
                 type="button"
                 class="mt-6 px-6 py-3 bg-(--color-primary) hover:opacity-90 text-white text-sm font-bold rounded-xl transition duration-200 active:scale-95 cursor-pointer"
               >
-                Start searching
+                {{ t("bookingHistory.startSearching") }}
               </button>
             </RouterLink>
           </div>

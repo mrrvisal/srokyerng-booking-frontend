@@ -54,11 +54,10 @@ const router = createRouter({
     },
     {
       path: "/customer",
-      name: "customer",
       component: CustomerLayout,
       meta: { requiresAuth: true, roles: [ROLES.CUSTOMER] },
       children: [
-        { path: "", redirect: { name: "customer.reservations" } },
+        { path: "", name: "customer.index", redirect: { name: "customer.reservations" } },
         ...withNamePrefix(reservationRoutes, "customer"),
         ...withNamePrefix(reviewRoutes, "customer"),
         ...withNamePrefix(wishlistRoutes, "customer"),
@@ -70,11 +69,10 @@ const router = createRouter({
     },
     {
       path: "/owner",
-      name: "owner",
       component: OwnerLayout,
       meta: { requiresAuth: true, roles: [ROLES.OWNER] },
       children: [
-        { path: "", redirect: { name: "owner.dashboard" } },
+        { path: "", name: "owner.index", redirect: { name: "owner.dashboard" } },
         ...withNamePrefix(ownerRoutes, "owner"),
         ...withNamePrefix(ownerAnalyticsRoutes, "owner"),
         ...withNamePrefix(notificationRoutes, "owner"),
@@ -94,11 +92,10 @@ const router = createRouter({
     },
     {
       path: "/admin",
-      name: "admin",
       component: AdminLayout,
       meta: { requiresAuth: true, roles: [ROLES.ADMIN] },
       children: [
-        { path: "", redirect: { name: "admin.dashboard" } },
+        { path: "", name: "admin.index", redirect: { name: "admin.dashboard" } },
         ...withNamePrefix(adminRoutes, "admin"),
         ...withNamePrefix(adminAnalyticsRoutes, "admin"),
         ...withNamePrefix(notificationRoutes, "admin"),

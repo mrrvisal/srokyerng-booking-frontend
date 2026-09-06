@@ -988,12 +988,12 @@ onMounted(async () => {
                 </option>
               </template>
               <template v-else>
-                <option>Phnom Penh</option>
-                <option>Siem Reap</option>
-                <option>Kampot</option>
-                <option>Sihanoukville</option>
-                <option>Battambang</option>
-                <option>Koh Rong</option>
+                <option>{{ t("home.cities.phnomPenh") }}</option>
+                <option>{{ t("home.cities.siemReap") }}</option>
+                <option>{{ t("home.cities.kampot") }}</option>
+                <option>{{ t("home.cities.sihanoukville") }}</option>
+                <option>{{ t("home.cities.battambang") }}</option>
+                <option>{{ t("home.cities.kohRong") }}</option>
               </template>
             </select>
           </label>

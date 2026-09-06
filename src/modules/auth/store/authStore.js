@@ -15,6 +15,38 @@ export const useAuthStore = defineStore("auth", () => {
   const error = ref(null);
   let restorePromise = null;
 
+  // The refresh-token cookie is httpOnly, so JS cannot see it. This marker is
+  // the only client-side signal that a session may exist — it lets the app skip
+  // the boot-time refresh probe (and its expected 400) when there is nothing
+  // to restore.
+  const SESSION_FLAG_KEY = "srokyerng_has_session";
+
+  const setStoredSessionFlag = () => {
+    try {
+      localStorage.setItem(SESSION_FLAG_KEY, "1");
+    } catch {
+      // Storage unavailable (private mode) — session restore below will still
+      // attempt the real refresh, so this is never a correctness problem.
+    }
+  };
+
+  const hasStoredSessionFlag = () => {
+    try {
+      return localStorage.getItem(SESSION_FLAG_KEY) === "1";
+    } catch {
+      // Storage unavailable — fall back to attempting the refresh.
+      return true;
+    }
+  };
+
+  const clearStoredSessionFlag = () => {
+    try {
+      localStorage.removeItem(SESSION_FLAG_KEY);
+    } catch {
+      // Ignore storage errors on logout.
+    }
+  };
+
   const authModalOpen = ref(false);
   const authModalTab = ref("login");
 
@@ -41,16 +73,20 @@ export const useAuthStore = defineStore("auth", () => {
     accessToken.value = data.access_token;
     user.value = data.user;
     setAccessToken(data.access_token);
+    setStoredSessionFlag();
     socketService.setAuthToken(data.access_token);
     socketService.connect();
   };
 
-  const clearSession = () => {
+  const clearSession = ({ keepSocket = false } = {}) => {
     accessToken.value = null;
     user.value = null;
     setAccessToken(null);
+    clearStoredSessionFlag();
     socketService.setAuthToken(null);
-    socketService.disconnect();
+    if (!keepSocket) {
+      socketService.disconnect();
+    }
     notificationStore.reset();
   };
 
@@ -146,13 +182,17 @@ export const useAuthStore = defineStore("auth", () => {
   };
 
   const refreshSession = async () => {
+    const hadSession = Boolean(accessToken.value || user.value);
+
     try {
       const response = await authService.refreshToken();
       setSession(response.data);
       await refreshNotifications();
       return response.data.user;
     } catch (refreshError) {
-      clearSession();
+      // On a fresh load with no stored session a 400 is expected (no cookie).
+      // Only tear down the socket when a real session was lost.
+      clearSession({ keepSocket: !hadSession });
       throw refreshError;
     }
   };
@@ -170,6 +210,10 @@ export const useAuthStore = defineStore("auth", () => {
 
     restorePromise = (async () => {
       try {
+        if (!hasStoredSessionFlag()) {
+          return null;
+        }
+
         return await refreshSession();
       } catch {
         return null;

@@ -356,7 +356,7 @@ onUnmounted(() => {
       v-else-if="!room"
       class="flex items-center justify-center min-h-screen"
     >
-      <p class="text-xs text-(--color-muted) font-medium">Room not found.</p>
+      <p class="text-xs text-(--color-muted) font-medium">{{ t("roomDetail.roomNotFound") }}</p>
     </div>
 
     <!-- All Content -->
@@ -433,7 +433,7 @@ onUnmounted(() => {
                 @click="handleShare"
               >
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path><polyline points="16 6 12 2 8 6"></polyline><line x1="12" y1="2" x2="12" y2="15"></line></svg>
-                Share
+                {{ t("roomDetail.share") }}
               </button>
               <button
                 type="button"
@@ -535,8 +535,8 @@ onUnmounted(() => {
 
             <!-- Availability Calendar -->
             <div class="pb-8">
-              <h2 class="text-xl font-semibold text-(--color-text) mb-1">Select check-in date</h2>
-              <p class="text-sm text-(--color-muted) mb-5">Add your travel dates for exact pricing</p>
+              <h2 class="text-xl font-semibold text-(--color-text) mb-1">{{ t("propertyDetail.selectCheckInDate") }}</h2>
+              <p class="text-sm text-(--color-muted) mb-5">{{ t("roomDetail.selectCheckInDateHint") }}</p>
               <div class="w-full">
                 <AvailabilityCalendar
                   :room-id="room.id"
@@ -554,7 +554,7 @@ onUnmounted(() => {
                 <!-- Price -->
                 <div class="flex items-baseline gap-1 mb-5">
                   <span class="text-2xl font-semibold">{{ formatPrice(room.basePrice) }}</span>
-                  <span class="text-(--color-muted) text-base font-normal"> night</span>
+                  <span class="text-(--color-muted) text-base font-normal">{{ t("propertyDetail.night") }}</span>
                 </div>
 
                 <!-- Form -->
@@ -564,7 +564,7 @@ onUnmounted(() => {
                     <div class="grid grid-cols-2 border-b border-(--color-border)">
                       <div class="p-2.5 border-r border-(--color-border) focus-within:bg-(--color-surface-soft) relative group">
                         <label class="block text-[10px] font-bold text-(--color-text) uppercase pl-1 cursor-pointer group-hover:text-(--color-text)">
-                          Check-in
+                          {{ t("propertyDetail.checkIn") }}
                         </label>
                         <input
                           type="date"
@@ -574,7 +574,7 @@ onUnmounted(() => {
                       </div>
                       <div class="p-2.5 focus-within:bg-(--color-surface-soft) relative group">
                         <label class="block text-[10px] font-bold text-(--color-text) uppercase pl-1 cursor-pointer group-hover:text-(--color-text)">
-                          Checkout
+                          {{ t("roomDetail.checkout") }}
                         </label>
                         <input
                           type="date"
@@ -585,7 +585,7 @@ onUnmounted(() => {
                     </div>
                     <div class="p-2.5 focus-within:bg-(--color-surface-soft) relative group">
                       <label class="block text-[10px] font-bold text-(--color-text) uppercase pl-1 cursor-pointer group-hover:text-(--color-text)">
-                        Guests
+                        {{ t("roomDetail.guests") }}
                       </label>
                       <select
                         v-model.number="guestCount"
@@ -605,9 +605,9 @@ onUnmounted(() => {
                     @click="goToBooking"
                     class="w-full bg-(--color-primary) hover:bg-(--color-primary-strong) text-white font-semibold text-base py-3.5 rounded-lg transition-colors cursor-pointer"
                   >
-                    Reserve
+                    {{ t("roomDetail.reserve") }}
                   </button>
-                  <p class="text-sm text-(--color-muted) text-center mt-2">You won't be charged yet</p>
+                  <p class="text-sm text-(--color-muted) text-center mt-2">{{ t("propertyDetail.notChargedYet") }}</p>
                 </form>
 
                 <!-- Price Breakdown -->
@@ -617,16 +617,16 @@ onUnmounted(() => {
                     <span>{{ formatPrice(totalPrice) }}</span>
                   </div>
                   <div class="flex justify-between">
-                    <span class="underline">Cleaning fee</span>
+                    <span class="underline">{{ t("roomDetail.cleaningFee") }}</span>
                     <span>$0.00</span>
                   </div>
                   <div class="flex justify-between">
-                    <span class="underline">Srok-Yerng service fee</span>
+                    <span class="underline">{{ t("roomDetail.serviceFee") }}</span>
                     <span>$0.00</span>
                   </div>
                   <div class="border-t border-(--color-border) my-4"></div>
                   <div class="flex justify-between text-base font-semibold text-(--color-text) pb-1">
-                    <span>Total before taxes</span>
+                    <span>{{ t("roomDetail.totalBeforeTaxes") }}</span>
                     <span>{{ formatPrice(totalPrice) }}</span>
                   </div>
                 </div>

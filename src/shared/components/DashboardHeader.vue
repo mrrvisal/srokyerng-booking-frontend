@@ -85,7 +85,7 @@ const { isSidebarOpen } = useSidebar();
     <!-- Breadcrumb -->
     <nav
       class="flex items-center gap-1.5 text-sm flex-1 min-w-0"
-      aria-label="Breadcrumb"
+      :aria-label="t('common.breadcrumb')"
     >
       <router-link
         to="/owner"

@@ -1,5 +1,8 @@
 <script setup>
 import { ref, onMounted, onBeforeUnmount, watch, nextTick } from "vue";
+import { useI18n } from "vue-i18n";
+
+const { t } = useI18n();
 
 const props = defineProps({
   latitude: { type: [Number, String], default: null },
@@ -85,7 +88,7 @@ onBeforeUnmount(() => {
       v-else
       class="absolute inset-0 flex items-center justify-center text-sm text-(--color-muted) bg-(--color-surface-soft)"
     >
-      No coordinates available for this property.
+      {{ t("map.noCoordinates") }}
     </div>
   </div>
 </template>

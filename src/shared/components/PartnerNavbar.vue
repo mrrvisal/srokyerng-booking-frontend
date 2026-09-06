@@ -103,13 +103,13 @@ watch(
           <img
             v-if="resolvedTheme === 'dark'"
             :src="darkModeLogo"
-            alt="Srokyerng Booking"
+            :alt="t('app.name')"
             class="h-11 w-auto object-contain brightness-200"
           />
           <img
             v-else
             :src="lightModeLogo"
-            alt="Srokyerng Booking"
+            :alt="t('app.name')"
             class="h-11 w-auto object-contain"
           />
           <span
@@ -167,7 +167,7 @@ watch(
           type="button"
           @click="toggleTheme"
           class="h-8 w-8 flex items-center justify-center rounded-md text-(--color-muted) hover:bg-(--color-surface-soft) hover:text-(--color-text) transition border border-(--color-border)/20"
-          aria-label="Toggle theme"
+          :aria-label="t('common.toggleTheme')"
         >
           <span>
             <svg
@@ -283,7 +283,7 @@ watch(
         type="button"
         class="inline-flex h-10 w-10 items-center justify-center rounded-md border border-(--color-border) bg-(--color-surface) text-(--color-muted) transition hover:border-(--color-primary) hover:text-(--color-primary) lg:hidden pointer-events-auto"
         :aria-expanded="mobileMenuOpen"
-        aria-label="Toggle navigation menu"
+        :aria-label="t('nav.toggleMenu')"
         @click="toggleMobileMenu"
       >
         <svg
@@ -407,7 +407,7 @@ watch(
             class="block w-full rounded-md bg-(--color-primary) px-4 py-3 text-sm font-semibold text-white transition hover:bg-(--color-primary-strong)"
             @click="handleLogout"
           >
-            Logout
+            {{ t("nav.logout") }}
           </button>
         </div>
 
