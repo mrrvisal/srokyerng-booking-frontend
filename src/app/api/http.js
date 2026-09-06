@@ -1,7 +1,16 @@
 import axios from "axios";
 
+// The API lives under /api. The rest of the app (socket.service, assetUrl,
+// image builders) strips that suffix to get back to the host, so we tolerate a
+// VITE_API_BASE_URL that omits "/api" instead of failing with wrong paths.
+const rawBase =
+  import.meta.env.VITE_API_BASE_URL || "http://localhost:5000/api";
+const baseURL = /\/api\/?$/.test(rawBase)
+  ? rawBase
+  : `${rawBase.replace(/\/+$/, "")}/api`;
+
 const http = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || "http://localhost:5000/api",
+  baseURL,
   withCredentials: true,
   headers: {
     "Content-Type": "application/json",
