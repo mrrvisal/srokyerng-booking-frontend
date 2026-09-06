@@ -1,6 +1,6 @@
 import { defineStore } from "pinia";
 import { ref, computed } from "vue";
-import { reservationService } from "../services/reservation.service";
+import { reservationService } from "../services/Reservation.service";
 
 const STATUS_OPTIONS = ["pending", "confirmed", "cancelled", "completed"];
 
